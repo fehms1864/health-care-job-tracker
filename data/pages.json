@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-11-27T21:38:28+00:00",
+  "checked": "2026-11-28T14:17:41+00:00",
   "error": null,
   "changed_on": "2026-11-27",
   "new_links": {},
@@ -35,7 +35,7 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "8e00a67833bc5298d57ec27ddd899f62ed173307",
+  "hash": "93a76cbd35d3ba4bbcf0a1bc5d1eb4fa8126a754",
   "postings": {
    "https://wise.jobs/job/wise-platform-enterprise-specialist-in-sao-paulo-jid-4594": "Wise Platform Enterprise Specialist",
    "https://wise.jobs/job/people-operations-intern-in-hyderabad-jid-4403": "People Operations Intern",
@@ -52,14 +52,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-11-27T21:38:28+00:00",
+  "checked": "2026-11-28T14:17:41+00:00",
   "error": null,
-  "changed_on": "2026-11-27",
-  "new_links": {
-   "https://wise.jobs/job/wise-platform-enterprise-specialist-in-sao-paulo-jid-4594": "Wise Platform Enterprise Specialist",
-   "https://wise.jobs/job/complaints-and-ombudsman-officer-exclusive-for-pwd-in-sao-paulo-jid-4268": "Complaints & Ombudsman Officer - Exclusive for PwD",
-   "https://wise.jobs/job/fincrime-quality-team-lead-in-sao-paulo-jid-4593": "Fincrime Quality Team Lead"
-  },
+  "changed_on": "2026-11-28",
+  "new_links": {},
   "new_on": "2026-11-27"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
@@ -86,7 +82,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-11-27T21:38:28+00:00",
+  "checked": "2026-11-28T14:17:41+00:00",
   "error": null,
   "changed_on": "2026-11-27",
   "new_links": {},
@@ -95,7 +91,7 @@
  "https://careers.shezlong.com/": {
   "company": "Shezlong",
   "region": "ME",
-  "hash": "ffcecac950d210a57cf668e0a6fe7112cc0cd254",
+  "hash": "a90d50bbfafc4939c478e834e2f067528fc54d04",
   "postings": {
    "https://careers.shezlong.com/vacancy/2b02037a-6b61-4078-9614-79663e72b272": "View Details",
    "https://careers.shezlong.com/vacancy/191849e4-dca7-4be5-8281-be4231226a89": "View Details",
@@ -103,16 +99,16 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-11-27T21:38:28+00:00",
+  "checked": "2026-11-28T14:17:41+00:00",
   "error": null,
-  "changed_on": "2026-11-27",
+  "changed_on": "2026-11-28",
   "new_links": {},
   "new_on": "2026-11-26"
  },
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "7e0bdaf3ee80413f963560f4000731c56e953928",
+  "hash": "b3c18eeacd4fe0b6ee4ee434bb6ea2fbea043fd5",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-executive-manager-pricing-intelligence-quality-assurance-1100092893/": "Senior Executive Manager - Pricing Intelligence & Quality Assurance",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-fwa-ai-engineer-1100088889/": "Manager - FWA AI Engineer",
@@ -127,9 +123,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-11-27T21:38:28+00:00",
+  "checked": "2026-11-28T14:17:41+00:00",
   "error": null,
-  "changed_on": "2026-11-27",
+  "changed_on": "2026-11-28",
   "new_links": {},
   "new_on": "2026-11-26"
  }
