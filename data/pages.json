@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-11-28T20:35:21+00:00",
+  "checked": "2026-11-29T14:20:32+00:00",
   "error": null,
   "changed_on": "2026-11-28",
   "new_links": {},
@@ -35,7 +35,7 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "e1229fbc9ac119c0a1a6ba2653a05c64361b783a",
+  "hash": "d298a8424c5aca53758c8583a7587fa905631f46",
   "postings": {
    "https://wise.jobs/job/wise-platform-enterprise-specialist-in-sao-paulo-jid-4594": "Wise Platform Enterprise Specialist",
    "https://wise.jobs/job/people-operations-intern-in-hyderabad-jid-4403": "People Operations Intern",
@@ -52,9 +52,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-11-28T20:35:21+00:00",
+  "checked": "2026-11-29T14:20:32+00:00",
   "error": null,
-  "changed_on": "2026-11-28",
+  "changed_on": "2026-11-29",
   "new_links": {},
   "new_on": "2026-11-27"
  },
@@ -82,7 +82,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-11-28T20:35:21+00:00",
+  "checked": "2026-11-29T14:20:32+00:00",
   "error": null,
   "changed_on": "2026-11-27",
   "new_links": {},
@@ -91,7 +91,7 @@
  "https://careers.shezlong.com/": {
   "company": "Shezlong",
   "region": "ME",
-  "hash": "a90d50bbfafc4939c478e834e2f067528fc54d04",
+  "hash": "ae6c5af39e458f6ae401d0d20eee28393bb0ba05",
   "postings": {
    "https://careers.shezlong.com/vacancy/2b02037a-6b61-4078-9614-79663e72b272": "View Details",
    "https://careers.shezlong.com/vacancy/191849e4-dca7-4be5-8281-be4231226a89": "View Details",
@@ -99,17 +99,19 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-11-28T20:35:21+00:00",
+  "checked": "2026-11-29T14:20:32+00:00",
   "error": null,
-  "changed_on": "2026-11-28",
+  "changed_on": "2026-11-29",
   "new_links": {},
   "new_on": "2026-11-26"
  },
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "ef7dae745bdb27374ef0032c7614dd5751bab3ba",
+  "hash": "d3c68f16ef2bf8fb6a4560774142ee4096853cb6",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-neurology-1100092948/": "Specialist Physician - Neurology",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-executive-manager-pricing-intelligence-quality-assurance-1100092893/": "Senior Executive Manager - Pricing Intelligence & Quality Assurance",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-fwa-ai-engineer-1100088889/": "Manager - FWA AI Engineer",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-home-healthcare-1100092635/": "View Job Details",
@@ -117,16 +119,16 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-coop-actuarial-1100091491/": "Tamheer/Coop - Actuarial",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-specialist-physiotherapy-home-healthcare-1100092834/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ent-otolaryngology-1100085198/": "Registrar – ENT (Otolaryngology)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/professional-onboarding-engagement-pipeline-1100092677/": "Professional - Onboarding Engagement (Pipeline)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-internal-medicine-1100063734/": "Senior Registrar – Internal Medicine",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/professional-onboarding-engagement-pipeline-1100092677/": "Professional - Onboarding Engagement (Pipeline)"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-11-28T20:35:21+00:00",
+  "checked": "2026-11-29T14:20:32+00:00",
   "error": null,
-  "changed_on": "2026-11-28",
-  "new_links": {},
-  "new_on": "2026-11-26"
+  "changed_on": "2026-11-29",
+  "new_links": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement"
+  },
+  "new_on": "2026-11-29"
  }
 }
