@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:01:38+00:00",
+ "generated_at": "2026-12-01T03:11:43+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -159,11 +159,189 @@
  },
  "jobs": [
   {
+   "id": "4f40f41926af1a",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "EY-Parthenon - Strategy and Execution - Tech PE Value Creation - Associate",
+   "location": "New, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/New-York-EY-Parthenon-Strategy-and-Execution-Tech-PE-Value-Creation-Associate-NY-10001-8604/1453913433/",
+   "posted": null,
+   "posted_date": "2026-12-01",
+   "posted_approx": true,
+   "first_seen": "2026-12-01",
+   "score": 31,
+   "hits": [
+    "strategy",
+    "operations",
+    "consulting",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "17a51e453bebc6",
+   "company": "BCG",
+   "region": "UK",
+   "title": "IT Associate",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/68231/IT-Associate",
+   "posted": "2026-12-01T00:00:00.000+0000",
+   "posted_date": "2026-12-01",
+   "posted_approx": false,
+   "first_seen": "2026-12-01",
+   "score": 24,
+   "hits": [
+    "mental health",
+    "strategy",
+    "operations",
+    "consultant"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "06cb6fc700bb27",
+   "company": "Version 1",
+   "region": "UK",
+   "title": "Lead Business Analyst - Inside IR35",
+   "location": "London, Birmingham, Manchester, Newcastle upon Tyne, Edinburgh, Belfast, gb",
+   "url": "https://jobs.smartrecruiters.com/version1/744000164371329",
+   "posted": "2026-11-30T17:58:15.291Z",
+   "posted_date": "2026-11-30",
+   "posted_approx": false,
+   "first_seen": "2026-12-01",
+   "score": 22,
+   "hits": [
+    "transformation",
+    "business analyst"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "6e69b04b4d188a",
+   "company": "Deliveroo",
+   "region": "UK",
+   "title": "Associate Counsel, Commercial",
+   "location": "Edinburgh, United Kingdom; Manchester, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8428947",
+   "posted": "2026-11-30T13:23:45-05:00",
+   "posted_date": "2026-11-30",
+   "posted_approx": false,
+   "first_seen": "2026-12-01",
+   "score": 14,
+   "hits": [
+    "operations",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "d7438dd4456062",
+   "company": "Amazon / AWS (UK)",
+   "region": "UK",
+   "title": "Security Assurance Specialist, AWS Compliance and Security Assurance EMEA",
+   "location": "London, England, GBR",
+   "url": "https://www.amazon.jobs/en/jobs/10617214/security-assurance-specialist-aws-compliance-and-security-assurance-emea",
+   "posted": "November 30, 2026",
+   "posted_date": "2026-12-01",
+   "posted_approx": true,
+   "first_seen": "2026-12-01",
+   "score": 12,
+   "hits": [
+    "healthcare",
+    "operations",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "658d5e40887b9d",
+   "company": "Atlassian",
+   "region": "UK",
+   "title": "Principal Product Manager, Product Collection",
+   "location": "London - United Kingdom -   London,  EC1V United Kingdom / Remote - UK - Remote",
+   "url": "https://www.atlassian.com/company/careers/details/27621",
+   "posted": "2026-11-30 03:02 PM",
+   "posted_date": "2026-11-30",
+   "posted_approx": false,
+   "first_seen": "2026-12-01",
+   "score": 12,
+   "hits": [
+    "strategy",
+    "product manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "5a2fee0e45c7af",
+   "company": "Amazon / AWS (UK)",
+   "region": "UK",
+   "title": "HR Partner, AWS Builder Experience Team",
+   "location": "London, England, GBR",
+   "url": "https://www.amazon.jobs/en/jobs/10616738/hr-partner-aws-builder-experience-team",
+   "posted": "November 30, 2026",
+   "posted_date": "2026-12-01",
+   "posted_approx": true,
+   "first_seen": "2026-12-01",
+   "score": 7,
+   "hits": [
+    "strategy",
+    "consulting"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "39220a46434100",
+   "company": "Deliveroo",
+   "region": "UK",
+   "title": "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
+   "location": "Dublin, Ireland / London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8417688",
+   "posted": "2026-09-30T10:27:12-04:00",
+   "posted_date": "2026-09-30",
+   "posted_approx": false,
+   "first_seen": "2026-12-01",
+   "score": 6,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "ab6b6cc5a29f73",
    "company": "Anthropic",
    "region": "UK",
    "title": "GTM Strategy and Operations, EMEA",
-   "location": "London, UK London, England, United Kingdom",
+   "location": "London, UK GBR",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481221008",
    "posted": "2026-11-30T10:19:42-05:00",
    "posted_date": "2026-11-30",
@@ -392,7 +570,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a0d830ea7b4818",
@@ -511,28 +690,6 @@
    "baseline": false
   },
   {
-   "id": "3cd19dab44985c",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Turnaround & Restructuring Strategy Manager/Senior Manager, Cairo",
-   "location": "Cairo, Egypt",
-   "url": "https://careers.ey.com/ey/job/Cairo-Turnaround-&amp;-Restructuring-Strategy-ManagerSenior-Manager%2C-Cairo/1435961133/",
-   "posted": null,
-   "posted_date": "2026-11-30",
-   "posted_approx": true,
-   "first_seen": "2026-11-30",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "67a3c0cd9b854c",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -549,6 +706,28 @@
     "operations"
    ],
    "lang": "Arabic",
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "3cd19dab44985c",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "Turnaround & Restructuring Strategy Manager/Senior Manager, Cairo",
+   "location": "Cairo, Egypt",
+   "url": "https://careers.ey.com/ey/job/Cairo-Turnaround-&amp;-Restructuring-Strategy-ManagerSenior-Manager%2C-Cairo/1435961133/",
+   "posted": null,
+   "posted_date": "2026-11-30",
+   "posted_approx": true,
+   "first_seen": "2026-11-30",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "operations"
+   ],
+   "lang": null,
    "visa": null,
    "details": true,
    "lang_checked": true,
@@ -731,7 +910,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a4f244b4886d9f",
@@ -876,27 +1056,6 @@
    "score": 7,
    "hits": [
     "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "8609fd08100201",
-   "company": "Amazon / AWS (UK)",
-   "region": "UK",
-   "title": "ACES Analyst, ADAT",
-   "location": "Bristol, England, GBR",
-   "url": "https://www.amazon.jobs/en/jobs/10511821/aces-analyst-adat",
-   "posted": "August 24, 2026",
-   "posted_date": "2026-11-30",
-   "posted_approx": true,
-   "first_seen": "2026-11-30",
-   "score": 7,
-   "hits": [
-    "operations"
    ],
    "lang": null,
    "visa": null,
@@ -1716,29 +1875,6 @@
    "baseline": false
   },
   {
-   "id": "70266f62090ce1",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Global Alumni and Career Services Senior Coordinator - Temporary",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/67439/Global-Alumni-and-Career-Services-Senior-Coordinator-Temporary",
-   "posted": "2026-11-26T00:00:00.000+0000",
-   "posted_date": "2026-11-26",
-   "posted_approx": false,
-   "first_seen": "2026-11-26",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "4e60dd29808780",
    "company": "BCG",
    "region": "UK",
@@ -1755,6 +1891,29 @@
     "operations",
     "consulting",
     "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "70266f62090ce1",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Global Alumni and Career Services Senior Coordinator - Temporary",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/67439/Global-Alumni-and-Career-Services-Senior-Coordinator-Temporary",
+   "posted": "2026-11-26T00:00:00.000+0000",
+   "posted_date": "2026-11-26",
+   "posted_approx": false,
+   "first_seen": "2026-11-26",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consulting",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -2008,13 +2167,13 @@
    "baseline": false
   },
   {
-   "id": "3ba36361cf7c50",
+   "id": "7ee46a74ea1a3b",
    "company": "Databricks",
    "region": "UK",
    "title": "Deployment Strategist",
    "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
-   "posted": "2026-11-26T06:57:02-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
+   "posted": "2026-11-26T06:59:24-05:00",
    "posted_date": "2026-11-26",
    "posted_approx": false,
    "first_seen": "2026-11-26",
@@ -2029,13 +2188,13 @@
    "baseline": false
   },
   {
-   "id": "7ee46a74ea1a3b",
+   "id": "3ba36361cf7c50",
    "company": "Databricks",
    "region": "UK",
    "title": "Deployment Strategist",
    "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
-   "posted": "2026-11-26T06:59:24-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
+   "posted": "2026-11-26T06:57:02-05:00",
    "posted_date": "2026-11-26",
    "posted_approx": false,
    "first_seen": "2026-11-26",
@@ -2576,27 +2735,6 @@
     "operations",
     "implementation",
     "process improvement"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "175c8dddbaecaa",
-   "company": "Publicis",
-   "region": "UK",
-   "title": "Operations Executive",
-   "location": "London, United Kingdom / 2 Television Centre",
-   "url": "https://careers.publicisgroupe.com/jobs/186750?lang=en-us",
-   "posted": "2026-11-25T10:06:00+0000",
-   "posted_date": "2026-11-25",
-   "posted_approx": false,
-   "first_seen": "2026-11-25",
-   "score": 12,
-   "hits": [
-    "operations"
    ],
    "lang": null,
    "visa": null,
@@ -3301,30 +3439,6 @@
    "baseline": false
   },
   {
-   "id": "328860e480201f",
-   "company": "HCA Healthcare UK",
-   "region": "UK",
-   "title": "Night Housekeeping Assistant",
-   "location": "London, United Kingdom",
-   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0054794",
-   "posted": "2026-11-24",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 23,
-   "hits": [
-    "healthcare",
-    "patient",
-    "hospital",
-    "patient experience"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "59f43fce05e414",
    "company": "Cera Care",
    "region": "UK",
@@ -3615,28 +3729,6 @@
     "operations",
     "consulting",
     "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "11670eb9a7a729",
-   "company": "Microsoft",
-   "region": "UK",
-   "title": "Technical Program Manager",
-   "location": "United Kingdom, London, London",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557056098",
-   "posted": "2026-11-24T11:12:32+00:00",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 17,
-   "hits": [
-    "strategy",
-    "program manager"
    ],
    "lang": null,
    "visa": null,
@@ -4349,25 +4441,6 @@
    "baseline": false
   },
   {
-   "id": "057d182e26b33d",
-   "company": "Fractal Analytics",
-   "region": "UK",
-   "title": "Principal Account Lead – Insurance Domain",
-   "location": "London",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
-   "posted": "6 Days Ago",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 4,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "31b05597740bf0",
    "company": "Stripe",
    "region": "UK",
@@ -4387,6 +4460,26 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "057d182e26b33d",
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "title": "Principal Account Lead – Insurance Domain",
+   "location": "London",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
+   "posted": "6 Days Ago",
+   "posted_date": "2026-11-24",
+   "posted_approx": false,
+   "first_seen": "2026-11-24",
+   "score": 4,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e6eb25e698147d",
@@ -4994,12 +5087,12 @@
    "baseline": false
   },
   {
-   "id": "959dfa39f4015a",
+   "id": "4d7f98af3996fa",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Tech Consulting - Sector Transformation - Digital Grid - Power & Utilities - Staff",
+   "title": "Tech Consulting - Sector Transformation - Digital Grid - Power & Utilities - Manager",
    "location": "New, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/New-York-Tech-Consulting-Sector-Transformation-Digital-Grid-Power-&amp;-Utilities-Staff-NY-10001-8604/1459496533/",
+   "url": "https://careers.ey.com/ey/job/New-York-Tech-Consulting-Sector-Transformation-Digital-Grid-Power-&amp;-Utilities-Manager-NY-10001-8604/1459496233/",
    "posted": null,
    "posted_date": "2026-11-21",
    "posted_approx": true,
@@ -5018,12 +5111,12 @@
    "baseline": false
   },
   {
-   "id": "4d7f98af3996fa",
+   "id": "959dfa39f4015a",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Tech Consulting - Sector Transformation - Digital Grid - Power & Utilities - Manager",
+   "title": "Tech Consulting - Sector Transformation - Digital Grid - Power & Utilities - Staff",
    "location": "New, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/New-York-Tech-Consulting-Sector-Transformation-Digital-Grid-Power-&amp;-Utilities-Manager-NY-10001-8604/1459496233/",
+   "url": "https://careers.ey.com/ey/job/New-York-Tech-Consulting-Sector-Transformation-Digital-Grid-Power-&amp;-Utilities-Staff-NY-10001-8604/1459496533/",
    "posted": null,
    "posted_date": "2026-11-21",
    "posted_approx": true,
@@ -5948,30 +6041,6 @@
    "baseline": false
   },
   {
-   "id": "340855f0357718",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "EY-Parthenon - Strategy and Execution - Deal Management - Sr Associate/Consultant",
-   "location": "New, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/New-York-EY-Parthenon-Strategy-and-Execution-Deal-Management-Sr-AssociateConsultant-NY-10001-8604/1441549833/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 37,
-   "hits": [
-    "strategy",
-    "operations",
-    "consultant",
-    "consulting"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "a1a1330638161d",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -6216,30 +6285,6 @@
    "title": "Life Sciences Supply Chain Manufacturing Ops & AI Transformation Delivery - Senior",
    "location": "Hoboken, United Arab Emirates",
    "url": "https://careers.ey.com/ey/job/Hoboken-Life-Sciences-Supply-Chain-Manufacturing-Ops-&amp;-AI-Transformation-Delivery-Senior-NJ-07030/1445414433/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 32,
-   "hits": [
-    "life sciences",
-    "operations",
-    "implementation",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "bb30963dbe4248",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Life Sciences Supply Chain Manufacturing Ops & AI Transformation Delivery- Senior Manager",
-   "location": "Chicago, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Chicago-Life-Sciences-Supply-Chain-Manufacturing-Ops-&amp;-AI-Transformation-Delivery-Senior-Manager-IL-60606/1445415133/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -6744,12 +6789,12 @@
    "baseline": false
   },
   {
-   "id": "672b658acd4414",
+   "id": "43b3f07d95c50a",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Sector Transformation - Aerospace, Defense and Automotive - Manager",
+   "title": "Sector Transformation - Aerospace, Defense and Automotive - Senior",
    "location": "Chicago, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Manager-IL-60606/1458531633/",
+   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Senior-IL-60606/1458533033/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -6790,12 +6835,12 @@
    "baseline": false
   },
   {
-   "id": "43b3f07d95c50a",
+   "id": "672b658acd4414",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Sector Transformation - Aerospace, Defense and Automotive - Senior",
+   "title": "Sector Transformation - Aerospace, Defense and Automotive - Manager",
    "location": "Chicago, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Senior-IL-60606/1458533033/",
+   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Manager-IL-60606/1458531633/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -6859,12 +6904,12 @@
    "baseline": false
   },
   {
-   "id": "9a04d51449f5f7",
+   "id": "51576f7b639a6b",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
+   "title": "Junior Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
    "location": "Belfast, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Belfast-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442445233/",
+   "url": "https://careers.ey.com/ey/job/Belfast-Junior-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442446133/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -6881,12 +6926,12 @@
    "baseline": false
   },
   {
-   "id": "51576f7b639a6b",
+   "id": "9a04d51449f5f7",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Junior Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
+   "title": "Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
    "location": "Belfast, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Belfast-Junior-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442446133/",
+   "url": "https://careers.ey.com/ey/job/Belfast-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442445233/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -7061,6 +7106,29 @@
    "baseline": false
   },
   {
+   "id": "455534efe9afb4",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "EY-Parthenon - Senior Consultant - M&A Technology",
+   "location": "Amsterdam EY, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Senior-Consultant-M&amp;A-Technology-1083-HP/1436648833/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 19,
+   "hits": [
+    "strategy",
+    "consultant",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "ebdfed74bf9e6f",
    "company": "EY Nederland",
    "region": "NL",
@@ -7077,29 +7145,6 @@
     "operations",
     "consulting",
     "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "455534efe9afb4",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "EY-Parthenon - Senior Consultant - M&A Technology",
-   "location": "Amsterdam EY, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Senior-Consultant-M&amp;A-Technology-1083-HP/1436648833/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 19,
-   "hits": [
-    "strategy",
-    "consultant",
-    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -7220,28 +7265,6 @@
    "baseline": false
   },
   {
-   "id": "38b7fa90be1b5a",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "Manager Organization and Workforce Transformation",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Manager-Organization-and-Workforce-Transformation-1083-HP/1444666933/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 16,
-   "hits": [
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "d4ef5cdd412488",
    "company": "EY Nederland",
    "region": "NL",
@@ -7256,6 +7279,28 @@
    "hits": [
     "consultant",
     "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "38b7fa90be1b5a",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "Manager Organization and Workforce Transformation",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Manager-Organization-and-Workforce-Transformation-1083-HP/1444666933/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 16,
+   "hits": [
+    "consulting",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -8458,29 +8503,6 @@
    "baseline": false
   },
   {
-   "id": "41d4f80047c079",
-   "company": "Cera Care",
-   "region": "UK",
-   "title": "TEST RM LH",
-   "location": "Southampton, England, gb",
-   "url": "https://jobs.smartrecruiters.com/ceracare/744000162469725",
-   "posted": "2026-11-19T09:30:04.083Z",
-   "posted_date": "2026-11-19",
-   "posted_approx": false,
-   "first_seen": "2026-11-19",
-   "score": 18,
-   "hits": [
-    "operations",
-    "implementation",
-    "operations manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "ac5d23305f53bf",
    "company": "Version 1",
    "region": "UK",
@@ -8537,29 +8559,6 @@
    "posted_approx": false,
    "first_seen": "2026-11-19",
    "score": 16,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "17f2711e492b3b",
-   "company": "Publicis",
-   "region": "UK",
-   "title": "Manager - Agile Program Management",
-   "location": "Chicago, Illinois; Atlanta, Georgia; Birmingham, Michigan; Arlington, Virginia / Wacker Drive",
-   "url": "https://careers.publicisgroupe.com/jobs/181274?lang=en-us",
-   "posted": "2026-11-18T22:04:00+0000",
-   "posted_date": "2026-11-18",
-   "posted_approx": false,
-   "first_seen": "2026-11-19",
-   "score": 14,
    "hits": [
     "strategy",
     "consulting",
@@ -8738,25 +8737,6 @@
    "hits": [
     "operations"
    ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "8286cacc220930",
-   "company": "Cera Care",
-   "region": "UK",
-   "title": "FCS TEST RB",
-   "location": "Jarrow, England, gb",
-   "url": "https://jobs.smartrecruiters.com/ceracare/744000162471039",
-   "posted": "2026-11-19T09:31:20.611Z",
-   "posted_date": "2026-11-19",
-   "posted_approx": false,
-   "first_seen": "2026-11-19",
-   "score": 10,
-   "hits": [],
    "lang": null,
    "visa": null,
    "details": true,
@@ -10699,25 +10679,6 @@
    "baseline": false
   },
   {
-   "id": "3aa099bb66fa0b",
-   "company": "Atlassian",
-   "region": "UK",
-   "title": "Account Associate, Trello (Renewals), German Speaking",
-   "location": "London - United Kingdom -   London,  EC1V United Kingdom / Remote - UK - Remote",
-   "url": "https://www.atlassian.com/company/careers/details/27810",
-   "posted": "2026-11-26 10:41 PM",
-   "posted_date": "2026-11-03",
-   "posted_approx": false,
-   "first_seen": "2026-11-15",
-   "score": 13,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "3bbcf338afe28c",
    "company": "Atlassian",
    "region": "UK",
@@ -11763,28 +11724,6 @@
    ],
    "lang": null,
    "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "78f571118c8f3c",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Partner Marketing Lead, APAC",
-   "location": "Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473362008",
-   "posted": "2026-11-13T12:32:06-05:00",
-   "posted_date": "2026-11-13",
-   "posted_approx": false,
-   "first_seen": "2026-11-13",
-   "score": 8,
-   "hits": [
-    "strategy",
-    "operations"
-   ],
-   "lang": null,
-   "visa": "yes",
    "details": true,
    "lang_checked": true,
    "baseline": false
@@ -15459,27 +15398,6 @@
    "stale": true
   },
   {
-   "id": "7733ae03d4dcb0",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Transaction Principal",
-   "location": "Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447793008",
-   "posted": "2026-11-10T13:46:47-05:00",
-   "posted_date": "2026-11-10",
-   "posted_approx": false,
-   "first_seen": "2026-11-10",
-   "score": 12,
-   "hits": [
-    "strategy"
-   ],
-   "lang": null,
-   "visa": "yes",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "63f31d3faea747",
    "company": "Accenture NL",
    "region": "NL",
@@ -15754,30 +15672,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "d48be9e96df015",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Revenue Strategy and Operations , ANZ",
-   "location": "Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475156008",
-   "posted": "2026-11-09T05:41:07-05:00",
-   "posted_date": "2026-11-09",
-   "posted_approx": false,
-   "first_seen": "2026-11-09",
-   "score": 54,
-   "hits": [
-    "strategy",
-    "operations",
-    "strategy & operations",
-    "strategy and operations"
-   ],
-   "lang": null,
-   "visa": "yes",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "903c2dca88fa6b",
@@ -16586,27 +16480,6 @@
    "stale": true
   },
   {
-   "id": "c98e94d692c33f",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "National Security Lead, APAC",
-   "location": "Canberra, Australia / Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475099008",
-   "posted": "2026-11-08T22:49:33-05:00",
-   "posted_date": "2026-11-08",
-   "posted_approx": false,
-   "first_seen": "2026-11-09",
-   "score": 9,
-   "hits": [
-    "strategy"
-   ],
-   "lang": null,
-   "visa": "yes",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "3b43ccb7c37425",
    "company": "Microsoft",
    "region": "UK",
@@ -17322,13 +17195,13 @@
    "stale": true
   },
   {
-   "id": "f6889ac8873bb7",
+   "id": "2a29e518e3abed",
    "company": "Databricks",
    "region": "UK",
    "title": "Senior Delivery Partner Manager, Services",
-   "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
-   "posted": "2026-11-06T10:16:57-05:00",
+   "location": "Paris, France / London, United Kingdom London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
+   "posted": "2026-11-06T10:18:37-05:00",
    "posted_date": "2026-11-06",
    "posted_approx": false,
    "first_seen": "2026-11-06",
@@ -17345,13 +17218,13 @@
    "baseline": false
   },
   {
-   "id": "2a29e518e3abed",
+   "id": "f6889ac8873bb7",
    "company": "Databricks",
    "region": "UK",
    "title": "Senior Delivery Partner Manager, Services",
-   "location": "Paris, France / London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
-   "posted": "2026-11-06T10:18:37-05:00",
+   "location": "London, United Kingdom London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
+   "posted": "2026-11-06T10:16:57-05:00",
    "posted_date": "2026-11-06",
    "posted_approx": false,
    "first_seen": "2026-11-06",
@@ -18456,28 +18329,6 @@
    "baseline": false
   },
   {
-   "id": "37bb289e4a002b",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Data Center Facility Operations Lead",
-   "location": "Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386214008",
-   "posted": "2026-11-04T17:08:45-05:00",
-   "posted_date": "2026-11-04",
-   "posted_approx": false,
-   "first_seen": "2026-11-05",
-   "score": 16,
-   "hits": [
-    "strategy",
-    "operations"
-   ],
-   "lang": null,
-   "visa": "yes",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "ccb305152ce1e9",
    "company": "OpenAI",
    "region": "UK",
@@ -18890,29 +18741,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "ddec72c85d0698",
-   "company": "Microsoft",
-   "region": "UK",
-   "title": "Principal Customer Experience Program Manager",
-   "location": "United Kingdom, Multiple Locations, Multiple Locations / Ireland, Dublin, Dublin",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556998484",
-   "posted": "2026-11-04T16:09:04+00:00",
-   "posted_date": "2026-11-04",
-   "posted_approx": false,
-   "first_seen": "2026-11-04",
-   "score": 30,
-   "hits": [
-    "strategy",
-    "transformation",
-    "program manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "3b27adcfb51a21",
@@ -20009,7 +19837,7 @@
    "company": "Anthropic",
    "region": "UK",
    "title": "Customer Program Manager, Executive Briefings",
-   "location": "London, UK London, England, United Kingdom",
+   "location": "London, UK GBR",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463187008",
    "posted": "2026-11-03T13:35:36-05:00",
    "posted_date": "2026-11-03",
@@ -20564,12 +20392,31 @@
    "baseline": false
   },
   {
-   "id": "63b6fd32a53367",
+   "id": "159ed5551dd02c",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London/Regions",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-LondonRegions-SE1-2AF/1446348233/",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
+   "posted": null,
+   "posted_date": "2026-11-03",
+   "posted_approx": true,
+   "first_seen": "2026-11-03",
+   "score": 1,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "3148b3e3642ae5",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
+   "location": "London, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
    "posted": null,
    "posted_date": "2026-11-03",
    "posted_approx": true,
@@ -20602,31 +20449,12 @@
    "baseline": false
   },
   {
-   "id": "159ed5551dd02c",
+   "id": "63b6fd32a53367",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London/Regions",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
-   "posted": null,
-   "posted_date": "2026-11-03",
-   "posted_approx": true,
-   "first_seen": "2026-11-03",
-   "score": 1,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "3148b3e3642ae5",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-LondonRegions-SE1-2AF/1446348233/",
    "posted": null,
    "posted_date": "2026-11-03",
    "posted_approx": true,
@@ -21364,12 +21192,12 @@
    "stale": true
   },
   {
-   "id": "31bbaa5eea4200",
+   "id": "11df49243e3c58",
    "company": "EY Nederland",
    "region": "NL",
-   "title": "Senior Manager (ISO27001)",
+   "title": "Manager (ISO27001)",
    "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Manager-%28ISO27001%29-1083-HP/1407753233/",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Manager-%28ISO27001%29-1083-HP/1409697733/",
    "posted": null,
    "posted_date": "2026-11-02",
    "posted_approx": true,
@@ -21385,12 +21213,12 @@
    "baseline": false
   },
   {
-   "id": "11df49243e3c58",
+   "id": "31bbaa5eea4200",
    "company": "EY Nederland",
    "region": "NL",
-   "title": "Manager (ISO27001)",
+   "title": "Senior Manager (ISO27001)",
    "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Manager-%28ISO27001%29-1083-HP/1409697733/",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Manager-%28ISO27001%29-1083-HP/1407753233/",
    "posted": null,
    "posted_date": "2026-11-02",
    "posted_approx": true,
@@ -21891,7 +21719,7 @@
    "company": "Anthropic",
    "region": "UK",
    "title": "Customer Success Manager, Beneficial Deployments EMEA",
-   "location": "London, UK London, England, United Kingdom",
+   "location": "London, UK GBR",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462040008",
    "posted": "2026-10-30T03:58:17-04:00",
    "posted_date": "2026-10-30",
@@ -22167,6 +21995,48 @@
    "baseline": false
   },
   {
+   "id": "c73bfa79156dca",
+   "company": "Intercom",
+   "region": "UK",
+   "title": "Senior Customer Education Manager, Live Programs",
+   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
+   "posted": "2026-10-30T12:51:32-04:00",
+   "posted_date": "2026-10-30",
+   "posted_approx": false,
+   "first_seen": "2026-10-30",
+   "score": 12,
+   "hits": [
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "59fae8d91c041a",
+   "company": "Intercom",
+   "region": "UK",
+   "title": "Senior Customer Education Manager, Live Programs",
+   "location": "London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
+   "posted": "2026-10-30T12:51:30-04:00",
+   "posted_date": "2026-10-30",
+   "posted_approx": false,
+   "first_seen": "2026-10-30",
+   "score": 12,
+   "hits": [
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "2bccaf5391b0a7",
    "company": "Cleo AI",
    "region": "UK",
@@ -22201,48 +22071,6 @@
    "score": 11,
    "hits": [
     "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "c73bfa79156dca",
-   "company": "Intercom",
-   "region": "UK",
-   "title": "Senior Customer Education Manager, Live Programs",
-   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
-   "posted": "2026-10-30T12:51:32-04:00",
-   "posted_date": "2026-10-30",
-   "posted_approx": false,
-   "first_seen": "2026-10-30",
-   "score": 10,
-   "hits": [
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "59fae8d91c041a",
-   "company": "Intercom",
-   "region": "UK",
-   "title": "Senior Customer Education Manager, Live Programs",
-   "location": "London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
-   "posted": "2026-10-30T12:51:30-04:00",
-   "posted_date": "2026-10-30",
-   "posted_approx": false,
-   "first_seen": "2026-10-30",
-   "score": 10,
-   "hits": [
-    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -22603,30 +22431,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "10fc49a57d1445",
-   "company": "Neko Health",
-   "region": "UK",
-   "title": "Product Marketing Generalist",
-   "location": "New York / London / United States",
-   "url": "https://jobs.ashbyhq.com/neko-health/66608ba7-caa1-42b6-8bfd-1162b58d01cf",
-   "posted": "2026-10-29T14:56:32.760+00:00",
-   "posted_date": "2026-10-29",
-   "posted_approx": false,
-   "first_seen": "2026-10-29",
-   "score": 23,
-   "hits": [
-    "healthcare",
-    "healthtech",
-    "medtech",
-    "strategy"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "4c3944b83d6267",
@@ -25621,27 +25425,6 @@
    "stale": true
   },
   {
-   "id": "958c41a146d272",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Regional Research Economist, Economic Research",
-   "location": "Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
-   "posted": "2026-10-22T14:23:17-04:00",
-   "posted_date": "2026-10-22",
-   "posted_approx": false,
-   "first_seen": "2026-10-23",
-   "score": 4,
-   "hits": [
-    "transformation"
-   ],
-   "lang": null,
-   "visa": "yes",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "1ba29728208998",
    "company": "IQVIA",
    "region": "UK",
@@ -26571,25 +26354,6 @@
    ],
    "lang": null,
    "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "51e657f0b2084e",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Product Support Specialist",
-   "location": "Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5409551008",
-   "posted": "2026-09-02T14:04:01-04:00",
-   "posted_date": "2026-09-02",
-   "posted_approx": false,
-   "first_seen": "2026-10-21",
-   "score": 4,
-   "hits": [],
-   "lang": null,
-   "visa": "yes",
    "details": true,
    "lang_checked": true,
    "baseline": false
@@ -28889,25 +28653,6 @@
    "stale": true
   },
   {
-   "id": "2bcc04975314d7",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "APAC GTM Enablement Lead",
-   "location": "Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426627008",
-   "posted": "2026-09-21T03:41:54-04:00",
-   "posted_date": "2026-09-21",
-   "posted_approx": false,
-   "first_seen": "2026-10-14",
-   "score": 6,
-   "hits": [],
-   "lang": null,
-   "visa": "yes",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "ddd38a77c518ed",
    "company": "Datadog",
    "region": "UK",
@@ -29304,30 +29049,6 @@
    "lang_checked": true,
    "baseline": true,
    "stale": true
-  },
-  {
-   "id": "22ef099df52cde",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Global Risk Manager – Governance and Team Operations",
-   "location": "Lisbon, Portugal / London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/58758/Global-Risk-Manager-Governance-and-Team-Operations",
-   "posted": "2026-07-15T00:00:00.000+0000",
-   "posted_date": "2026-07-15",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 40,
-   "hits": [
-    "strategy",
-    "operations",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
   },
   {
    "id": "dc8cc4b739a80d",
@@ -34628,30 +34349,6 @@
    "baseline": true
   },
   {
-   "id": "d54755264d7c61",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Events Technology Manager",
-   "location": "London, United Kingdom / Munich, Germany / Lisbon, Portugal",
-   "url": "https://careers.bcg.com/global/en/job/57791/Events-Technology-Manager",
-   "posted": "2026-04-14T00:00:00.000+0000",
-   "posted_date": "2026-04-14",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "operations",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "253cd894d57976",
    "company": "BCG",
    "region": "UK",
@@ -34692,6 +34389,30 @@
     "consultant",
     "consulting",
     "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
+   "id": "d54755264d7c61",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Events Technology Manager",
+   "location": "London, United Kingdom / Munich, Germany / Lisbon, Portugal",
+   "url": "https://careers.bcg.com/global/en/job/57791/Events-Technology-Manager",
+   "posted": "2026-04-14T00:00:00.000+0000",
+   "posted_date": "2026-04-14",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "operations",
+    "consulting",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -38355,14 +38076,14 @@
    "baseline": true
   },
   {
-   "id": "fd8eb7ba61087f",
+   "id": "60e28090898078",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Product Senior Manager - Risk-InfoEx",
+   "title": "Global Paid Social Media Manager",
    "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59188/Global-Product-Senior-Manager-Risk-InfoEx",
-   "posted": "2026-08-24T00:00:00.000+0000",
-   "posted_date": "2026-08-24",
+   "url": "https://careers.bcg.com/global/en/job/59296/Global-Paid-Social-Media-Manager",
+   "posted": "2026-09-01T00:00:00.000+0000",
+   "posted_date": "2026-09-01",
    "posted_approx": false,
    "first_seen": "2026-10-13",
    "score": 12,
@@ -38378,14 +38099,14 @@
    "baseline": true
   },
   {
-   "id": "60e28090898078",
+   "id": "fd8eb7ba61087f",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Paid Social Media Manager",
+   "title": "Global Product Senior Manager - Risk-InfoEx",
    "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59296/Global-Paid-Social-Media-Manager",
-   "posted": "2026-09-01T00:00:00.000+0000",
-   "posted_date": "2026-09-01",
+   "url": "https://careers.bcg.com/global/en/job/59188/Global-Product-Senior-Manager-Risk-InfoEx",
+   "posted": "2026-08-24T00:00:00.000+0000",
+   "posted_date": "2026-08-24",
    "posted_approx": false,
    "first_seen": "2026-10-13",
    "score": 12,
@@ -40978,12 +40699,12 @@
    "stale": true
   },
   {
-   "id": "d4cf15ab1c30da",
+   "id": "028f14f9731bb6",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Senior, Private Capital Transactions, London",
+   "title": "Senior Manager, Private Capital Transactions, London",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Senior%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250586401/",
+   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -41016,12 +40737,12 @@
    "baseline": true
   },
   {
-   "id": "028f14f9731bb6",
+   "id": "d4cf15ab1c30da",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Senior Manager, Private Capital Transactions, London",
+   "title": "Senior, Private Capital Transactions, London",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
+   "url": "https://careers.ey.com/ey/job/London-Senior%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250586401/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -41417,7 +41138,7 @@
    "company": "Anthropic",
    "region": "UK",
    "title": "Customer Success Manager",
-   "location": "London, UK London, England, United Kingdom",
+   "location": "London, UK GBR",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391102008",
    "posted": "2026-08-19T06:29:09-04:00",
    "posted_date": "2026-08-19",
@@ -41480,7 +41201,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4ef5b33480d270",
@@ -42054,7 +41776,7 @@
    "company": "Deliveroo",
    "region": "UK",
    "title": "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
-   "location": "Birmingham, United Kingdom; Bristol, United Kingdom; Dublin, Ireland; Edinburgh, United Kingdom; Leeds, United Kingdom; London, United Kingdom; Manchester, Unit",
+   "location": "Birmingham, United Kingdom; Bristol, United Kingdom; Edinburgh, United Kingdom; Leeds, United Kingdom; London, United Kingdom; Manchester, United Kingdom / Lond",
    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8234571",
    "posted": "2026-09-30T10:27:12-04:00",
    "posted_date": "2026-09-30",
@@ -42227,28 +41949,6 @@
    "stale": true
   },
   {
-   "id": "4af9ff09557103",
-   "company": "Beamery",
-   "region": "UK",
-   "title": "Senior Product Manager, Data Foundry",
-   "location": "London, UK / United Kingdom",
-   "url": "https://jobs.ashbyhq.com/beamery/9367c5b7-733f-4e72-883c-91f23da90487",
-   "posted": "2026-09-28T17:36:58.000+00:00",
-   "posted_date": "2026-09-28",
-   "posted_approx": false,
-   "first_seen": "2026-09-29",
-   "score": 14,
-   "hits": [
-    "strategy",
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "62f28cafc0c693",
    "company": "Philips UK",
    "region": "UK",
@@ -42272,11 +41972,33 @@
    "stale": true
   },
   {
+   "id": "4af9ff09557103",
+   "company": "Beamery",
+   "region": "UK",
+   "title": "Senior Product Manager, Data Foundry",
+   "location": "London, UK / United Kingdom",
+   "url": "https://jobs.ashbyhq.com/beamery/9367c5b7-733f-4e72-883c-91f23da90487",
+   "posted": "2026-09-28T17:36:58.000+00:00",
+   "posted_date": "2026-09-28",
+   "posted_approx": false,
+   "first_seen": "2026-09-29",
+   "score": 13,
+   "hits": [
+    "strategy",
+    "product manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "390ef2d990fb9e",
    "company": "Anthropic",
    "region": "UK",
    "title": "Manager, Technical Deployment",
-   "location": "London, UK London, England, United Kingdom",
+   "location": "London, UK GBR",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426631008",
    "posted": "2026-09-28T07:16:19-04:00",
    "posted_date": "2026-09-28",
@@ -44179,29 +43901,6 @@
    "baseline": false
   },
   {
-   "id": "9b426205a8f4cb",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Community Engagement Manager, Data Centres (Australia)",
-   "location": "Remote-Friendly, Australia / Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391999008",
-   "posted": "2026-08-19T13:35:51-04:00",
-   "posted_date": "2026-08-19",
-   "posted_approx": false,
-   "first_seen": "2026-09-27",
-   "score": 18,
-   "hits": [
-    "strategy",
-    "operations",
-    "engagement manager"
-   ],
-   "lang": null,
-   "visa": "yes",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "a80ce410e0a9df",
    "company": "Schuberg Philis",
    "region": "NL",
@@ -44453,7 +44152,7 @@
    "company": "Anthropic",
    "region": "UK",
    "title": "Contracts Manager, EMEA",
-   "location": "London, UK London, England, United Kingdom",
+   "location": "London, UK GBR",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5264820008",
    "posted": "2026-06-18T18:13:30-04:00",
    "posted_date": "2026-06-18",
@@ -44672,33 +44371,11 @@
    "baseline": false
   },
   {
-   "id": "70324273a14bb8",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Technical Deployment Lead",
-   "location": "London, UK London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391108008",
-   "posted": "2026-08-19T08:26:57-04:00",
-   "posted_date": "2026-08-19",
-   "posted_approx": false,
-   "first_seen": "2026-09-27",
-   "score": 10,
-   "hits": [
-    "operations",
-    "consulting"
-   ],
-   "lang": null,
-   "visa": "yes",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "3225f3c09d06ac",
    "company": "Anthropic",
    "region": "UK",
    "title": "Transaction Principal, EU",
-   "location": "London, UK London, England, United Kingdom",
+   "location": "London, UK GBR",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398829008",
    "posted": "2026-08-24T11:38:42-04:00",
    "posted_date": "2026-08-24",
@@ -44906,25 +44583,6 @@
    ],
    "lang": null,
    "visa": "no",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "837a0ae71741bf",
-   "company": "Anthropic",
-   "region": "UK",
-   "title": "Senior Data Center Capacity Delivery Manager, AUS",
-   "location": "Sydney, Australia Sydney, New South Wales, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5215130008",
-   "posted": "2026-05-13T16:43:31-04:00",
-   "posted_date": "2026-05-13",
-   "posted_approx": false,
-   "first_seen": "2026-09-27",
-   "score": 8,
-   "hits": [],
-   "lang": null,
-   "visa": "yes",
    "details": true,
    "lang_checked": true,
    "baseline": false
@@ -45198,7 +44856,7 @@
    "company": "Anthropic",
    "region": "UK",
    "title": "Regional Research Economist, Economic Research",
-   "location": "London, UK London, England, United Kingdom",
+   "location": "London, UK GBR",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
    "posted": "2026-06-01T12:28:02-04:00",
    "posted_date": "2026-06-01",
@@ -45293,13 +44951,13 @@
    "baseline": false
   },
   {
-   "id": "ceeaa0cf8c6de2",
+   "id": "5436cb72ceda73",
    "company": "Datadog",
    "region": "UK",
    "title": "Senior Partner Manager - Channels (Security)",
-   "location": "Sydney, Australia / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
-   "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
-   "posted": "2026-09-04T06:56:39-04:00",
+   "location": "Singapore, Singapore / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
+   "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
+   "posted": "2026-09-04T06:56:37-04:00",
    "posted_date": "2026-09-04",
    "posted_approx": false,
    "first_seen": "2026-09-27",
@@ -45312,13 +44970,13 @@
    "baseline": false
   },
   {
-   "id": "5436cb72ceda73",
+   "id": "ceeaa0cf8c6de2",
    "company": "Datadog",
    "region": "UK",
    "title": "Senior Partner Manager - Channels (Security)",
-   "location": "Singapore, Singapore / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
-   "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
-   "posted": "2026-09-04T06:56:37-04:00",
+   "location": "Sydney, Australia / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
+   "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
+   "posted": "2026-09-04T06:56:39-04:00",
    "posted_date": "2026-09-04",
    "posted_approx": false,
    "first_seen": "2026-09-27",
@@ -45354,7 +45012,7 @@
    "company": "Anthropic",
    "region": "UK",
    "title": "Anthropic Fellows Program, AI Safety & Security",
-   "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA / British Columbia, CA British Columbia, Canada / London, UK London, England, United",
+   "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA / British Columbia, CA CAN / London, UK GBR / Ontario, CA CAN / Remote-Friendly US (",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
    "posted": "2026-04-09T20:28:23-04:00",
    "posted_date": "2026-04-09",
@@ -45373,7 +45031,7 @@
    "company": "Anthropic",
    "region": "UK",
    "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
-   "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA / British Columbia, CA British Columbia, Canada / London, UK London, England, United",
+   "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA / British Columbia, CA CAN / London, UK GBR / Ontario, CA CAN / Remote-Friendly US (",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
    "posted": "2026-04-23T23:14:47-04:00",
    "posted_date": "2026-04-23",
@@ -45643,6 +45301,13 @@
    "alert": false
   },
   {
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "KPMG",
    "region": "UK",
    "url": "https://kpmg.com/uk/en/careers.html",
@@ -45779,6 +45444,13 @@
    "company": "Salesforce",
    "region": "UK",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Zendesk",
+   "region": "UK",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
    "kind": "feed_error",
    "alert": false
   },
@@ -46161,6 +45833,13 @@
    "alert": false
   },
   {
+   "company": "Organon Middle East",
+   "region": "ME",
+   "url": "https://organon.wd5.myworkdayjobs.com/SearchJobs",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Ferring Middle East",
    "region": "ME",
    "url": "https://ferring.wd3.myworkdayjobs.com/Ferring",
@@ -46324,6 +46003,16 @@
   },
   {
    "companies": [
+    "Fractal Analytics"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "GE HealthCare Middle East"
    ],
    "source": "workday",
@@ -46413,6 +46102,16 @@
    ],
    "source": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Organon Middle East"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://organon.wd5.myworkdayjobs.com/wday/cxs/organon/SearchJobs/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -46512,6 +46211,16 @@
   },
   {
    "companies": [
+    "Zendesk"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Accurx"
    ],
    "source": "ashby",
@@ -46527,7 +46236,7 @@
    "source": "greenhouse",
    "error": null,
    "total": 234,
-   "in_region": 71,
+   "in_region": 70,
    "kept": 23
   },
   {
@@ -46548,9 +46257,9 @@
    ],
    "source": "amazon",
    "error": null,
-   "total": 768,
-   "in_region": 768,
-   "kept": 279
+   "total": 771,
+   "in_region": 771,
+   "kept": 280
   },
   {
    "companies": [
@@ -46558,9 +46267,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 629,
-   "in_region": 60,
-   "kept": 21
+   "total": 630,
+   "in_region": 41,
+   "kept": 10
   },
   {
    "companies": [
@@ -46568,8 +46277,8 @@
    ],
    "source": "atlassian",
    "error": null,
-   "total": 216,
-   "in_region": 45,
+   "total": 222,
+   "in_region": 44,
    "kept": 12
   },
   {
@@ -46619,8 +46328,8 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 5,
-   "in_region": 4,
+   "total": 6,
+   "in_region": 5,
    "kept": 2
   },
   {
@@ -46700,9 +46409,9 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 772,
-   "in_region": 772,
-   "kept": 10
+   "total": 770,
+   "in_region": 770,
+   "kept": 8
   },
   {
    "companies": [
@@ -46771,8 +46480,8 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 889,
-   "in_region": 104,
+   "total": 881,
+   "in_region": 103,
    "kept": 12
   },
   {
@@ -46781,7 +46490,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 390,
+   "total": 391,
    "in_region": 33,
    "kept": 11
   },
@@ -46791,9 +46500,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 201,
-   "in_region": 141,
-   "kept": 42
+   "total": 203,
+   "in_region": 143,
+   "kept": 44
   },
   {
    "companies": [
@@ -46834,9 +46543,9 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1392,
-   "in_region": 1392,
-   "kept": 136
+   "total": 1382,
+   "in_region": 1382,
+   "kept": 135
   },
   {
    "companies": [
@@ -46874,7 +46583,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 136,
+   "total": 134,
    "in_region": 17,
    "kept": 4
   },
@@ -46885,19 +46594,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 30,
-   "in_region": 24,
+   "total": 32,
+   "in_region": 25,
    "kept": 7
-  },
-  {
-   "companies": [
-    "Fractal Analytics"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 5,
-   "in_region": 5,
-   "kept": 1
   },
   {
    "companies": [
@@ -46905,7 +46604,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 22,
+   "total": 23,
    "in_region": 8,
    "kept": 0
   },
@@ -46915,9 +46614,9 @@
    ],
    "source": "yext_hca",
    "error": null,
-   "total": 29,
-   "in_region": 29,
-   "kept": 25
+   "total": 28,
+   "in_region": 28,
+   "kept": 24
   },
   {
    "companies": [
@@ -47045,8 +46744,8 @@
    ],
    "source": "jibe",
    "error": null,
-   "total": 75,
-   "in_region": 75,
+   "total": 74,
+   "in_region": 74,
    "kept": 24
   },
   {
@@ -47086,9 +46785,9 @@
    ],
    "source": "pcsx",
    "error": null,
-   "total": 73,
-   "in_region": 69,
-   "kept": 24
+   "total": 64,
+   "in_region": 61,
+   "kept": 22
   },
   {
    "companies": [
@@ -47096,7 +46795,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 13,
+   "total": 14,
    "in_region": 0,
    "kept": 0
   },
@@ -47147,8 +46846,8 @@
    "source": "ashby",
    "error": null,
    "total": 116,
-   "in_region": 37,
-   "kept": 17
+   "in_region": 36,
+   "kept": 16
   },
   {
    "companies": [
@@ -47156,7 +46855,7 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 453,
+   "total": 455,
    "in_region": 8,
    "kept": 6
   },
@@ -47196,8 +46895,8 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 870,
-   "in_region": 42,
+   "total": 865,
+   "in_region": 41,
    "kept": 9
   },
   {
@@ -47223,16 +46922,6 @@
   },
   {
    "companies": [
-    "Organon Middle East"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 1,
-   "in_region": 1,
-   "kept": 1
-  },
-  {
-   "companies": [
     "Oviva"
    ],
    "source": "ashby",
@@ -47248,7 +46937,7 @@
    ],
    "source": "lever",
    "error": null,
-   "total": 298,
+   "total": 299,
    "in_region": 43,
    "kept": 9
   },
@@ -47298,9 +46987,9 @@
    ],
    "source": "jibe",
    "error": null,
-   "total": 3231,
+   "total": 3235,
    "in_region": 294,
-   "kept": 111
+   "kept": 109
   },
   {
    "companies": [
@@ -47308,7 +46997,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 58,
+   "total": 57,
    "in_region": 25,
    "kept": 6
   },
@@ -47432,7 +47121,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 347,
+   "total": 348,
    "in_region": 96,
    "kept": 4
   },
@@ -47452,7 +47141,7 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 483,
+   "total": 484,
    "in_region": 30,
    "kept": 3
   },
@@ -47462,7 +47151,7 @@
    ],
    "source": "tomtom",
    "error": null,
-   "total": 25,
+   "total": 26,
    "in_region": 13,
    "kept": 1
   },
@@ -47512,7 +47201,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 347,
+   "total": 343,
    "in_region": 18,
    "kept": 3
   },
@@ -47522,9 +47211,9 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 163,
-   "in_region": 90,
-   "kept": 34
+   "total": 164,
+   "in_region": 91,
+   "kept": 35
   },
   {
    "companies": [
@@ -47543,7 +47232,7 @@
    "source": "sf_rmk",
    "error": null,
    "total": 400,
-   "in_region": 45,
+   "in_region": 43,
    "kept": 24
   },
   {
@@ -47553,7 +47242,7 @@
    "source": "page",
    "error": null,
    "total": 12,
-   "in_region": 4,
+   "in_region": 3,
    "kept": 0,
    "method": "structured data on job pages"
   },
@@ -47589,16 +47278,6 @@
   },
   {
    "companies": [
-    "Zendesk"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 9,
-   "in_region": 9,
-   "kept": 2
-  },
-  {
-   "companies": [
     "ZorgDomein"
    ],
    "source": "recruitee",
@@ -47611,8 +47290,8 @@
  "counts": {
   "companies": 215,
   "feeds": 126,
-  "jobs": 1985,
-  "new_today": 34,
+  "jobs": 1969,
+  "new_today": 8,
   "pages": 5
  },
  "coverage": {
