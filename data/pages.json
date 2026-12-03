@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "ea5b4c4ccbf246fa435d0c94e60111ce9117af29",
+  "hash": "e0396ba6292f1f47027ac98a2dc36551531c3a39",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,45 +26,48 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-02T11:18:56+00:00",
+  "checked": "2026-12-03T05:09:34+00:00",
   "error": null,
-  "changed_on": "2026-12-02",
+  "changed_on": "2026-12-03",
   "new_links": {},
   "new_on": "2026-11-05"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "18777f0b6bcfdb2f8befbaab0edc8f418e907d53",
+  "hash": "7127488f1c8b35262e42403d021b98720c5e49be",
   "postings": {
-   "https://wise.jobs/job/wisewomencode-budapest-in-budapest-jid-4498": "WiseWomenCode - Budapest",
-   "https://wise.jobs/job/fincrime-reporting-specialist-in-tokyo-jid-4527": "FinCrime Reporting Specialist",
-   "https://wise.jobs/job/product-compliance-and-risk-lead-kyc-in-london-jid-4606": "Product Compliance & Risk Lead - KYC",
-   "https://wise.jobs/job/kyc-operations-senior-analyst-deactivations-in-hyderabad-jid-4464": "KYC Operations Senior Analyst - Deactivations",
-   "https://wise.jobs/job/staff-software-engineer-apac-onboarding-and-kyc-in-singapore-jid-4507": "Staff Software Engineer - APAC Onboarding and KYC",
-   "https://wise.jobs/job/banking-and-expansion-manager-in-bogota-jid-4242": "Banking & Expansion Manager",
-   "https://wise.jobs/job/influencer-senior-manager-northam-in-austin-jid-4090": "Influencer Senior Manager (NorthAm)",
-   "https://wise.jobs/job/workplace-advisor-experience-in-sao-paulo-jid-3646": "Workplace Advisor (Experience)",
-   "https://wise.jobs/job/senior-presales-consultant-online-platforms-in-austin-jid-4552": "Senior Presales Consultant - Online Platforms",
-   "https://wise.jobs/job/presales-consultant-online-platform-in-austin-jid-4605": "Presales Consultant - Online Platform",
-   "https://wise.jobs/job/presales-consultant-banks-in-austin-jid-4184": "Presales Consultant - Banks",
-   "https://wise.jobs/job/global-compliance-monitoring-and-testing-manager-in-hyderabad-jid-4363": "Global Compliance Monitoring & Testing Manager"
+   "https://wise.jobs/job/high-volume-business-support-specialist-in-sao-paulo-jid-4467": "High Volume Business Support Specialist",
+   "https://wise.jobs/job/regional-risk-lead-emea-maternity-cover-in-london-jid-4254": "Regional Risk Lead - EMEA - maternity cover",
+   "https://wise.jobs/job/internal-audit-technology-lead-india-in-hyderabad-jid-4277": "Internal Audit Technology Lead - India",
+   "https://wise.jobs/job/senior-product-designer-discovery-in-london-jid-4523": "Senior Product Designer (Discovery)",
+   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-sao-paulo-jid-4592": "Fincrime Quality Senior Specialist",
+   "https://wise.jobs/job/payment-operations-team-lead-global-processing-in-budapest-jid-4609": "Payment Operations Team Lead (Global Processing)",
+   "https://wise.jobs/job/senior-company-secretarial-assistant-risk-governance-in-london-jid-4595": "Senior Company Secretarial Assistant - Risk governance",
+   "https://wise.jobs/job/head-of-finance-europe-in-brussels-jid-4428": "Head of Finance, Europe",
+   "https://wise.jobs/job/senior-compliance-manager-in-tallinn-jid-4608": "Senior Compliance Manager",
+   "https://wise.jobs/job/senior-software-engineer-ii-wise-for-banks-in-london-jid-4530": "Senior Software Engineer II - Wise for Banks",
+   "https://wise.jobs/job/senior-software-engineer-ii-cash-management-in-london-jid-4392": "Senior Software Engineer II - Cash Management"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-02T11:18:56+00:00",
+  "checked": "2026-12-03T05:09:34+00:00",
   "error": null,
-  "changed_on": "2026-12-02",
+  "changed_on": "2026-12-03",
   "new_links": {
-   "https://wise.jobs/job/wisewomencode-budapest-in-budapest-jid-4498": "WiseWomenCode - Budapest",
-   "https://wise.jobs/job/fincrime-reporting-specialist-in-tokyo-jid-4527": "FinCrime Reporting Specialist"
+   "https://wise.jobs/job/high-volume-business-support-specialist-in-sao-paulo-jid-4467": "High Volume Business Support Specialist",
+   "https://wise.jobs/job/regional-risk-lead-emea-maternity-cover-in-london-jid-4254": "Regional Risk Lead - EMEA - maternity cover",
+   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-sao-paulo-jid-4592": "Fincrime Quality Senior Specialist",
+   "https://wise.jobs/job/payment-operations-team-lead-global-processing-in-budapest-jid-4609": "Payment Operations Team Lead (Global Processing)",
+   "https://wise.jobs/job/senior-company-secretarial-assistant-risk-governance-in-london-jid-4595": "Senior Company Secretarial Assistant - Risk governance",
+   "https://wise.jobs/job/senior-compliance-manager-in-tallinn-jid-4608": "Senior Compliance Manager"
   },
-  "new_on": "2026-12-02"
+  "new_on": "2026-12-03"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "57b4558a6a7f8dc9781c9721252b48c9b3141d59",
+  "hash": "915a101a6d83cfb58759f4fbbc7d2002e041e7c2",
   "postings": {
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-us-treasuries/": "Quantitative Strategist - Systematic US Treasuries",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-credit-and-etf-trading/": "Quantitative Strategist - Systematic Credit & ETF Trading",
@@ -85,16 +88,16 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-02T11:18:56+00:00",
+  "checked": "2026-12-03T05:09:34+00:00",
   "error": null,
-  "changed_on": "2026-12-02",
+  "changed_on": "2026-12-03",
   "new_links": {},
   "new_on": "2026-12-01"
  },
  "https://careers.shezlong.com/": {
   "company": "Shezlong",
   "region": "ME",
-  "hash": "b9cc9af8c984c8b18bca3c7cbc6c72c7cece4ddf",
+  "hash": "42e4f0e9dfd0717eb6636125eb5f581dfb67684b",
   "postings": {
    "https://careers.shezlong.com/vacancy/2b02037a-6b61-4078-9614-79663e72b272": "View Details",
    "https://careers.shezlong.com/vacancy/191849e4-dca7-4be5-8281-be4231226a89": "View Details",
@@ -102,16 +105,16 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-02T11:18:56+00:00",
+  "checked": "2026-12-03T05:09:34+00:00",
   "error": null,
-  "changed_on": "2026-12-02",
+  "changed_on": "2026-12-03",
   "new_links": {},
   "new_on": "2026-11-26"
  },
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "a1ec2318094e194f414b47b34fbd1b0814c7e3fc",
+  "hash": "5ab6f32ecad5058c680b5129354b9bcf04322523",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078043/": "Registrar - Endocrinology",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078044/": "Registrar - Endocrinology",
@@ -126,14 +129,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-02T11:18:56+00:00",
+  "checked": "2026-12-03T05:09:34+00:00",
   "error": null,
-  "changed_on": "2026-12-02",
-  "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078043/": "Registrar - Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078044/": "Registrar - Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100085227/": "Registrar – Endocrinology"
-  },
+  "changed_on": "2026-12-03",
+  "new_links": {},
   "new_on": "2026-12-02"
  }
 }
