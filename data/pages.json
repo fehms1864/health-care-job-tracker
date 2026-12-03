@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "e0396ba6292f1f47027ac98a2dc36551531c3a39",
+  "hash": "8f03712f1bbbf3a68e1be232835f506fed10af8f",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-03T05:09:34+00:00",
+  "checked": "2026-12-03T15:18:41+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -35,32 +35,30 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "7127488f1c8b35262e42403d021b98720c5e49be",
+  "hash": "2b956f6352023dfc541039afa9c085daa98cccaf",
   "postings": {
+   "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-austin-jid-4613": "FinCrime Investigator - AML Investigations",
+   "https://wise.jobs/job/customer-support-team-lead-in-hyderabad-jid-4437": "Customer Support Team Lead",
+   "https://wise.jobs/job/senior-software-engineer-fraud-handling-in-budapest-jid-3384": "Senior Software Engineer - Fraud Handling",
+   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-tallinn-jid-4611": "FinCrime Quality Senior Specialist",
+   "https://wise.jobs/job/fincrime-quality-team-lead-in-tallinn-jid-4612": "FinCrime Quality Team Lead",
+   "https://wise.jobs/job/staff-content-designer-fincrime-aup-in-london-jid-4581": "Staff Content Designer, Fincrime - AUP",
+   "https://wise.jobs/job/senior-product-designer-verification-in-london-jid-1544": "Senior Product Designer - Verification",
+   "https://wise.jobs/job/senior-staff-backend-engineer-ic4-in-hyderabad-jid-4141": "Senior/Staff Backend Engineer (IC4)",
+   "https://wise.jobs/job/internal-audit-manager-technology-in-london-jid-4610": "Internal Audit Manager - Technology",
    "https://wise.jobs/job/high-volume-business-support-specialist-in-sao-paulo-jid-4467": "High Volume Business Support Specialist",
    "https://wise.jobs/job/regional-risk-lead-emea-maternity-cover-in-london-jid-4254": "Regional Risk Lead - EMEA - maternity cover",
-   "https://wise.jobs/job/internal-audit-technology-lead-india-in-hyderabad-jid-4277": "Internal Audit Technology Lead - India",
-   "https://wise.jobs/job/senior-product-designer-discovery-in-london-jid-4523": "Senior Product Designer (Discovery)",
-   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-sao-paulo-jid-4592": "Fincrime Quality Senior Specialist",
-   "https://wise.jobs/job/payment-operations-team-lead-global-processing-in-budapest-jid-4609": "Payment Operations Team Lead (Global Processing)",
-   "https://wise.jobs/job/senior-company-secretarial-assistant-risk-governance-in-london-jid-4595": "Senior Company Secretarial Assistant - Risk governance",
-   "https://wise.jobs/job/head-of-finance-europe-in-brussels-jid-4428": "Head of Finance, Europe",
-   "https://wise.jobs/job/senior-compliance-manager-in-tallinn-jid-4608": "Senior Compliance Manager",
-   "https://wise.jobs/job/senior-software-engineer-ii-wise-for-banks-in-london-jid-4530": "Senior Software Engineer II - Wise for Banks",
-   "https://wise.jobs/job/senior-software-engineer-ii-cash-management-in-london-jid-4392": "Senior Software Engineer II - Cash Management"
+   "https://wise.jobs/job/internal-audit-technology-lead-india-in-hyderabad-jid-4277": "Internal Audit Technology Lead - India"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-03T05:09:34+00:00",
+  "checked": "2026-12-03T15:18:41+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {
-   "https://wise.jobs/job/high-volume-business-support-specialist-in-sao-paulo-jid-4467": "High Volume Business Support Specialist",
-   "https://wise.jobs/job/regional-risk-lead-emea-maternity-cover-in-london-jid-4254": "Regional Risk Lead - EMEA - maternity cover",
-   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-sao-paulo-jid-4592": "Fincrime Quality Senior Specialist",
-   "https://wise.jobs/job/payment-operations-team-lead-global-processing-in-budapest-jid-4609": "Payment Operations Team Lead (Global Processing)",
-   "https://wise.jobs/job/senior-company-secretarial-assistant-risk-governance-in-london-jid-4595": "Senior Company Secretarial Assistant - Risk governance",
-   "https://wise.jobs/job/senior-compliance-manager-in-tallinn-jid-4608": "Senior Compliance Manager"
+   "https://wise.jobs/job/customer-support-team-lead-in-hyderabad-jid-4437": "Customer Support Team Lead",
+   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-tallinn-jid-4611": "FinCrime Quality Senior Specialist",
+   "https://wise.jobs/job/fincrime-quality-team-lead-in-tallinn-jid-4612": "FinCrime Quality Team Lead"
   },
   "new_on": "2026-12-03"
  },
@@ -88,7 +86,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-03T05:09:34+00:00",
+  "checked": "2026-12-03T15:18:41+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -105,7 +103,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-03T05:09:34+00:00",
+  "checked": "2026-12-03T15:18:41+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -114,8 +112,9 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "5ab6f32ecad5058c680b5129354b9bcf04322523",
+  "hash": "5932b151ad469be06d82909b24973fefc6b79ee3",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-product-management-1100093289/": "Manager - Product Management",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078043/": "Registrar - Endocrinology",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078044/": "Registrar - Endocrinology",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100085227/": "Registrar – Endocrinology",
@@ -124,15 +123,16 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-associate-sme-account-management-rm-pipeline-1100092204/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100073541/": "Manager - Pre Authorization (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-internal-medicine-1100063752/": "Senior Registrar - Internal Medicine",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-innovation-1100088833/": "Coop - Design & Innovation",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-experience-1100088831/": "Coop - Design Experience"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-innovation-1100088833/": "Coop - Design & Innovation"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-03T05:09:34+00:00",
+  "checked": "2026-12-03T15:18:41+00:00",
   "error": null,
   "changed_on": "2026-12-03",
-  "new_links": {},
-  "new_on": "2026-12-02"
+  "new_links": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-product-management-1100093289/": "Manager - Product Management"
+  },
+  "new_on": "2026-12-03"
  }
 }
