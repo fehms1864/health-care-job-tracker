@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "a1933b86d5daa313c59dbaa9c2426742c5dd2eaa",
+  "hash": "0a4ce2948a1f177178aff80167a52953769927b1",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -18,15 +18,15 @@
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Equity-Capital-Markets-Finance-and-Transaction-Management-Office-EFT-M-A/24941": "Assistant Director, Equity Capital Markets, Finance, and Transaction Management Office (EFT), M&A",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Equity-Capital-Markets-Finance-and-Transaction-Management-Office-EFT-M-A/24259": "Assistant Director, Equity Capital Markets, Finance, and Transaction Management Office (EFT), M&A",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Government-and-Public-Sector-Occupiers-and-Capital-Projects/22155": "Assistant Director, Government and Public Sector Occupiers and Capital Projects",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Integration-and-Separation-Services/24356": "Assistant Director, Integration and Separation Services",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Legal-Strategy-Strategy-and-Business-Design/23845": "Assistant Director, Legal Strategy, Strategy and Business Design",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People-Strategy-Risk-Transactions-Advisory-M-A/25837": "Assistant Director, M&A People, Strategy, Risk & Transactions Advisory, M&A",
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People/25837": "Assistant Director, M&A People",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24945": "Assistant Director, M&A Technology",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24541": "Assistant Director, M&A Technology"
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24541": "Assistant Director, M&A Technology",
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology-AI/22404": "Assistant Director, M&A Technology AI"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-04T06:01:22+00:00",
+  "checked": "2026-12-04T21:12:46+00:00",
   "error": null,
   "changed_on": "2026-12-04",
   "new_links": {},
@@ -35,38 +35,39 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "a2e160905e74df3cbac6c3e9bfc086ed7c766bca",
+  "hash": "5ccb6775070603ce45ca0e0fe0892a07b6ef1b41",
   "postings": {
-   "https://wise.jobs/job/apac-chief-information-security-officer-in-singapore-jid-4615": "APAC Chief Information Security Officer",
-   "https://wise.jobs/job/treasury-operations-specialist-in-singapore-jid-3724": "Treasury Operations Specialist",
-   "https://wise.jobs/job/fincrime-operations-senior-lead-aml-investigations-in-kuala-lumpur-jid-4285": "FinCrime Operations Senior Lead - AML Investigations",
-   "https://wise.jobs/job/fincrime-operations-team-lead-aml-investigations-in-kuala-lumpur-jid-3574": "FinCrime Operations Team Lead - AML Investigations",
-   "https://wise.jobs/job/sar-quality-assurance-specialist-in-austin-jid-4394": "SAR Quality assurance specialist",
-   "https://wise.jobs/job/senior-communications-pr-manager-wise-platform-northam-in-austin-jid-4614": "Senior Communications (PR) Manager - Wise Platform, NorthAm",
-   "https://wise.jobs/job/senior-implementation-manager-in-austin-jid-4542": "Senior Implementation Manager",
-   "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-austin-jid-4613": "FinCrime Investigator - AML Investigations",
-   "https://wise.jobs/job/senior-creative-planner-in-london-jid-3974": "Senior Creative Planner",
-   "https://wise.jobs/job/head-of-risk-for-assets-in-london-jid-3861": "Head of Risk for Assets",
-   "https://wise.jobs/job/engineering-lead-api-experience-in-london-jid-4529": "Engineering Lead - API Experience"
+   "https://wise.jobs/job/senior-data-analyst-crm-analytics-in-london-jid-2679": "Senior Data Analyst - CRM Analytics",
+   "https://wise.jobs/job/kyc-operations-senior-analysts-deactivations-in-sao-paulo-jid-4623": "KYC Operations Senior Analysts - Deactivations",
+   "https://wise.jobs/job/cs-social-media-specialist-in-sao-paulo-jid-4596": "CS Social Media Specialist",
+   "https://wise.jobs/job/senior-product-manager-aml-investigator-experience-in-london-jid-4622": "Senior Product Manager - AML Investigator Experience",
+   "https://wise.jobs/job/senior-software-engineer-ii-risk-control-and-governance-in-london-jid-4621": "Senior Software Engineer II - Risk Control & Governance",
+   "https://wise.jobs/job/associate-tech-recruiter-in-sao-paulo-jid-4620": "Associate Tech Recruiter",
+   "https://wise.jobs/job/principal-product-manager-agentic-support-automation-in-london-jid-4619": "Principal Product Manager - Agentic Support Automation",
+   "https://wise.jobs/job/software-engineer-gbp-in-tallinn-jid-4618": "Software Engineer - GBP",
+   "https://wise.jobs/job/global-mobility-specialist-in-hyderabad-jid-4617": "Global Mobility Specialist",
+   "https://wise.jobs/job/global-immigration-specialist-in-hyderabad-jid-4616": "Global Immigration Specialist",
+   "https://wise.jobs/job/apac-chief-information-security-officer-in-singapore-jid-4615": "APAC Chief Information Security Officer"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-04T06:01:22+00:00",
+  "checked": "2026-12-04T21:12:46+00:00",
   "error": null,
   "changed_on": "2026-12-04",
   "new_links": {
-   "https://wise.jobs/job/sar-quality-assurance-specialist-in-austin-jid-4394": "SAR Quality assurance specialist",
-   "https://wise.jobs/job/senior-communications-pr-manager-wise-platform-northam-in-austin-jid-4614": "Senior Communications (PR) Manager - Wise Platform, NorthAm",
-   "https://wise.jobs/job/senior-implementation-manager-in-austin-jid-4542": "Senior Implementation Manager",
-   "https://wise.jobs/job/senior-creative-planner-in-london-jid-3974": "Senior Creative Planner"
+   "https://wise.jobs/job/cs-social-media-specialist-in-sao-paulo-jid-4596": "CS Social Media Specialist",
+   "https://wise.jobs/job/principal-product-manager-agentic-support-automation-in-london-jid-4619": "Principal Product Manager - Agentic Support Automation",
+   "https://wise.jobs/job/global-mobility-specialist-in-hyderabad-jid-4617": "Global Mobility Specialist",
+   "https://wise.jobs/job/global-immigration-specialist-in-hyderabad-jid-4616": "Global Immigration Specialist"
   },
   "new_on": "2026-12-04"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "915a101a6d83cfb58759f4fbbc7d2002e041e7c2",
+  "hash": "ac67b0c4ea612eaed7af4216008f27f80421fbb7",
   "postings": {
+   "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-us-treasuries/": "Quantitative Strategist - Systematic US Treasuries",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-credit-and-etf-trading/": "Quantitative Strategist - Systematic Credit & ETF Trading",
    "https://optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/": "Positional Credit Trader",
@@ -81,16 +82,17 @@
    "https://optiver.com/join-us/jobs/technology/london/software-engineer-digital-assets-2/": "Software Engineer - Digital Assets",
    "https://optiver.com/join-us/jobs/trade-operations/amsterdam/otc-product-control-specialist/": "OTC Product Control Specialist",
    "https://optiver.com/join-us/jobs/technology/austin/supply-chain-specialist/": "Supply Chain Specialist",
-   "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/accounts-payable-officer/": "Accounts Payable Officer",
-   "https://optiver.com/join-us/jobs/technology/austin/software-engineer-2/": "Software Engineer"
+   "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/accounts-payable-officer/": "Accounts Payable Officer"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-04T06:01:22+00:00",
+  "checked": "2026-12-04T21:12:46+00:00",
   "error": null,
-  "changed_on": "2026-12-03",
-  "new_links": {},
-  "new_on": "2026-12-01"
+  "changed_on": "2026-12-04",
+  "new_links": {
+   "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)"
+  },
+  "new_on": "2026-12-04"
  },
  "https://careers.shezlong.com/": {
   "company": "Shezlong",
@@ -103,7 +105,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-04T06:01:22+00:00",
+  "checked": "2026-12-04T21:12:46+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -112,7 +114,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "726f9d4b04761381dad60c1ea4d4b62b6fa00d11",
+  "hash": "16e39dbe9f9edd1a35ce7a56b5b6ba05932f5b42",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-product-management-1100093289/": "Manager - Product Management",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078043/": "Registrar - Endocrinology",
@@ -127,7 +129,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-04T06:01:22+00:00",
+  "checked": "2026-12-04T21:12:46+00:00",
   "error": null,
   "changed_on": "2026-12-04",
   "new_links": {},
