@@ -2,13 +2,12 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "8f03712f1bbbf3a68e1be232835f506fed10af8f",
+  "hash": "a1933b86d5daa313c59dbaa9c2426742c5dd2eaa",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Junior-Delivery-Manager-Defence-and-Security/25120": "Agile Junior Delivery Manager, Defence and Security",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/AI-and-Data-Architect-Strategy-Governance-Architecture-AI-Data/24375": "AI and Data Architect, Strategy, Governance & Architecture, AI & Data",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/AI-Application-Architect-Senior-Manager-AI-and-Cloud-Engineering/25331": "AI Application Architect, Senior Manager, AI and Cloud Engineering",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/AI-Governance-Lead-Manager-Financial-Services/24374": "AI Governance Lead, Manager, Financial Services",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Architect-Manager-Senior-Manager-Commerce-Deloitte-Digital/24737": "Architect, Manager, Senior Manager, Commerce, Deloitte Digital",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Architect-Senior-Manager-Insurance-Deloitte-Digital/24385": "Architect, Senior Manager, Insurance, Deloitte Digital",
@@ -22,45 +21,46 @@
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Integration-and-Separation-Services/24356": "Assistant Director, Integration and Separation Services",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Legal-Strategy-Strategy-and-Business-Design/23845": "Assistant Director, Legal Strategy, Strategy and Business Design",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People-Strategy-Risk-Transactions-Advisory-M-A/25837": "Assistant Director, M&A People, Strategy, Risk & Transactions Advisory, M&A",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24945": "Assistant Director, M&A Technology"
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24945": "Assistant Director, M&A Technology",
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24541": "Assistant Director, M&A Technology"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-03T15:18:41+00:00",
+  "checked": "2026-12-04T06:01:22+00:00",
   "error": null,
-  "changed_on": "2026-12-03",
+  "changed_on": "2026-12-04",
   "new_links": {},
   "new_on": "2026-11-05"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "2b956f6352023dfc541039afa9c085daa98cccaf",
+  "hash": "a2e160905e74df3cbac6c3e9bfc086ed7c766bca",
   "postings": {
+   "https://wise.jobs/job/apac-chief-information-security-officer-in-singapore-jid-4615": "APAC Chief Information Security Officer",
+   "https://wise.jobs/job/treasury-operations-specialist-in-singapore-jid-3724": "Treasury Operations Specialist",
+   "https://wise.jobs/job/fincrime-operations-senior-lead-aml-investigations-in-kuala-lumpur-jid-4285": "FinCrime Operations Senior Lead - AML Investigations",
+   "https://wise.jobs/job/fincrime-operations-team-lead-aml-investigations-in-kuala-lumpur-jid-3574": "FinCrime Operations Team Lead - AML Investigations",
+   "https://wise.jobs/job/sar-quality-assurance-specialist-in-austin-jid-4394": "SAR Quality assurance specialist",
+   "https://wise.jobs/job/senior-communications-pr-manager-wise-platform-northam-in-austin-jid-4614": "Senior Communications (PR) Manager - Wise Platform, NorthAm",
+   "https://wise.jobs/job/senior-implementation-manager-in-austin-jid-4542": "Senior Implementation Manager",
    "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-austin-jid-4613": "FinCrime Investigator - AML Investigations",
-   "https://wise.jobs/job/customer-support-team-lead-in-hyderabad-jid-4437": "Customer Support Team Lead",
-   "https://wise.jobs/job/senior-software-engineer-fraud-handling-in-budapest-jid-3384": "Senior Software Engineer - Fraud Handling",
-   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-tallinn-jid-4611": "FinCrime Quality Senior Specialist",
-   "https://wise.jobs/job/fincrime-quality-team-lead-in-tallinn-jid-4612": "FinCrime Quality Team Lead",
-   "https://wise.jobs/job/staff-content-designer-fincrime-aup-in-london-jid-4581": "Staff Content Designer, Fincrime - AUP",
-   "https://wise.jobs/job/senior-product-designer-verification-in-london-jid-1544": "Senior Product Designer - Verification",
-   "https://wise.jobs/job/senior-staff-backend-engineer-ic4-in-hyderabad-jid-4141": "Senior/Staff Backend Engineer (IC4)",
-   "https://wise.jobs/job/internal-audit-manager-technology-in-london-jid-4610": "Internal Audit Manager - Technology",
-   "https://wise.jobs/job/high-volume-business-support-specialist-in-sao-paulo-jid-4467": "High Volume Business Support Specialist",
-   "https://wise.jobs/job/regional-risk-lead-emea-maternity-cover-in-london-jid-4254": "Regional Risk Lead - EMEA - maternity cover",
-   "https://wise.jobs/job/internal-audit-technology-lead-india-in-hyderabad-jid-4277": "Internal Audit Technology Lead - India"
+   "https://wise.jobs/job/senior-creative-planner-in-london-jid-3974": "Senior Creative Planner",
+   "https://wise.jobs/job/head-of-risk-for-assets-in-london-jid-3861": "Head of Risk for Assets",
+   "https://wise.jobs/job/engineering-lead-api-experience-in-london-jid-4529": "Engineering Lead - API Experience"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-03T15:18:41+00:00",
+  "checked": "2026-12-04T06:01:22+00:00",
   "error": null,
-  "changed_on": "2026-12-03",
+  "changed_on": "2026-12-04",
   "new_links": {
-   "https://wise.jobs/job/customer-support-team-lead-in-hyderabad-jid-4437": "Customer Support Team Lead",
-   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-tallinn-jid-4611": "FinCrime Quality Senior Specialist",
-   "https://wise.jobs/job/fincrime-quality-team-lead-in-tallinn-jid-4612": "FinCrime Quality Team Lead"
+   "https://wise.jobs/job/sar-quality-assurance-specialist-in-austin-jid-4394": "SAR Quality assurance specialist",
+   "https://wise.jobs/job/senior-communications-pr-manager-wise-platform-northam-in-austin-jid-4614": "Senior Communications (PR) Manager - Wise Platform, NorthAm",
+   "https://wise.jobs/job/senior-implementation-manager-in-austin-jid-4542": "Senior Implementation Manager",
+   "https://wise.jobs/job/senior-creative-planner-in-london-jid-3974": "Senior Creative Planner"
   },
-  "new_on": "2026-12-03"
+  "new_on": "2026-12-04"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -86,7 +86,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-03T15:18:41+00:00",
+  "checked": "2026-12-04T06:01:22+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -103,7 +103,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-03T15:18:41+00:00",
+  "checked": "2026-12-04T06:01:22+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -112,7 +112,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "5932b151ad469be06d82909b24973fefc6b79ee3",
+  "hash": "726f9d4b04761381dad60c1ea4d4b62b6fa00d11",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-product-management-1100093289/": "Manager - Product Management",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078043/": "Registrar - Endocrinology",
@@ -127,12 +127,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-03T15:18:41+00:00",
+  "checked": "2026-12-04T06:01:22+00:00",
   "error": null,
-  "changed_on": "2026-12-03",
-  "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-product-management-1100093289/": "Manager - Product Management"
-  },
+  "changed_on": "2026-12-04",
+  "new_links": {},
   "new_on": "2026-12-03"
  }
 }
