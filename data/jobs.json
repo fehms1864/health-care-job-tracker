@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:27:34+00:00",
+ "generated_at": "2026-12-05T20:55:15+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -179,7 +179,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e1927944f0243e",
@@ -203,7 +204,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e4bfae9b9e48ec",
@@ -226,7 +228,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "fbfe34283591b2",
@@ -294,7 +297,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "5f0b0c02e5c6ed",
@@ -316,7 +320,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7bb56de377215a",
@@ -340,7 +345,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4757f1e543ac0a",
@@ -362,7 +368,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8efefa8fe04866",
@@ -409,7 +416,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "bede847df4126b",
@@ -432,7 +440,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "15ff1c6c2ee582",
@@ -454,7 +463,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ff3e2c4bc746c2",
@@ -476,7 +486,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "01b5970da64040",
@@ -520,7 +531,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8e06fad9a8cdfc",
@@ -542,7 +554,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "919191a46ea498",
@@ -585,49 +598,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "0bfec5394183c3",
-   "company": "GSK",
-   "region": "UK",
-   "title": "Medical Information Manager",
-   "location": "UK – London – New Oxford Street",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Medical-Information-Manager_452062-1",
-   "posted": "2 Days Ago",
-   "posted_date": "2026-12-03",
-   "posted_approx": false,
-   "first_seen": "2026-12-05",
-   "score": 11,
-   "hits": [
-    "medical"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "ec422a9bc03802",
-   "company": "GSK",
-   "region": "UK",
-   "title": "Principal Medical Writer",
-   "location": "4 Locations",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Durham-Blackwell-Street/Principal-Medical-Writer_452140-1",
-   "posted": "11 Days Ago",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-12-05",
-   "score": 11,
-   "hits": [
-    "medical"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "6a5db357579085",
@@ -650,6 +622,50 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "0bfec5394183c3",
+   "company": "GSK",
+   "region": "UK",
+   "title": "Medical Information Manager",
+   "location": "UK – London – New Oxford Street",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Medical-Information-Manager_452062-1",
+   "posted": "2 Days Ago",
+   "posted_date": "2026-12-03",
+   "posted_approx": false,
+   "first_seen": "2026-12-05",
+   "score": 11,
+   "hits": [
+    "medical"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "ec422a9bc03802",
+   "company": "GSK",
+   "region": "UK",
+   "title": "Principal Medical Writer",
+   "location": "4 Locations",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Durham-Blackwell-Street/Principal-Medical-Writer_452140-1",
+   "posted": "11 Days Ago",
+   "posted_date": "2026-11-24",
+   "posted_approx": false,
+   "first_seen": "2026-12-05",
+   "score": 11,
+   "hits": [
+    "medical"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "9d75a88a67bce1",
@@ -690,7 +706,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e1734b2e4ff67b",
@@ -709,7 +726,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "d9609830811078",
@@ -728,7 +746,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7889641d701317",
@@ -747,7 +766,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "6b557840dd97ed",
@@ -766,7 +786,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "254078c073898d",
@@ -785,7 +806,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ec2b16bd6a78c2",
@@ -804,7 +826,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "77f7ea1ee6d2f7",
@@ -823,7 +846,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "1b281ad19de398",
@@ -842,7 +866,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8db16256e7252a",
@@ -861,7 +886,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3a4bb6c9180b90",
@@ -880,7 +906,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ebd821a9a4a0eb",
@@ -4405,7 +4432,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a4f244b4886d9f",
@@ -5352,13 +5380,13 @@
    "baseline": false
   },
   {
-   "id": "3ba36361cf7c50",
+   "id": "7ee46a74ea1a3b",
    "company": "Databricks",
    "region": "UK",
    "title": "Deployment Strategist",
    "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
-   "posted": "2026-11-26T06:57:02-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
+   "posted": "2026-11-26T06:59:24-05:00",
    "posted_date": "2026-11-26",
    "posted_approx": false,
    "first_seen": "2026-11-26",
@@ -5373,13 +5401,13 @@
    "baseline": false
   },
   {
-   "id": "7ee46a74ea1a3b",
+   "id": "3ba36361cf7c50",
    "company": "Databricks",
    "region": "UK",
    "title": "Deployment Strategist",
    "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
-   "posted": "2026-11-26T06:59:24-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
+   "posted": "2026-11-26T06:57:02-05:00",
    "posted_date": "2026-11-26",
    "posted_approx": false,
    "first_seen": "2026-11-26",
@@ -7242,25 +7270,6 @@
    "baseline": false
   },
   {
-   "id": "057d182e26b33d",
-   "company": "Fractal Analytics",
-   "region": "UK",
-   "title": "Principal Account Lead – Insurance Domain",
-   "location": "London",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
-   "posted": "11 Days Ago",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 4,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "31b05597740bf0",
    "company": "Stripe",
    "region": "UK",
@@ -7280,6 +7289,26 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "057d182e26b33d",
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "title": "Principal Account Lead – Insurance Domain",
+   "location": "London",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
+   "posted": "11 Days Ago",
+   "posted_date": "2026-11-24",
+   "posted_approx": false,
+   "first_seen": "2026-11-24",
+   "score": 4,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e6eb25e698147d",
@@ -12470,7 +12499,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "9e2557a7728ba9",
@@ -40620,7 +40650,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4ef5b33480d270",
@@ -44085,14 +44116,14 @@
    "baseline": false
   },
   {
-   "id": "a8be7cd2eb02f7",
+   "id": "cc79a4f82bba3e",
    "company": "Datadog",
    "region": "UK",
    "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-   "location": "London, United Kingdom / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
-   "url": "https://careers.datadoghq.com/detail/8219989/?gh_jid=8219989",
-   "posted": "2026-09-21T04:54:47-04:00",
-   "posted_date": "2026-09-21",
+   "location": "United Kingdom, Remote / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
+   "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733",
+   "posted": "2026-09-18T05:55:33-04:00",
+   "posted_date": "2026-09-18",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 2,
@@ -44104,14 +44135,14 @@
    "baseline": false
   },
   {
-   "id": "cc79a4f82bba3e",
+   "id": "a8be7cd2eb02f7",
    "company": "Datadog",
    "region": "UK",
    "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-   "location": "United Kingdom, Remote / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
-   "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733",
-   "posted": "2026-09-18T05:55:33-04:00",
-   "posted_date": "2026-09-18",
+   "location": "London, United Kingdom / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
+   "url": "https://careers.datadoghq.com/detail/8219989/?gh_jid=8219989",
+   "posted": "2026-09-21T04:54:47-04:00",
+   "posted_date": "2026-09-21",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 2,
@@ -44492,6 +44523,13 @@
    "alert": false
   },
   {
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "KPMG",
    "region": "UK",
    "url": "https://kpmg.com/uk/en/careers.html",
@@ -44625,6 +44663,13 @@
    "alert": true
   },
   {
+   "company": "Zendesk",
+   "region": "UK",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Darktrace",
    "region": "UK",
    "url": "https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal",
@@ -44713,6 +44758,13 @@
    "url": "https://www.linkedin.com/jobs/search/?keywords=%22Fujifilm%20UK%22",
    "kind": "linkedin",
    "note": "",
+   "alert": false
+  },
+  {
+   "company": "GSK",
+   "region": "UK",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
+   "kind": "feed_error",
    "alert": false
   },
   {
@@ -44845,6 +44897,13 @@
    "company": "Philips",
    "region": "NL",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Roche NL",
+   "region": "NL",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
    "kind": "feed_error",
    "alert": false
   },
@@ -45152,6 +45211,26 @@
   },
   {
    "companies": [
+    "Fractal Analytics"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "GSK"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "ICON"
    ],
    "source": "workday",
@@ -45270,6 +45349,16 @@
   },
   {
    "companies": [
+    "Roche NL"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Telus Health"
    ],
    "source": "workday",
@@ -45304,6 +45393,16 @@
    ],
    "source": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Zendesk"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -45356,7 +45455,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 668,
+   "total": 667,
    "in_region": 44,
    "kept": 9
   },
@@ -45689,16 +45788,6 @@
   },
   {
    "companies": [
-    "Fractal Analytics"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 7,
-   "in_region": 7,
-   "kept": 2
-  },
-  {
-   "companies": [
     "GE HealthCare Middle East"
    ],
    "source": "workday",
@@ -45706,16 +45795,6 @@
    "total": 7,
    "in_region": 7,
    "kept": 3
-  },
-  {
-   "companies": [
-    "GSK"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 100,
-   "in_region": 100,
-   "kept": 25
   },
   {
    "companies": [
@@ -46122,16 +46201,6 @@
   },
   {
    "companies": [
-    "Roche NL"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 2,
-   "in_region": 2,
-   "kept": 1
-  },
-  {
-   "companies": [
     "Salesforce"
    ],
    "source": "workday",
@@ -46260,8 +46329,8 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 356,
-   "in_region": 94,
+   "total": 355,
+   "in_region": 93,
    "kept": 4
   },
   {
@@ -46381,7 +46450,7 @@
    "source": "page",
    "error": null,
    "total": 11,
-   "in_region": 4,
+   "in_region": 5,
    "kept": 1,
    "method": "structured data on job pages"
   },
@@ -46417,16 +46486,6 @@
   },
   {
    "companies": [
-    "Zendesk"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 15,
-   "in_region": 15,
-   "kept": 3
-  },
-  {
-   "companies": [
     "ZorgDomein"
    ],
    "source": "recruitee",
@@ -46440,7 +46499,7 @@
   "companies": 215,
   "feeds": 126,
   "jobs": 1939,
-  "new_today": 34,
+  "new_today": 0,
   "pages": 5
  },
  "coverage": {
