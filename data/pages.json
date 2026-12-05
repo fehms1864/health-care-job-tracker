@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-04T21:12:46+00:00",
+  "checked": "2026-12-05T14:27:34+00:00",
   "error": null,
   "changed_on": "2026-12-04",
   "new_links": {},
@@ -35,8 +35,10 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "5ccb6775070603ce45ca0e0fe0892a07b6ef1b41",
+  "hash": "764ed6d7fe58b00adf68a0c25472bdc110a7103b",
   "postings": {
+   "https://wise.jobs/job/apac-regional-information-security-officer-in-singapore-jid-4615": "APAC Regional Information Security Officer",
+   "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-sao-paulo-jid-4374": "FinCrime Investigator - AML Investigations",
    "https://wise.jobs/job/senior-data-analyst-crm-analytics-in-london-jid-2679": "Senior Data Analyst - CRM Analytics",
    "https://wise.jobs/job/kyc-operations-senior-analysts-deactivations-in-sao-paulo-jid-4623": "KYC Operations Senior Analysts - Deactivations",
    "https://wise.jobs/job/cs-social-media-specialist-in-sao-paulo-jid-4596": "CS Social Media Specialist",
@@ -45,22 +47,17 @@
    "https://wise.jobs/job/associate-tech-recruiter-in-sao-paulo-jid-4620": "Associate Tech Recruiter",
    "https://wise.jobs/job/principal-product-manager-agentic-support-automation-in-london-jid-4619": "Principal Product Manager - Agentic Support Automation",
    "https://wise.jobs/job/software-engineer-gbp-in-tallinn-jid-4618": "Software Engineer - GBP",
-   "https://wise.jobs/job/global-mobility-specialist-in-hyderabad-jid-4617": "Global Mobility Specialist",
-   "https://wise.jobs/job/global-immigration-specialist-in-hyderabad-jid-4616": "Global Immigration Specialist",
-   "https://wise.jobs/job/apac-chief-information-security-officer-in-singapore-jid-4615": "APAC Chief Information Security Officer"
+   "https://wise.jobs/job/global-mobility-specialist-in-hyderabad-jid-4617": "Global Mobility Specialist"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-04T21:12:46+00:00",
+  "checked": "2026-12-05T14:27:34+00:00",
   "error": null,
-  "changed_on": "2026-12-04",
+  "changed_on": "2026-12-05",
   "new_links": {
-   "https://wise.jobs/job/cs-social-media-specialist-in-sao-paulo-jid-4596": "CS Social Media Specialist",
-   "https://wise.jobs/job/principal-product-manager-agentic-support-automation-in-london-jid-4619": "Principal Product Manager - Agentic Support Automation",
-   "https://wise.jobs/job/global-mobility-specialist-in-hyderabad-jid-4617": "Global Mobility Specialist",
-   "https://wise.jobs/job/global-immigration-specialist-in-hyderabad-jid-4616": "Global Immigration Specialist"
+   "https://wise.jobs/job/apac-regional-information-security-officer-in-singapore-jid-4615": "APAC Regional Information Security Officer"
   },
-  "new_on": "2026-12-04"
+  "new_on": "2026-12-05"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -86,12 +83,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-04T21:12:46+00:00",
+  "checked": "2026-12-05T14:27:34+00:00",
   "error": null,
   "changed_on": "2026-12-04",
-  "new_links": {
-   "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)"
-  },
+  "new_links": {},
   "new_on": "2026-12-04"
  },
  "https://careers.shezlong.com/": {
@@ -105,7 +100,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-04T21:12:46+00:00",
+  "checked": "2026-12-05T14:27:34+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -114,7 +109,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "16e39dbe9f9edd1a35ce7a56b5b6ba05932f5b42",
+  "hash": "821361802179cebc030437bd2ea9640fe9f97443",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-product-management-1100093289/": "Manager - Product Management",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078043/": "Registrar - Endocrinology",
@@ -129,9 +124,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-04T21:12:46+00:00",
+  "checked": "2026-12-05T14:27:34+00:00",
   "error": null,
-  "changed_on": "2026-12-04",
+  "changed_on": "2026-12-05",
   "new_links": {},
   "new_on": "2026-12-03"
  }
