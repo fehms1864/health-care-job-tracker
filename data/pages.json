@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-05T20:55:15+00:00",
+  "checked": "2026-12-06T14:29:29+00:00",
   "error": null,
   "changed_on": "2026-12-04",
   "new_links": {},
@@ -35,7 +35,7 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "a3f3aeb795eb117f4792606d91f3fc00d9b26d49",
+  "hash": "4c1c9b972ee26bdb1d9c935a8b2d166bf29b4dee",
   "postings": {
    "https://wise.jobs/job/sr-platform-engineer-i-cloud-foundation-in-london-jid-4425": "Sr Platform Engineer I - Cloud Foundation",
    "https://wise.jobs/job/apac-regional-information-security-officer-in-singapore-jid-4615": "APAC Regional Information Security Officer",
@@ -51,12 +51,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-05T20:55:15+00:00",
+  "checked": "2026-12-06T14:29:29+00:00",
   "error": null,
-  "changed_on": "2026-12-05",
-  "new_links": {
-   "https://wise.jobs/job/apac-regional-information-security-officer-in-singapore-jid-4615": "APAC Regional Information Security Officer"
-  },
+  "changed_on": "2026-12-06",
+  "new_links": {},
   "new_on": "2026-12-05"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
@@ -83,7 +81,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-05T20:55:15+00:00",
+  "checked": "2026-12-06T14:29:29+00:00",
   "error": null,
   "changed_on": "2026-12-04",
   "new_links": {},
@@ -100,7 +98,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-05T20:55:15+00:00",
+  "checked": "2026-12-06T14:29:29+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -109,8 +107,9 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "c6a015480d2db402a9399fb5cb57a23a4f7afce6",
+  "hash": "99c554675f5364fe74e356112defddc3721d08a4",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-product-management-1100093289/": "Manager - Product Management",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078043/": "Registrar - Endocrinology",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078044/": "Registrar - Endocrinology",
@@ -119,15 +118,16 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-specialist-physiotherapy-home-healthcare-1100093228/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-associate-sme-account-management-rm-pipeline-1100092204/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100073541/": "Manager - Pre Authorization (Pipeline)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-internal-medicine-1100063752/": "Senior Registrar - Internal Medicine",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-innovation-1100088833/": "Coop - Design & Innovation"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-internal-medicine-1100063752/": "Senior Registrar - Internal Medicine"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-05T20:55:15+00:00",
+  "checked": "2026-12-06T14:29:29+00:00",
   "error": null,
-  "changed_on": "2026-12-05",
-  "new_links": {},
-  "new_on": "2026-12-03"
+  "changed_on": "2026-12-06",
+  "new_links": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)"
+  },
+  "new_on": "2026-12-06"
  }
 }
