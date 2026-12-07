@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "6a5a230b3abcf0e3c1d395973e18f1ffb1416116",
+  "hash": "3f0a824aec19ad15f3ac9270079ab05a9bcc3e94",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,41 +26,47 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-06T20:56:18+00:00",
+  "checked": "2026-12-07T17:09:22+00:00",
   "error": null,
-  "changed_on": "2026-12-06",
+  "changed_on": "2026-12-07",
   "new_links": {},
   "new_on": "2026-11-05"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "6de9f1247bf06e1ba13ca89f031f7d04bd35b819",
+  "hash": "5dda92c4dc28d024ee8b5011a7113c25f0a7ed96",
   "postings": {
-   "https://wise.jobs/job/sr-platform-engineer-i-cloud-foundation-in-london-jid-4425": "Sr Platform Engineer I - Cloud Foundation",
-   "https://wise.jobs/job/apac-regional-information-security-officer-in-singapore-jid-4615": "APAC Regional Information Security Officer",
-   "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-sao-paulo-jid-4374": "FinCrime Investigator - AML Investigations",
-   "https://wise.jobs/job/senior-data-analyst-crm-analytics-in-london-jid-2679": "Senior Data Analyst - CRM Analytics",
-   "https://wise.jobs/job/kyc-operations-senior-analysts-deactivations-in-sao-paulo-jid-4623": "KYC Operations Senior Analysts - Deactivations",
-   "https://wise.jobs/job/cs-social-media-specialist-in-sao-paulo-jid-4596": "CS Social Media Specialist",
-   "https://wise.jobs/job/senior-product-manager-aml-investigator-experience-in-london-jid-4622": "Senior Product Manager - AML Investigator Experience",
-   "https://wise.jobs/job/senior-software-engineer-ii-risk-control-and-governance-in-london-jid-4621": "Senior Software Engineer II - Risk Control & Governance",
-   "https://wise.jobs/job/associate-tech-recruiter-in-sao-paulo-jid-4620": "Associate Tech Recruiter",
-   "https://wise.jobs/job/principal-product-manager-agentic-support-automation-in-london-jid-4619": "Principal Product Manager - Agentic Support Automation",
-   "https://wise.jobs/job/software-engineer-gbp-in-tallinn-jid-4618": "Software Engineer - GBP"
+   "https://wise.jobs/job/analytics-manager-crm-in-london-jid-4626": "Analytics Manager - CRM",
+   "https://wise.jobs/job/senior-analyst-organic-acquisition-in-london-jid-4625": "Senior Analyst - Organic Acquisition",
+   "https://wise.jobs/job/senior-software-engineer-cloud-platform-in-tallinn-jid-4458": "Senior Software Engineer - Cloud Platform",
+   "https://wise.jobs/job/senior-business-development-manager-nordics-in-london-jid-4005": "Senior Business Development Manager, Nordics",
+   "https://wise.jobs/job/senior-software-engineer-risk-intelligence-platform-in-budapest-jid-4466": "Senior Software Engineer - Risk Intelligence Platform",
+   "https://wise.jobs/job/senior-software-engineer-payment-processing-platform-in-tallinn-jid-3003": "Senior Software Engineer - Payment Processing Platform",
+   "https://wise.jobs/job/senior-software-engineer-fincrime-reporting-in-tallinn-jid-3660": "Senior Software Engineer - Fincrime Reporting",
+   "https://wise.jobs/job/senior-software-engineer-fraud-handling-in-budapest-jid-3384": "Senior Software Engineer - Fraud Handling",
+   "https://wise.jobs/job/senior-software-engineer-i-risk-control-and-governance-in-london-jid-4384": "Senior Software Engineer I - Risk Control & Governance",
+   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-tallinn-jid-4611": "FinCrime Quality Senior Specialist",
+   "https://wise.jobs/job/fincrime-quality-team-lead-in-tallinn-jid-4612": "FinCrime Quality Team Lead",
+   "https://wise.jobs/job/customer-support-senior-team-lead-in-hyderabad-jid-4624": "Customer Support Senior Team Lead"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-06T20:56:18+00:00",
+  "checked": "2026-12-07T17:09:22+00:00",
   "error": null,
-  "changed_on": "2026-12-06",
-  "new_links": {},
-  "new_on": "2026-12-05"
+  "changed_on": "2026-12-07",
+  "new_links": {
+   "https://wise.jobs/job/senior-analyst-organic-acquisition-in-london-jid-4625": "Senior Analyst - Organic Acquisition",
+   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-tallinn-jid-4611": "FinCrime Quality Senior Specialist",
+   "https://wise.jobs/job/fincrime-quality-team-lead-in-tallinn-jid-4612": "FinCrime Quality Team Lead",
+   "https://wise.jobs/job/customer-support-senior-team-lead-in-hyderabad-jid-4624": "Customer Support Senior Team Lead"
+  },
+  "new_on": "2026-12-07"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "ac67b0c4ea612eaed7af4216008f27f80421fbb7",
+  "hash": "4b2d3614ecb423da67edb49fffb9e3223dfc6a1c",
   "postings": {
    "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-us-treasuries/": "Quantitative Strategist - Systematic US Treasuries",
@@ -81,9 +87,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-06T20:56:18+00:00",
+  "checked": "2026-12-07T17:09:22+00:00",
   "error": null,
-  "changed_on": "2026-12-04",
+  "changed_on": "2026-12-07",
   "new_links": {},
   "new_on": "2026-12-04"
  },
@@ -98,7 +104,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-06T20:56:18+00:00",
+  "checked": "2026-12-07T17:09:22+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -107,27 +113,30 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "dee9e25c87a69bb165e5b900ce7acfc196257d2d",
+  "hash": "cb69f6c3c94a271a0aaa9d7d9189d54e27e83849",
   "postings": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-product-management-1100093289/": "Manager - Product Management",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078043/": "Registrar - Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100078044/": "Registrar - Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-endocrinology-1100085227/": "Registrar – Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-associate-call-center-outsource-pipeline-1100087868/": "Senior Associate - Call Center (Outsource) Pipeline",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-specialist-physiotherapy-home-healthcare-1100093228/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-associate-sme-account-management-rm-pipeline-1100092204/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100073541/": "Manager - Pre Authorization (Pipeline)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-internal-medicine-1100063752/": "Senior Registrar - Internal Medicine"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/technician-neurodiagnostics-1100089353/": "Technician - Neurodiagnostics",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-specialist-audiology-1100091161/": "Assistant Specialist - Audiology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/technician-ophthalmology-1100089374/": "Technician - Ophthalmology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-internal-medicine-1100077992/": "Registrar - Internal Medicine",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-endocrinology-1100045647/": "Senior Registrar - Endocrinology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-endocrinology-1100076840/": "Senior Registrar - Endocrinology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-family-medicine-1100077993/": "Registrar - Family Medicine",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-family-medicine-1100077995/": "Registrar - Family Medicine",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-pediatrics-1100063290/": "Senior Registrar - Pediatrics",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-family-medicine-1100063530/": "Senior Registrar - Family Medicine"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-06T20:56:18+00:00",
+  "checked": "2026-12-07T17:09:22+00:00",
   "error": null,
-  "changed_on": "2026-12-06",
+  "changed_on": "2026-12-07",
   "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-specialist-audiology-1100091161/": "Assistant Specialist - Audiology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-endocrinology-1100045647/": "Senior Registrar - Endocrinology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-endocrinology-1100076840/": "Senior Registrar - Endocrinology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-pediatrics-1100063290/": "Senior Registrar - Pediatrics"
   },
-  "new_on": "2026-12-06"
+  "new_on": "2026-12-07"
  }
 }
