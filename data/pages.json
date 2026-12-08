@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "3f0a824aec19ad15f3ac9270079ab05a9bcc3e94",
+  "hash": "a3f5c7ae523e8d4276c881e33df14edf80ede640",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,17 +26,21 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-07T17:09:22+00:00",
+  "checked": "2026-12-08T02:35:46+00:00",
   "error": null,
-  "changed_on": "2026-12-07",
+  "changed_on": "2026-12-08",
   "new_links": {},
   "new_on": "2026-11-05"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "5dda92c4dc28d024ee8b5011a7113c25f0a7ed96",
+  "hash": "d1a3bd80e500214b0e8df7b245356bb3a5334357",
   "postings": {
+   "https://wise.jobs/job/fincrime-operations-senior-lead-aml-investigations-in-kuala-lumpur-jid-4285": "FinCrime Operations Senior Lead - AML Investigations",
+   "https://wise.jobs/job/fincrime-operations-team-lead-aml-investigations-in-kuala-lumpur-jid-3574": "FinCrime Operations Team Lead - AML Investigations",
+   "https://wise.jobs/job/kyc-operations-team-lead-deactivations-in-sao-paulo-jid-4628": "KYC Operations Team Lead - Deactivations",
+   "https://wise.jobs/job/compliance-senior-specialist-fincrime-operations-in-tallinn-jid-4627": "Compliance Senior Specialist - FinCrime Operations",
    "https://wise.jobs/job/analytics-manager-crm-in-london-jid-4626": "Analytics Manager - CRM",
    "https://wise.jobs/job/senior-analyst-organic-acquisition-in-london-jid-4625": "Senior Analyst - Organic Acquisition",
    "https://wise.jobs/job/senior-software-engineer-cloud-platform-in-tallinn-jid-4458": "Senior Software Engineer - Cloud Platform",
@@ -44,24 +48,17 @@
    "https://wise.jobs/job/senior-software-engineer-risk-intelligence-platform-in-budapest-jid-4466": "Senior Software Engineer - Risk Intelligence Platform",
    "https://wise.jobs/job/senior-software-engineer-payment-processing-platform-in-tallinn-jid-3003": "Senior Software Engineer - Payment Processing Platform",
    "https://wise.jobs/job/senior-software-engineer-fincrime-reporting-in-tallinn-jid-3660": "Senior Software Engineer - Fincrime Reporting",
-   "https://wise.jobs/job/senior-software-engineer-fraud-handling-in-budapest-jid-3384": "Senior Software Engineer - Fraud Handling",
-   "https://wise.jobs/job/senior-software-engineer-i-risk-control-and-governance-in-london-jid-4384": "Senior Software Engineer I - Risk Control & Governance",
-   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-tallinn-jid-4611": "FinCrime Quality Senior Specialist",
-   "https://wise.jobs/job/fincrime-quality-team-lead-in-tallinn-jid-4612": "FinCrime Quality Team Lead",
-   "https://wise.jobs/job/customer-support-senior-team-lead-in-hyderabad-jid-4624": "Customer Support Senior Team Lead"
+   "https://wise.jobs/job/senior-software-engineer-fraud-handling-in-budapest-jid-3384": "Senior Software Engineer - Fraud Handling"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-07T17:09:22+00:00",
+  "checked": "2026-12-08T02:35:46+00:00",
   "error": null,
-  "changed_on": "2026-12-07",
+  "changed_on": "2026-12-08",
   "new_links": {
-   "https://wise.jobs/job/senior-analyst-organic-acquisition-in-london-jid-4625": "Senior Analyst - Organic Acquisition",
-   "https://wise.jobs/job/fincrime-quality-senior-specialist-in-tallinn-jid-4611": "FinCrime Quality Senior Specialist",
-   "https://wise.jobs/job/fincrime-quality-team-lead-in-tallinn-jid-4612": "FinCrime Quality Team Lead",
-   "https://wise.jobs/job/customer-support-senior-team-lead-in-hyderabad-jid-4624": "Customer Support Senior Team Lead"
+   "https://wise.jobs/job/compliance-senior-specialist-fincrime-operations-in-tallinn-jid-4627": "Compliance Senior Specialist - FinCrime Operations"
   },
-  "new_on": "2026-12-07"
+  "new_on": "2026-12-08"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -87,7 +84,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-07T17:09:22+00:00",
+  "checked": "2026-12-08T02:35:46+00:00",
   "error": null,
   "changed_on": "2026-12-07",
   "new_links": {},
@@ -104,7 +101,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-07T17:09:22+00:00",
+  "checked": "2026-12-08T02:35:46+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -113,7 +110,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "cb69f6c3c94a271a0aaa9d7d9189d54e27e83849",
+  "hash": "00f87abb1e00b444d4d33b4b8fed56074b306a4b",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/technician-neurodiagnostics-1100089353/": "Technician - Neurodiagnostics",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-specialist-audiology-1100091161/": "Assistant Specialist - Audiology",
@@ -128,15 +125,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-07T17:09:22+00:00",
+  "checked": "2026-12-08T02:35:46+00:00",
   "error": null,
-  "changed_on": "2026-12-07",
-  "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-specialist-audiology-1100091161/": "Assistant Specialist - Audiology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-endocrinology-1100045647/": "Senior Registrar - Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-endocrinology-1100076840/": "Senior Registrar - Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-pediatrics-1100063290/": "Senior Registrar - Pediatrics"
-  },
+  "changed_on": "2026-12-08",
+  "new_links": {},
   "new_on": "2026-12-07"
  }
 }
