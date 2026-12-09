@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-08T23:46:58+00:00",
+  "checked": "2026-12-09T19:02:56+00:00",
   "error": null,
   "changed_on": "2026-12-08",
   "new_links": {},
@@ -35,35 +35,38 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "8d223bf9ad6be6baad0b4ac44cdbdae8f47ca4db",
+  "hash": "05afa41c212c6cb74f4b9c4dedae89a4e18c6f7b",
   "postings": {
-   "https://wise.jobs/job/workday-specialist-people-technology-in-sao-paulo-jid-4300": "Workday Specialist- People Technology",
-   "https://wise.jobs/job/senior-finance-controller-in-austin-jid-4637": "Senior Finance Controller",
-   "https://wise.jobs/job/data-science-lead-kyc-onboarding-in-london-jid-4330": "Data Science Lead – KYC/Onboarding",
-   "https://wise.jobs/job/partner-operations-manager-in-austin-jid-3412": "Partner Operations Manager",
-   "https://wise.jobs/job/senior-software-engineer-i-product-eligibility-in-london-jid-4131": "Senior Software Engineer I - Product Eligibility",
-   "https://wise.jobs/job/head-of-compliance-turkey-in-levent-jid-4635": "Head of Compliance - Turkey",
-   "https://wise.jobs/job/social-media-customer-support-specialist-in-tallinn-jid-4634": "Social Media Customer Support Specialist",
-   "https://wise.jobs/job/payops-risk-and-controls-associate-manager-in-tallinn-jid-3972": "PayOps Risk & Controls Associate Manager",
-   "https://wise.jobs/job/high-value-business-support-specialist-in-sao-paulo-jid-4467": "High Value Business Support Specialist",
-   "https://wise.jobs/job/senior-product-data-analyst-wise-platform-send-for-partners-in-london-jid-4472": "Senior Product Data Analyst - WISE Platform - Send for Partners",
-   "https://wise.jobs/job/accounting-operations-master-data-lead-in-tallinn-jid-4632": "Accounting Operations - Master Data Lead",
-   "https://wise.jobs/job/accounting-operations-master-data-senior-specialist-in-tallinn-jid-4633": "Accounting Operations - Master Data Senior Specialist"
+   "https://wise.jobs/job/lead-data-scientist-ml-research-lab-in-london-jid-4642": "Lead Data Scientist - ML Research Lab",
+   "https://wise.jobs/job/analytics-manager-marketing-science-in-london-jid-2295": "Analytics Manager - Marketing Science",
+   "https://wise.jobs/job/kyc-operations-senior-analysts-deactivations-in-sao-paulo-jid-4623": "KYC Operations Senior Analysts - Deactivations",
+   "https://wise.jobs/job/senior-software-developer-wise-platform-in-london-jid-3781": "Senior Software Developer - Wise Platform",
+   "https://wise.jobs/job/sr-business-development-manager-workforce-management-in-new-york-jid-4256": "Sr. Business Development Manager - Workforce Management",
+   "https://wise.jobs/job/principal-product-manager-eu-and-uk-money-movement-in-london-jid-4641": "Principal Product Manager - EU & UK Money Movement",
+   "https://wise.jobs/job/business-operations-manager-wise-platform-in-london-jid-4640": "Business Operations Manager - Wise Platform",
+   "https://wise.jobs/job/staff-analyst-servicing-in-london-jid-4499": "Staff Analyst - Servicing",
+   "https://wise.jobs/job/staff-product-analyst-product-growth-in-london-jid-4496": "Staff Product Analyst – Product Growth",
+   "https://wise.jobs/job/staff-analyst-operations-in-london-jid-4497": "Staff Analyst - Operations",
+   "https://wise.jobs/job/senior-software-engineer-ii-data-onboarding-and-reporting-in-london-jid-3904": "Senior Software Engineer II - Data Onboarding & Reporting"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-08T23:46:58+00:00",
+  "checked": "2026-12-09T19:02:56+00:00",
   "error": null,
-  "changed_on": "2026-12-08",
+  "changed_on": "2026-12-09",
   "new_links": {
-   "https://wise.jobs/job/workday-specialist-people-technology-in-sao-paulo-jid-4300": "Workday Specialist- People Technology"
+   "https://wise.jobs/job/principal-product-manager-eu-and-uk-money-movement-in-london-jid-4641": "Principal Product Manager - EU & UK Money Movement",
+   "https://wise.jobs/job/business-operations-manager-wise-platform-in-london-jid-4640": "Business Operations Manager - Wise Platform",
+   "https://wise.jobs/job/staff-analyst-servicing-in-london-jid-4499": "Staff Analyst - Servicing",
+   "https://wise.jobs/job/staff-product-analyst-product-growth-in-london-jid-4496": "Staff Product Analyst – Product Growth",
+   "https://wise.jobs/job/staff-analyst-operations-in-london-jid-4497": "Staff Analyst - Operations"
   },
-  "new_on": "2026-12-08"
+  "new_on": "2026-12-09"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "76e95bce3091dab51ecbd90fc2189e1c62e263d1",
+  "hash": "f93a2990bcff38aa7baa79b7c784879ba4c2c5bd",
   "postings": {
    "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-us-treasuries/": "Quantitative Strategist - Systematic US Treasuries",
@@ -84,9 +87,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-08T23:46:58+00:00",
+  "checked": "2026-12-09T19:02:56+00:00",
   "error": null,
-  "changed_on": "2026-12-08",
+  "changed_on": "2026-12-09",
   "new_links": {},
   "new_on": "2026-12-04"
  },
@@ -101,7 +104,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-08T23:46:58+00:00",
+  "checked": "2026-12-09T19:02:56+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -110,8 +113,10 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "e847f8759ead21478b399562ccadbb7aec06d51d",
+  "hash": "0cc0c89414258c400f4a8c8fbeab1c669efc3b5e",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-project-management-office-pipeline-1100093496/": "Manager - Project Management Office (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-business-performance-and-planning-1100093447/": "COOP - Business Performance and Planning",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-internal-medicine-1100077991/": "Registrar - Internal Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-family-medicine-1100093440/": "Registrar - Family Medicine",
@@ -119,16 +124,17 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-family-medicine-geriatrics-1100087433/": "Consultant – Family Medicine & Geriatrics",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-family-medicine-diabetology-1100087875/": "Consultant – Family Medicine (Diabetology)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-internal-medicine-adult-endocrinology-1100090718/": "Consultant - Internal Medicine & Adult Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/technician-neurodiagnostics-1100089353/": "Technician - Neurodiagnostics",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-specialist-audiology-1100091161/": "Assistant Specialist - Audiology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/technician-ophthalmology-1100089374/": "Technician - Ophthalmology"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/technician-neurodiagnostics-1100089353/": "Technician - Neurodiagnostics"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-08T23:46:58+00:00",
+  "checked": "2026-12-09T19:02:56+00:00",
   "error": null,
-  "changed_on": "2026-12-08",
-  "new_links": {},
-  "new_on": "2026-12-07"
+  "changed_on": "2026-12-09",
+  "new_links": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-project-management-office-pipeline-1100093496/": "Manager - Project Management Office (Pipeline)"
+  },
+  "new_on": "2026-12-09"
  }
 }
