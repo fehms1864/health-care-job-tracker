@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-09T19:02:56+00:00",
+  "checked": "2026-12-10T03:40:59+00:00",
   "error": null,
   "changed_on": "2026-12-08",
   "new_links": {},
@@ -35,8 +35,10 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "05afa41c212c6cb74f4b9c4dedae89a4e18c6f7b",
+  "hash": "1da72a89ecd28373ec0fa18498e5b932fc4731f4",
   "postings": {
+   "https://wise.jobs/job/finance-senior-manager-in-london-jid-4313": "Finance Senior Manager",
+   "https://wise.jobs/job/compliance-monitoring-and-testing-senior-specialist-in-sao-paulo-jid-4643": "Compliance Monitoring & Testing Senior Specialist",
    "https://wise.jobs/job/lead-data-scientist-ml-research-lab-in-london-jid-4642": "Lead Data Scientist - ML Research Lab",
    "https://wise.jobs/job/analytics-manager-marketing-science-in-london-jid-2295": "Analytics Manager - Marketing Science",
    "https://wise.jobs/job/kyc-operations-senior-analysts-deactivations-in-sao-paulo-jid-4623": "KYC Operations Senior Analysts - Deactivations",
@@ -45,23 +47,17 @@
    "https://wise.jobs/job/principal-product-manager-eu-and-uk-money-movement-in-london-jid-4641": "Principal Product Manager - EU & UK Money Movement",
    "https://wise.jobs/job/business-operations-manager-wise-platform-in-london-jid-4640": "Business Operations Manager - Wise Platform",
    "https://wise.jobs/job/staff-analyst-servicing-in-london-jid-4499": "Staff Analyst - Servicing",
-   "https://wise.jobs/job/staff-product-analyst-product-growth-in-london-jid-4496": "Staff Product Analyst – Product Growth",
-   "https://wise.jobs/job/staff-analyst-operations-in-london-jid-4497": "Staff Analyst - Operations",
-   "https://wise.jobs/job/senior-software-engineer-ii-data-onboarding-and-reporting-in-london-jid-3904": "Senior Software Engineer II - Data Onboarding & Reporting"
+   "https://wise.jobs/job/staff-product-analyst-product-growth-in-london-jid-4496": "Staff Product Analyst – Product Growth"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-09T19:02:56+00:00",
+  "checked": "2026-12-10T03:40:59+00:00",
   "error": null,
-  "changed_on": "2026-12-09",
+  "changed_on": "2026-12-10",
   "new_links": {
-   "https://wise.jobs/job/principal-product-manager-eu-and-uk-money-movement-in-london-jid-4641": "Principal Product Manager - EU & UK Money Movement",
-   "https://wise.jobs/job/business-operations-manager-wise-platform-in-london-jid-4640": "Business Operations Manager - Wise Platform",
-   "https://wise.jobs/job/staff-analyst-servicing-in-london-jid-4499": "Staff Analyst - Servicing",
-   "https://wise.jobs/job/staff-product-analyst-product-growth-in-london-jid-4496": "Staff Product Analyst – Product Growth",
-   "https://wise.jobs/job/staff-analyst-operations-in-london-jid-4497": "Staff Analyst - Operations"
+   "https://wise.jobs/job/compliance-monitoring-and-testing-senior-specialist-in-sao-paulo-jid-4643": "Compliance Monitoring & Testing Senior Specialist"
   },
-  "new_on": "2026-12-09"
+  "new_on": "2026-12-10"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -87,7 +83,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-09T19:02:56+00:00",
+  "checked": "2026-12-10T03:40:59+00:00",
   "error": null,
   "changed_on": "2026-12-09",
   "new_links": {},
@@ -104,7 +100,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-09T19:02:56+00:00",
+  "checked": "2026-12-10T03:40:59+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -113,7 +109,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "0cc0c89414258c400f4a8c8fbeab1c669efc3b5e",
+  "hash": "edf51bc5058822d91e76fbcf45070f71dcbeb4c5",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-project-management-office-pipeline-1100093496/": "Manager - Project Management Office (Pipeline)",
@@ -128,13 +124,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-09T19:02:56+00:00",
+  "checked": "2026-12-10T03:40:59+00:00",
   "error": null,
-  "changed_on": "2026-12-09",
-  "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-project-management-office-pipeline-1100093496/": "Manager - Project Management Office (Pipeline)"
-  },
+  "changed_on": "2026-12-10",
+  "new_links": {},
   "new_on": "2026-12-09"
  }
 }
