@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "bd246c493e4e864ae18cb41259a96b9838bb0624",
+  "hash": "d080833c0a1c16279624f20ecc281f010ede2082",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,36 +26,37 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-10T03:40:59+00:00",
+  "checked": "2026-12-10T20:57:43+00:00",
   "error": null,
-  "changed_on": "2026-12-08",
+  "changed_on": "2026-12-10",
   "new_links": {},
   "new_on": "2026-11-05"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "1da72a89ecd28373ec0fa18498e5b932fc4731f4",
+  "hash": "b358db26df639910df2249ed79fc965483b60005",
   "postings": {
-   "https://wise.jobs/job/finance-senior-manager-in-london-jid-4313": "Finance Senior Manager",
-   "https://wise.jobs/job/compliance-monitoring-and-testing-senior-specialist-in-sao-paulo-jid-4643": "Compliance Monitoring & Testing Senior Specialist",
-   "https://wise.jobs/job/lead-data-scientist-ml-research-lab-in-london-jid-4642": "Lead Data Scientist - ML Research Lab",
-   "https://wise.jobs/job/analytics-manager-marketing-science-in-london-jid-2295": "Analytics Manager - Marketing Science",
-   "https://wise.jobs/job/kyc-operations-senior-analysts-deactivations-in-sao-paulo-jid-4623": "KYC Operations Senior Analysts - Deactivations",
+   "https://wise.jobs/job/kyc-operations-senior-analyst-total-service-in-sao-paulo-jid-4649": "KYC Operations Senior Analyst - Total Service",
+   "https://wise.jobs/job/kyc-operations-senior-lead-global-business-in-sao-paulo-jid-4648": "KYC Operations Senior Lead - Global Business",
    "https://wise.jobs/job/senior-software-developer-wise-platform-in-london-jid-3781": "Senior Software Developer - Wise Platform",
-   "https://wise.jobs/job/sr-business-development-manager-workforce-management-in-new-york-jid-4256": "Sr. Business Development Manager - Workforce Management",
-   "https://wise.jobs/job/principal-product-manager-eu-and-uk-money-movement-in-london-jid-4641": "Principal Product Manager - EU & UK Money Movement",
-   "https://wise.jobs/job/business-operations-manager-wise-platform-in-london-jid-4640": "Business Operations Manager - Wise Platform",
-   "https://wise.jobs/job/staff-analyst-servicing-in-london-jid-4499": "Staff Analyst - Servicing",
-   "https://wise.jobs/job/staff-product-analyst-product-growth-in-london-jid-4496": "Staff Product Analyst – Product Growth"
+   "https://wise.jobs/job/senior-presales-consultant-online-platforms-in-austin-jid-4552": "Senior Presales Consultant - Online Platforms",
+   "https://wise.jobs/job/senior-software-engineer-i-finance-data-assurance-in-london-jid-4646": "Senior Software Engineer I - Finance Data Assurance",
+   "https://wise.jobs/job/business-development-manager-payouts-in-london-jid-4645": "Business Development Manager - Payouts",
+   "https://wise.jobs/job/treasury-operations-senior-team-lead-in-tallinn-jid-4644": "Treasury Operations Senior Team Lead",
+   "https://wise.jobs/job/head-of-finance-europe-in-brussels-jid-4428": "Head of Finance, Europe",
+   "https://wise.jobs/job/senior-operations-solutions-specialist-in-budapest-jid-4571": "Senior Operations Solutions Specialist",
+   "https://wise.jobs/job/senior-operations-solutions-specialist-in-tallinn-jid-4570": "Senior Operations Solutions Specialist"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-10T03:40:59+00:00",
+  "checked": "2026-12-10T20:57:43+00:00",
   "error": null,
   "changed_on": "2026-12-10",
   "new_links": {
-   "https://wise.jobs/job/compliance-monitoring-and-testing-senior-specialist-in-sao-paulo-jid-4643": "Compliance Monitoring & Testing Senior Specialist"
+   "https://wise.jobs/job/senior-presales-consultant-online-platforms-in-austin-jid-4552": "Senior Presales Consultant - Online Platforms",
+   "https://wise.jobs/job/senior-operations-solutions-specialist-in-budapest-jid-4571": "Senior Operations Solutions Specialist",
+   "https://wise.jobs/job/senior-operations-solutions-specialist-in-tallinn-jid-4570": "Senior Operations Solutions Specialist"
   },
   "new_on": "2026-12-10"
  },
@@ -83,7 +84,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-10T03:40:59+00:00",
+  "checked": "2026-12-10T20:57:43+00:00",
   "error": null,
   "changed_on": "2026-12-09",
   "new_links": {},
@@ -100,7 +101,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-10T03:40:59+00:00",
+  "checked": "2026-12-10T20:57:43+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -109,25 +110,28 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "edf51bc5058822d91e76fbcf45070f71dcbeb4c5",
+  "hash": "8d1aa4bd743099aae50547e111b60f8c8bea8e74",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-education-1100093586/": "Nurse Education",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-adult-endocrinology-1100093585/": "Assistant Consultant - Adult Endocrinology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-adult-endocrinology-1100089121/": "Consultant - Adult Endocrinology",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-project-management-office-pipeline-1100093496/": "Manager - Project Management Office (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-business-performance-and-planning-1100093447/": "COOP - Business Performance and Planning",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-internal-medicine-1100077991/": "Registrar - Internal Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-family-medicine-1100093440/": "Registrar - Family Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-internal-medicine-1100093435/": "Registrar - Internal Medicine",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-family-medicine-geriatrics-1100087433/": "Consultant – Family Medicine & Geriatrics",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-family-medicine-diabetology-1100087875/": "Consultant – Family Medicine (Diabetology)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-internal-medicine-adult-endocrinology-1100090718/": "Consultant - Internal Medicine & Adult Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/technician-neurodiagnostics-1100089353/": "Technician - Neurodiagnostics"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-family-medicine-geriatrics-1100087433/": "Consultant – Family Medicine & Geriatrics"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-10T03:40:59+00:00",
+  "checked": "2026-12-10T20:57:43+00:00",
   "error": null,
   "changed_on": "2026-12-10",
-  "new_links": {},
-  "new_on": "2026-12-09"
+  "new_links": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-adult-endocrinology-1100093585/": "Assistant Consultant - Adult Endocrinology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-adult-endocrinology-1100089121/": "Consultant - Adult Endocrinology"
+  },
+  "new_on": "2026-12-10"
  }
 }
