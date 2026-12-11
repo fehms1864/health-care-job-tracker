@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:57:43+00:00",
+ "generated_at": "2026-12-11T06:10:41+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -159,6 +159,52 @@
  },
  "jobs": [
   {
+   "id": "b3d2b26f9215c8",
+   "company": "M42",
+   "region": "ME",
+   "title": "Clinic Coordinator",
+   "location": "",
+   "url": "https://careers.m42.ae/jobs/6681?lang=en-us",
+   "posted": "2026-07-31T08:12:00+0000",
+   "posted_date": "2026-07-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-11",
+   "score": 26,
+   "hits": [
+    "healthcare",
+    "patient",
+    "hospital",
+    "patient experience"
+   ],
+   "lang": "Arabic",
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "036bdece5a7d92",
+   "company": "Mumzworld",
+   "region": "ME",
+   "title": "Outbound & Returns Manager",
+   "location": "Dubai / United Arab Emirates",
+   "url": "https://careers.mumzworld.com/jobs/8869798-outbound-returns-manager",
+   "posted": "Fri, 11 Dec 2026 08:22:40 +0400",
+   "posted_date": "2026-12-11",
+   "posted_approx": false,
+   "first_seen": "2026-12-11",
+   "score": 8,
+   "hits": [
+    "operations",
+    "process improvement"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "242e1c272c2a29",
    "company": "Adyen",
    "region": "NL",
@@ -199,30 +245,6 @@
     "consultant",
     "consulting",
     "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "7bd9c28030aab4",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Senior Consultant - Transformation Strategy, Architecture and Delivery (TAD)",
-   "location": "Los, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Los-Angeles-Senior-Consultant-Transformation-Strategy%2C-Architecture-and-Delivery-%28TAD%29-CA-90017-5418/1415945533/",
-   "posted": null,
-   "posted_date": "2026-12-10",
-   "posted_approx": true,
-   "first_seen": "2026-12-10",
-   "score": 46,
-   "hits": [
-    "strategy",
-    "operations",
-    "consultant",
-    "consulting"
    ],
    "lang": null,
    "visa": null,
@@ -775,14 +797,14 @@
    "baseline": false
   },
   {
-   "id": "93c9357cd003ae",
+   "id": "fcae2b29a7b4ee",
    "company": "Intercom",
    "region": "UK",
    "title": "Recruiting Coordinator (12 Month FTC)",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8336999",
-   "posted": "2026-10-30T13:10:18-04:00",
-   "posted_date": "2026-10-30",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8470437",
+   "posted": "2026-12-09T14:44:19-05:00",
+   "posted_date": "2026-12-09",
    "posted_approx": false,
    "first_seen": "2026-12-10",
    "score": 18,
@@ -797,14 +819,14 @@
    "baseline": false
   },
   {
-   "id": "fcae2b29a7b4ee",
+   "id": "93c9357cd003ae",
    "company": "Intercom",
    "region": "UK",
    "title": "Recruiting Coordinator (12 Month FTC)",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8470437",
-   "posted": "2026-12-09T14:44:19-05:00",
-   "posted_date": "2026-12-09",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8336999",
+   "posted": "2026-10-30T13:10:18-04:00",
+   "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-12-10",
    "score": 18,
@@ -2507,30 +2529,6 @@
    "baseline": false
   },
   {
-   "id": "154bf5940add05",
-   "company": "HCA Healthcare UK",
-   "region": "UK",
-   "title": "Night Housekeeping Assistant (Harborne)",
-   "location": "Birmingham, United Kingdom",
-   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0055307",
-   "posted": "2026-12-08",
-   "posted_date": "2026-12-08",
-   "posted_approx": false,
-   "first_seen": "2026-12-08",
-   "score": 23,
-   "hits": [
-    "healthcare",
-    "patient",
-    "hospital",
-    "patient experience"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "a665f15662220d",
    "company": "Cera Care",
    "region": "UK",
@@ -2766,29 +2764,6 @@
    "baseline": false
   },
   {
-   "id": "100ce211c29ba5",
-   "company": "HCA Healthcare UK",
-   "region": "UK",
-   "title": "Part Time Food and Beverage Assistant",
-   "location": "London, United Kingdom",
-   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0055097",
-   "posted": "2026-12-07",
-   "posted_date": "2026-12-07",
-   "posted_approx": false,
-   "first_seen": "2026-12-08",
-   "score": 18,
-   "hits": [
-    "healthcare",
-    "patient",
-    "hospital"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "11670eb9a7a729",
    "company": "Microsoft",
    "region": "UK",
@@ -2968,13 +2943,13 @@
    "baseline": false
   },
   {
-   "id": "a311788656df7b",
+   "id": "9e703451af390c",
    "company": "Stripe",
    "region": "UK",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "Dublin / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
-   "posted": "2026-11-20T14:53:56-05:00",
+   "location": "London / United Kingdom Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
+   "posted": "2026-11-20T14:52:23-05:00",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -2990,13 +2965,13 @@
    "baseline": false
   },
   {
-   "id": "9e703451af390c",
+   "id": "a311788656df7b",
    "company": "Stripe",
    "region": "UK",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "London / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
-   "posted": "2026-11-20T14:52:23-05:00",
+   "location": "Dublin / United Kingdom Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+   "posted": "2026-11-20T14:53:56-05:00",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -6035,7 +6010,7 @@
    "id": "93ce9c854e7eff",
    "company": "Mollie",
    "region": "NL",
-   "title": "Junior Employment Counsel",
+   "title": "Employment Counsel",
    "location": "Amsterdam / Netherlands",
    "url": "https://jobs.ashbyhq.com/mollie/538bdf21-d604-4823-9dff-93a0cd6813e3",
    "posted": "2026-12-02T15:13:07.794+00:00",
@@ -8249,13 +8224,13 @@
    "baseline": false
   },
   {
-   "id": "7ee46a74ea1a3b",
+   "id": "3ba36361cf7c50",
    "company": "Databricks",
    "region": "UK",
    "title": "Deployment Strategist",
    "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
-   "posted": "2026-11-26T06:59:24-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
+   "posted": "2026-11-26T06:57:02-05:00",
    "posted_date": "2026-11-26",
    "posted_approx": false,
    "first_seen": "2026-11-26",
@@ -8270,13 +8245,13 @@
    "baseline": false
   },
   {
-   "id": "3ba36361cf7c50",
+   "id": "7ee46a74ea1a3b",
    "company": "Databricks",
    "region": "UK",
    "title": "Deployment Strategist",
    "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
-   "posted": "2026-11-26T06:57:02-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
+   "posted": "2026-11-26T06:59:24-05:00",
    "posted_date": "2026-11-26",
    "posted_approx": false,
    "first_seen": "2026-11-26",
@@ -11207,30 +11182,6 @@
    "baseline": false
   },
   {
-   "id": "64d97252312e3d",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "EY-Parthenon - Strategy and Execution - Strategy - Industrials & Energy-Senior Associate/Consultant",
-   "location": "Boston EY, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Strategy-Industrials-&amp;-Energy-Senior-AssociateConsultant-MA-02116/1458121933/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 37,
-   "hits": [
-    "strategy",
-    "consultant",
-    "consulting",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "a1a1330638161d",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -11374,29 +11325,6 @@
    "baseline": false
   },
   {
-   "id": "60fa7c5e8db51e",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "EY-Parthenon - Strategy and Execution-Commercial Due Diligence-Senior Associate-Consultant",
-   "location": "Boston EY, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Commercial-Due-Diligence-Senior-Associate-Consultant-MA-02116/1437212333/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 32,
-   "hits": [
-    "strategy",
-    "consultant",
-    "consulting"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "6f0ac592f9cdfb",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -11413,6 +11341,29 @@
     "consulting",
     "implementation",
     "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "60fa7c5e8db51e",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "EY-Parthenon - Strategy and Execution-Commercial Due Diligence-Senior Associate-Consultant",
+   "location": "Boston EY, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Commercial-Due-Diligence-Senior-Associate-Consultant-MA-02116/1437212333/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 32,
+   "hits": [
+    "strategy",
+    "consultant",
+    "consulting"
    ],
    "lang": null,
    "visa": null,
@@ -11768,12 +11719,12 @@
    "baseline": false
   },
   {
-   "id": "43b3f07d95c50a",
+   "id": "672b658acd4414",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Sector Transformation - Aerospace, Defense and Automotive - Senior",
+   "title": "Sector Transformation - Aerospace, Defense and Automotive - Manager",
    "location": "Chicago, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Senior-IL-60606/1458533033/",
+   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Manager-IL-60606/1458531633/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -11814,12 +11765,12 @@
    "baseline": false
   },
   {
-   "id": "672b658acd4414",
+   "id": "43b3f07d95c50a",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Sector Transformation - Aerospace, Defense and Automotive - Manager",
+   "title": "Sector Transformation - Aerospace, Defense and Automotive - Senior",
    "location": "Chicago, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Manager-IL-60606/1458531633/",
+   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Senior-IL-60606/1458533033/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -11883,12 +11834,12 @@
    "baseline": false
   },
   {
-   "id": "9a04d51449f5f7",
+   "id": "51576f7b639a6b",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
+   "title": "Junior Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
    "location": "Belfast, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Belfast-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442445233/",
+   "url": "https://careers.ey.com/ey/job/Belfast-Junior-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442446133/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -11905,12 +11856,12 @@
    "baseline": false
   },
   {
-   "id": "51576f7b639a6b",
+   "id": "9a04d51449f5f7",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Junior Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
+   "title": "Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
    "location": "Belfast, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Belfast-Junior-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442446133/",
+   "url": "https://careers.ey.com/ey/job/Belfast-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442445233/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -11995,12 +11946,12 @@
    "baseline": false
   },
   {
-   "id": "9d73f7f0ef7c45",
+   "id": "2adaa516b0fc53",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Executive - Tech - Strategy and Execution - EY Parthenon",
-   "location": "Belfast, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Belfast-Executive-Tech-Strategy-and-Execution-EY-Parthenon-BT2-7DT/1454941333/",
+   "title": "Manager - Tech - Strategy and Execution - EY Parthenon",
+   "location": "London, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/London-Manager-Tech-Strategy-and-Execution-EY-Parthenon-SE1-2AF/1457698433/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -12017,12 +11968,12 @@
    "baseline": false
   },
   {
-   "id": "2adaa516b0fc53",
+   "id": "9d73f7f0ef7c45",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Manager - Tech - Strategy and Execution - EY Parthenon",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Manager-Tech-Strategy-and-Execution-EY-Parthenon-SE1-2AF/1457698433/",
+   "title": "Executive - Tech - Strategy and Execution - EY Parthenon",
+   "location": "Belfast, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Belfast-Executive-Tech-Strategy-and-Execution-EY-Parthenon-BT2-7DT/1454941333/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -12062,6 +12013,29 @@
    "baseline": false
   },
   {
+   "id": "455534efe9afb4",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "EY-Parthenon - Senior Consultant - M&A Technology",
+   "location": "Amsterdam EY, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Senior-Consultant-M&amp;A-Technology-1083-HP/1436648833/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 19,
+   "hits": [
+    "strategy",
+    "consultant",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "ebdfed74bf9e6f",
    "company": "EY Nederland",
    "region": "NL",
@@ -12078,29 +12052,6 @@
     "operations",
     "consulting",
     "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "455534efe9afb4",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "EY-Parthenon - Senior Consultant - M&A Technology",
-   "location": "Amsterdam EY, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Senior-Consultant-M&amp;A-Technology-1083-HP/1436648833/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 19,
-   "hits": [
-    "strategy",
-    "consultant",
-    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -12154,28 +12105,6 @@
    "baseline": false
   },
   {
-   "id": "63560102edffb1",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "EY-Parthenon - Manager Strategy",
-   "location": "Amsterdam EY, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Manager-Strategy-1083-HP/1448999433/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 17,
-   "hits": [
-    "strategy",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "22e6dad76a85b6",
    "company": "EY Nederland",
    "region": "NL",
@@ -12190,6 +12119,28 @@
    "hits": [
     "consultant",
     "consulting"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "63560102edffb1",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "EY-Parthenon - Manager Strategy",
+   "location": "Amsterdam EY, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Manager-Strategy-1083-HP/1448999433/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 17,
+   "hits": [
+    "strategy",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -13294,27 +13245,6 @@
    "score": 12,
    "hits": [
     "strategy",
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "9b6d88246a43d5",
-   "company": "Microsoft",
-   "region": "UK",
-   "title": "Lease Construction Manager",
-   "location": "United Kingdom, Multiple Locations, Multiple Locations / Norway, Oslo, Oslo",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075310",
-   "posted": "2026-11-19T16:43:26+00:00",
-   "posted_date": "2026-11-19",
-   "posted_approx": false,
-   "first_seen": "2026-11-19",
-   "score": 11,
-   "hits": [
     "operations"
    ],
    "lang": null,
@@ -16230,30 +16160,6 @@
    "hits": [
     "medical",
     "nhs"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "fcf1fb1a751c7d",
-   "company": "Wipro",
-   "region": "UK",
-   "title": "PROJECT MANAGER L2(CONTRACT)",
-   "location": "Greater London, GBR-LO, GBR / London, GBR-37, GBR, SE1 9AX<br / > / United Kingdom",
-   "url": "https://careers.wipro.com/job/PROJECT-MANAGER-L2%28CONTRACT%29/204284-en_US",
-   "posted": "11/6/26",
-   "posted_date": "2026-11-06",
-   "posted_approx": false,
-   "first_seen": "2026-11-12",
-   "score": 23,
-   "hits": [
-    "operations",
-    "consulting",
-    "transformation",
-    "project manager"
    ],
    "lang": null,
    "visa": null,
@@ -23193,44 +23099,6 @@
    "baseline": false
   },
   {
-   "id": "159ed5551dd02c",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
-   "posted": null,
-   "posted_date": "2026-11-03",
-   "posted_approx": true,
-   "first_seen": "2026-11-03",
-   "score": 1,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "3148b3e3642ae5",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
-   "posted": null,
-   "posted_date": "2026-11-03",
-   "posted_approx": true,
-   "first_seen": "2026-11-03",
-   "score": 1,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "63b6fd32a53367",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -23256,6 +23124,44 @@
    "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London",
    "location": "London, United Arab Emirates",
    "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-London-SE1-2AF/1446348333/",
+   "posted": null,
+   "posted_date": "2026-11-03",
+   "posted_approx": true,
+   "first_seen": "2026-11-03",
+   "score": 1,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "159ed5551dd02c",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
+   "location": "London, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
+   "posted": null,
+   "posted_date": "2026-11-03",
+   "posted_approx": true,
+   "first_seen": "2026-11-03",
+   "score": 1,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "3148b3e3642ae5",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
+   "location": "London, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
    "posted": null,
    "posted_date": "2026-11-03",
    "posted_approx": true,
@@ -23856,12 +23762,12 @@
    "stale": true
   },
   {
-   "id": "31bbaa5eea4200",
+   "id": "11df49243e3c58",
    "company": "EY Nederland",
    "region": "NL",
-   "title": "Senior Manager (ISO27001)",
+   "title": "Manager (ISO27001)",
    "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Manager-%28ISO27001%29-1083-HP/1407753233/",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Manager-%28ISO27001%29-1083-HP/1409697733/",
    "posted": null,
    "posted_date": "2026-11-02",
    "posted_approx": true,
@@ -23877,12 +23783,12 @@
    "baseline": false
   },
   {
-   "id": "11df49243e3c58",
+   "id": "31bbaa5eea4200",
    "company": "EY Nederland",
    "region": "NL",
-   "title": "Manager (ISO27001)",
+   "title": "Senior Manager (ISO27001)",
    "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Manager-%28ISO27001%29-1083-HP/1409697733/",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Manager-%28ISO27001%29-1083-HP/1407753233/",
    "posted": null,
    "posted_date": "2026-11-02",
    "posted_approx": true,
@@ -24542,13 +24448,13 @@
    "baseline": false
   },
   {
-   "id": "59fae8d91c041a",
+   "id": "c73bfa79156dca",
    "company": "Intercom",
    "region": "UK",
    "title": "Senior Customer Education Manager, Live Programs",
-   "location": "London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
-   "posted": "2026-10-30T12:51:30-04:00",
+   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
+   "posted": "2026-10-30T12:51:32-04:00",
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
@@ -24563,13 +24469,13 @@
    "baseline": false
   },
   {
-   "id": "c73bfa79156dca",
+   "id": "59fae8d91c041a",
    "company": "Intercom",
    "region": "UK",
    "title": "Senior Customer Education Manager, Live Programs",
-   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
-   "posted": "2026-10-30T12:51:32-04:00",
+   "location": "London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
+   "posted": "2026-10-30T12:51:30-04:00",
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
@@ -37478,28 +37384,6 @@
    "stale": true
   },
   {
-   "id": "8f84dc05585eab",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "Senior Consultant SAP S/4HANA Procure-to-Pay (MM)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Consultant-SAP-S4HANA-Procure-to-Pay-%28MM%29-1083-HP/1394391833/",
-   "posted": null,
-   "posted_date": "2026-10-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 16,
-   "hits": [
-    "consultant",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "34999132b50ddc",
    "company": "EY Nederland",
    "region": "NL",
@@ -37516,6 +37400,28 @@
     "consultant",
     "implementation",
     "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
+   "id": "8f84dc05585eab",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "Senior Consultant SAP S/4HANA Procure-to-Pay (MM)",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Consultant-SAP-S4HANA-Procure-to-Pay-%28MM%29-1083-HP/1394391833/",
+   "posted": null,
+   "posted_date": "2026-10-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 16,
+   "hits": [
+    "consultant",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -40988,25 +40894,6 @@
    "stale": true
   },
   {
-   "id": "d4cf15ab1c30da",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Senior, Private Capital Transactions, London",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Senior%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250586401/",
-   "posted": null,
-   "posted_date": "2026-10-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 1,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "561e070e8a4a00",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -41032,6 +40919,25 @@
    "title": "Senior Manager, Private Capital Transactions, London",
    "location": "London, United Arab Emirates",
    "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
+   "posted": null,
+   "posted_date": "2026-10-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 1,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
+   "id": "d4cf15ab1c30da",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "Senior, Private Capital Transactions, London",
+   "location": "London, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/London-Senior%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250586401/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -44729,13 +44635,13 @@
    "baseline": false
   },
   {
-   "id": "ceeaa0cf8c6de2",
+   "id": "5436cb72ceda73",
    "company": "Datadog",
    "region": "UK",
    "title": "Senior Partner Manager - Channels (Security)",
-   "location": "Sydney, Australia / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
-   "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
-   "posted": "2026-09-04T06:56:39-04:00",
+   "location": "Singapore, Singapore / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
+   "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
+   "posted": "2026-09-04T06:56:37-04:00",
    "posted_date": "2026-09-04",
    "posted_approx": false,
    "first_seen": "2026-09-27",
@@ -44748,13 +44654,13 @@
    "baseline": false
   },
   {
-   "id": "5436cb72ceda73",
+   "id": "ceeaa0cf8c6de2",
    "company": "Datadog",
    "region": "UK",
    "title": "Senior Partner Manager - Channels (Security)",
-   "location": "Singapore, Singapore / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
-   "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
-   "posted": "2026-09-04T06:56:37-04:00",
+   "location": "Sydney, Australia / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
+   "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
+   "posted": "2026-09-04T06:56:39-04:00",
    "posted_date": "2026-09-04",
    "posted_approx": false,
    "first_seen": "2026-09-27",
@@ -46032,7 +45938,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 235,
+   "total": 234,
    "in_region": 70,
    "kept": 27
   },
@@ -46054,8 +45960,8 @@
    ],
    "source": "amazon",
    "error": null,
-   "total": 717,
-   "in_region": 717,
+   "total": 716,
+   "in_region": 716,
    "kept": 263
   },
   {
@@ -46064,7 +45970,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 703,
+   "total": 706,
    "in_region": 52,
    "kept": 13
   },
@@ -46074,7 +45980,7 @@
    ],
    "source": "atlassian",
    "error": null,
-   "total": 209,
+   "total": 211,
    "in_region": 43,
    "kept": 11
   },
@@ -46085,8 +45991,8 @@
    ],
    "source": "phenom",
    "error": null,
-   "total": 143,
-   "in_region": 143,
+   "total": 142,
+   "in_region": 142,
    "kept": 79
   },
   {
@@ -46277,7 +46183,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 819,
+   "total": 820,
    "in_region": 95,
    "kept": 13
   },
@@ -46287,8 +46193,8 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 384,
-   "in_region": 31,
+   "total": 383,
+   "in_region": 30,
    "kept": 8
   },
   {
@@ -46340,9 +46246,9 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1442,
-   "in_region": 1442,
-   "kept": 136
+   "total": 1440,
+   "in_region": 1440,
+   "kept": 134
   },
   {
    "companies": [
@@ -46380,7 +46286,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 150,
+   "total": 149,
    "in_region": 17,
    "kept": 5
   },
@@ -46411,9 +46317,9 @@
    ],
    "source": "yext_hca",
    "error": null,
-   "total": 43,
-   "in_region": 43,
-   "kept": 28
+   "total": 41,
+   "in_region": 41,
+   "kept": 26
   },
   {
    "companies": [
@@ -46461,7 +46367,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 136,
+   "total": 135,
    "in_region": 48,
    "kept": 14
   },
@@ -46521,9 +46427,9 @@
    ],
    "source": "jibe",
    "error": null,
-   "total": 95,
-   "in_region": 95,
-   "kept": 34
+   "total": 92,
+   "in_region": 92,
+   "kept": 35
   },
   {
    "companies": [
@@ -46562,9 +46468,9 @@
    ],
    "source": "pcsx",
    "error": null,
-   "total": 82,
-   "in_region": 77,
-   "kept": 26
+   "total": 80,
+   "in_region": 75,
+   "kept": 25
   },
   {
    "companies": [
@@ -46572,7 +46478,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 12,
+   "total": 11,
    "in_region": 0,
    "kept": 0
   },
@@ -46612,9 +46518,9 @@
    ],
    "source": "teamtailor",
    "error": null,
-   "total": 18,
-   "in_region": 11,
-   "kept": 5
+   "total": 19,
+   "in_region": 12,
+   "kept": 6
   },
   {
    "companies": [
@@ -46632,7 +46538,7 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 454,
+   "total": 448,
    "in_region": 8,
    "kept": 5
   },
@@ -46672,7 +46578,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 895,
+   "total": 902,
    "in_region": 46,
    "kept": 13
   },
@@ -46744,7 +46650,7 @@
    ],
    "source": "lever",
    "error": null,
-   "total": 126,
+   "total": 125,
    "in_region": 28,
    "kept": 8
   },
@@ -46784,8 +46690,8 @@
    ],
    "source": "workday",
    "error": null,
-   "total": 78,
-   "in_region": 78,
+   "total": 77,
+   "in_region": 77,
    "kept": 22
   },
   {
@@ -46898,7 +46804,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 727,
+   "total": 726,
    "in_region": 51,
    "kept": 15
   },
@@ -46928,7 +46834,7 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 448,
+   "total": 447,
    "in_region": 23,
    "kept": 3
   },
@@ -46988,7 +46894,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 346,
+   "total": 350,
    "in_region": 22,
    "kept": 3
   },
@@ -47019,8 +46925,8 @@
    "source": "sf_rmk",
    "error": null,
    "total": 400,
-   "in_region": 36,
-   "kept": 20
+   "in_region": 35,
+   "kept": 19
   },
   {
    "companies": [
@@ -47077,8 +46983,8 @@
  "counts": {
   "companies": 215,
   "feeds": 126,
-  "jobs": 1962,
-  "new_today": 41,
+  "jobs": 1958,
+  "new_today": 2,
   "pages": 5
  },
  "coverage": {

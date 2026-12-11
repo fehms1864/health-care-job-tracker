@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "d080833c0a1c16279624f20ecc281f010ede2082",
+  "hash": "b9ec955beb9911cd8f4e00c9b4d419e10b9197bf",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,17 +26,19 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-10T20:57:43+00:00",
+  "checked": "2026-12-11T06:10:41+00:00",
   "error": null,
-  "changed_on": "2026-12-10",
+  "changed_on": "2026-12-11",
   "new_links": {},
   "new_on": "2026-11-05"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "b358db26df639910df2249ed79fc965483b60005",
+  "hash": "bc942ea2d3cccae901c9ad3f3e7564ed037bc691",
   "postings": {
+   "https://wise.jobs/job/apac-regional-technical-compliance-lead-in-singapore-jid-4650": "APAC Regional Technical Compliance Lead",
+   "https://wise.jobs/job/tax-manager-in-austin-jid-4332": "Tax Manager",
    "https://wise.jobs/job/kyc-operations-senior-analyst-total-service-in-sao-paulo-jid-4649": "KYC Operations Senior Analyst - Total Service",
    "https://wise.jobs/job/kyc-operations-senior-lead-global-business-in-sao-paulo-jid-4648": "KYC Operations Senior Lead - Global Business",
    "https://wise.jobs/job/senior-software-developer-wise-platform-in-london-jid-3781": "Senior Software Developer - Wise Platform",
@@ -44,21 +46,17 @@
    "https://wise.jobs/job/senior-software-engineer-i-finance-data-assurance-in-london-jid-4646": "Senior Software Engineer I - Finance Data Assurance",
    "https://wise.jobs/job/business-development-manager-payouts-in-london-jid-4645": "Business Development Manager - Payouts",
    "https://wise.jobs/job/treasury-operations-senior-team-lead-in-tallinn-jid-4644": "Treasury Operations Senior Team Lead",
-   "https://wise.jobs/job/head-of-finance-europe-in-brussels-jid-4428": "Head of Finance, Europe",
-   "https://wise.jobs/job/senior-operations-solutions-specialist-in-budapest-jid-4571": "Senior Operations Solutions Specialist",
-   "https://wise.jobs/job/senior-operations-solutions-specialist-in-tallinn-jid-4570": "Senior Operations Solutions Specialist"
+   "https://wise.jobs/job/head-of-finance-europe-in-brussels-jid-4428": "Head of Finance, Europe"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-10T20:57:43+00:00",
+  "checked": "2026-12-11T06:10:41+00:00",
   "error": null,
-  "changed_on": "2026-12-10",
+  "changed_on": "2026-12-11",
   "new_links": {
-   "https://wise.jobs/job/senior-presales-consultant-online-platforms-in-austin-jid-4552": "Senior Presales Consultant - Online Platforms",
-   "https://wise.jobs/job/senior-operations-solutions-specialist-in-budapest-jid-4571": "Senior Operations Solutions Specialist",
-   "https://wise.jobs/job/senior-operations-solutions-specialist-in-tallinn-jid-4570": "Senior Operations Solutions Specialist"
+   "https://wise.jobs/job/apac-regional-technical-compliance-lead-in-singapore-jid-4650": "APAC Regional Technical Compliance Lead"
   },
-  "new_on": "2026-12-10"
+  "new_on": "2026-12-11"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -84,7 +82,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-10T20:57:43+00:00",
+  "checked": "2026-12-11T06:10:41+00:00",
   "error": null,
   "changed_on": "2026-12-09",
   "new_links": {},
@@ -101,7 +99,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-10T20:57:43+00:00",
+  "checked": "2026-12-11T06:10:41+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -110,7 +108,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "8d1aa4bd743099aae50547e111b60f8c8bea8e74",
+  "hash": "8280a80a5e908fcf39c7a0a0258900d9494bbc7b",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-education-1100093586/": "Nurse Education",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-adult-endocrinology-1100093585/": "Assistant Consultant - Adult Endocrinology",
@@ -125,13 +123,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-10T20:57:43+00:00",
+  "checked": "2026-12-11T06:10:41+00:00",
   "error": null,
-  "changed_on": "2026-12-10",
-  "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-adult-endocrinology-1100093585/": "Assistant Consultant - Adult Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-adult-endocrinology-1100089121/": "Consultant - Adult Endocrinology"
-  },
+  "changed_on": "2026-12-11",
+  "new_links": {},
   "new_on": "2026-12-10"
  }
 }
