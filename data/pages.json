@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-11T22:03:05+00:00",
+  "checked": "2026-12-12T06:09:35+00:00",
   "error": null,
   "changed_on": "2026-12-11",
   "new_links": {},
@@ -35,7 +35,7 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "cdac23a70441514bba42a4215f6221299f38a8e3",
+  "hash": "aa7d2959b4f7ad996f1da6678a22226c24bc863a",
   "postings": {
    "https://wise.jobs/job/business-operations-associate-manager-risk-assurance-in-singapore-jid-4651": "Business Operations Associate Manager - Risk Assurance",
    "https://wise.jobs/job/fp-and-a-analyst-finance-business-partnering-in-hyderabad-jid-4263": "FP&A Analyst (Finance Business Partnering)",
@@ -51,15 +51,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-11T22:03:05+00:00",
+  "checked": "2026-12-12T06:09:35+00:00",
   "error": null,
-  "changed_on": "2026-12-11",
-  "new_links": {
-   "https://wise.jobs/job/business-operations-associate-manager-risk-assurance-in-singapore-jid-4651": "Business Operations Associate Manager - Risk Assurance",
-   "https://wise.jobs/job/global-compliance-monitoring-and-testing-manager-in-hyderabad-jid-4363": "Global Compliance Monitoring & Testing Manager",
-   "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-tokyo-jid-3154": "Payment Operations Regional Senior Specialist",
-   "https://wise.jobs/job/risk-and-controls-team-senior-specialist-in-tallinn-jid-3972": "Risk and Controls Team Senior Specialist"
-  },
+  "changed_on": "2026-12-12",
+  "new_links": {},
   "new_on": "2026-12-11"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
@@ -84,7 +79,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-11T22:03:05+00:00",
+  "checked": "2026-12-12T06:09:35+00:00",
   "error": null,
   "changed_on": "2026-12-11",
   "new_links": {},
@@ -101,7 +96,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-11T22:03:05+00:00",
+  "checked": "2026-12-12T06:09:35+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -110,7 +105,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "cf7591319f612a6bae85cd58bd56c2f11c9eaa43",
+  "hash": "f61da9eb28d062267a01552a764d4ad237b21591",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-psychiatry-1100051012/": "Senior Registrar - Psychiatry",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-education-1100093586/": "Nurse Education",
@@ -125,9 +120,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-11T22:03:05+00:00",
+  "checked": "2026-12-12T06:09:35+00:00",
   "error": null,
-  "changed_on": "2026-12-11",
+  "changed_on": "2026-12-12",
   "new_links": {},
   "new_on": "2026-12-10"
  }
