@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:09:35+00:00",
+ "generated_at": "2026-12-12T20:50:22+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -179,7 +179,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "08ef51f4230ea2",
@@ -203,7 +204,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ea486c8d572d8e",
@@ -226,7 +228,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3106a6fce0d022",
@@ -248,7 +251,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "af89de9c14b826",
@@ -270,7 +274,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "43fc0e1054df06",
@@ -287,6 +292,30 @@
    "hits": [
     "healthcare",
     "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "770a786644f846",
+   "company": "Novartis",
+   "region": "UK",
+   "title": "Global Labelling Manager, Content",
+   "location": "2 Locations",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Global-Labelling-Manager--Content_REQ-10091761",
+   "posted": "2 Days Ago",
+   "posted_date": "2026-12-10",
+   "posted_approx": false,
+   "first_seen": "2026-12-12",
+   "score": 22,
+   "hits": [
+    "healthcare",
+    "strategy",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -313,7 +342,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "9b6d8c5f7e31ba",
@@ -334,7 +364,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e4f236075cc3ff",
@@ -355,7 +386,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "fb2387ae39a2cb",
@@ -374,7 +406,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "d7bd7345f71f6b",
@@ -397,7 +430,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "74b70983adf134",
@@ -418,7 +452,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "69c9ea795b5b4e",
@@ -439,7 +474,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "f51b4521fdc740",
@@ -459,6 +495,28 @@
    "lang": null,
    "visa": null,
    "details": false,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "771d0021e5ffff",
+   "company": "Publicis",
+   "region": "UK",
+   "title": "Planning Manager - Entertainment client",
+   "location": "London, United Kingdom / 2 Television Centre",
+   "url": "https://careers.publicisgroupe.com/jobs/173268?lang=en-us",
+   "posted": "2026-12-12T11:26:00+0000",
+   "posted_date": "2026-12-12",
+   "posted_approx": false,
+   "first_seen": "2026-12-12",
+   "score": 13,
+   "hits": [
+    "strategy"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
    "lang_checked": true,
    "baseline": false
   },
@@ -481,7 +539,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "57ca735c04063a",
@@ -502,7 +561,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ee46c156c5d214",
@@ -523,7 +583,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "01b150e0da6596",
@@ -544,7 +605,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "299f38d9c399dc",
@@ -565,7 +627,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3bf29bdb91c2a8",
@@ -586,7 +649,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ce6c43ccd2e268",
@@ -606,6 +670,29 @@
    "lang": null,
    "visa": null,
    "details": false,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "6298a2bc1f9fb2",
+   "company": "Amazon / AWS (UK)",
+   "region": "UK",
+   "title": "Brand Manager, Live Events & Sports Marketing,  Prime Video International",
+   "location": "London, England, GBR",
+   "url": "https://www.amazon.jobs/en/jobs/10627490/brand-manager-live-events-sports-marketing-prime-video-international",
+   "posted": "December 12, 2026",
+   "posted_date": "2026-12-12",
+   "posted_approx": true,
+   "first_seen": "2026-12-12",
+   "score": 12,
+   "hits": [
+    "strategy",
+    "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
    "lang_checked": true,
    "baseline": false
   },
@@ -628,7 +715,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a0db259f71a353",
@@ -649,7 +737,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ba226e2d3d638c",
@@ -670,7 +759,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3a5369508a73e6",
@@ -691,7 +781,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "d066852399e3f6",
@@ -712,7 +803,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "dabbc8916bfd6c",
@@ -750,7 +842,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "6af7456aa6e375",
@@ -769,7 +862,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7a86436d0f2f38",
@@ -788,7 +882,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e84bdd8c7b40d4",
@@ -807,7 +902,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "5954df27ac09e6",
@@ -821,6 +917,64 @@
    "posted_approx": false,
    "first_seen": "2026-12-12",
    "score": 5,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "ead277d6cbee00",
+   "company": "Novartis",
+   "region": "UK",
+   "title": "Risk Surveillance Lead",
+   "location": "London (The Westworks)",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Risk-Surveillance-Lead_REQ-10093886-1",
+   "posted": "8 Days Ago",
+   "posted_date": "2026-12-04",
+   "posted_approx": false,
+   "first_seen": "2026-12-12",
+   "score": 3,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "9176e2f12393b5",
+   "company": "Novartis",
+   "region": "UK",
+   "title": "Head, Diagnostic Science & Technology",
+   "location": "2 Locations",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Head--Diagnostic-Science---Technology_REQ-10093538-1",
+   "posted": "9 Days Ago",
+   "posted_date": "2026-12-03",
+   "posted_approx": false,
+   "first_seen": "2026-12-12",
+   "score": 3,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "e3530d47df51b5",
+   "company": "Novartis",
+   "region": "UK",
+   "title": "Expert Regulatory Writer",
+   "location": "2 Locations",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Expert-Regulatory-Writer_REQ-10090861",
+   "posted": "11 Days Ago",
+   "posted_date": "2026-12-01",
+   "posted_approx": false,
+   "first_seen": "2026-12-12",
+   "score": 3,
    "hits": [],
    "lang": null,
    "visa": null,
@@ -845,7 +999,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "f34c0e20ea9044",
@@ -864,7 +1019,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "bc3c0c7a154d01",
@@ -883,7 +1039,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "cd1614d2979093",
@@ -902,7 +1059,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "9e4e249f508398",
@@ -921,7 +1079,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "cd29ce52570805",
@@ -940,7 +1099,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "064f9c5ccbc2e7",
@@ -959,7 +1119,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "b791081966d56f",
@@ -978,7 +1139,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e4710739337a8c",
@@ -997,7 +1159,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "318bce96ec7e14",
@@ -1016,7 +1179,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "d65da1ee9e2dbb",
@@ -1035,7 +1199,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "626a171d8a3d6e",
@@ -2592,7 +2757,7 @@
    "title": "Engagement Manager",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Engagement-Manager_JR371568",
-   "posted": "Yesterday",
+   "posted": "2 Days Ago",
    "posted_date": "2026-12-10",
    "posted_approx": false,
    "first_seen": "2026-12-10",
@@ -4093,7 +4258,7 @@
    "title": "Business Operations Lead",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Business-Operations-Lead_JR369931",
-   "posted": "3 Days Ago",
+   "posted": "4 Days Ago",
    "posted_date": "2026-12-08",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -5536,7 +5701,7 @@
    "title": "Senior Executive Assistant, Employee Success (EMEA)",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Executive-Assistant--Employee-Success--EMEA-_JR370621",
-   "posted": "4 Days Ago",
+   "posted": "5 Days Ago",
    "posted_date": "2026-12-07",
    "posted_approx": false,
    "first_seen": "2026-12-07",
@@ -5844,7 +6009,7 @@
    "title": "Customer Success Manager, Regulated Markets",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Customer-Success-Manager--Regulated-Markets_JR368341",
-   "posted": "22 Days Ago",
+   "posted": "23 Days Ago",
    "posted_date": "2026-11-19",
    "posted_approx": false,
    "first_seen": "2026-12-05",
@@ -5962,7 +6127,7 @@
    "title": "Principal Success Manager, Regulated Markets",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Principal-Success-Manager_JR368342",
-   "posted": "21 Days Ago",
+   "posted": "22 Days Ago",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-05",
@@ -6030,7 +6195,7 @@
    "title": "Corporate Counsel",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Corporate-Counsel_JR369430-1",
-   "posted": "14 Days Ago",
+   "posted": "15 Days Ago",
    "posted_date": "2026-11-27",
    "posted_approx": false,
    "first_seen": "2026-12-05",
@@ -6064,7 +6229,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "0bfec5394183c3",
@@ -9632,29 +9798,6 @@
    "baseline": false
   },
   {
-   "id": "e7ac07bee9034a",
-   "company": "Novartis",
-   "region": "UK",
-   "title": "Vendor Program Head - Global Clinical Operations",
-   "location": "London (The Westworks)",
-   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Vendor-Program-Head---Global-Clinical-Operations_REQ-10087950-1",
-   "posted": "7 Days Ago",
-   "posted_date": "2026-11-19",
-   "posted_approx": false,
-   "first_seen": "2026-11-26",
-   "score": 25,
-   "hits": [
-    "clinical",
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "8db6aff7a324a3",
    "company": "Neko Health",
    "region": "UK",
@@ -9701,30 +9844,6 @@
    "baseline": false
   },
   {
-   "id": "82a608afee1c2e",
-   "company": "BCG",
-   "region": "UK",
-   "title": "LAB Employee Engagement Senior Manager",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/67472/LAB-Employee-Engagement-Senior-Manager",
-   "posted": "2026-11-26T00:00:00.000+0000",
-   "posted_date": "2026-11-26",
-   "posted_approx": false,
-   "first_seen": "2026-11-26",
-   "score": 20,
-   "hits": [
-    "mental health",
-    "strategy",
-    "operations",
-    "consultant"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "4e60dd29808780",
    "company": "BCG",
    "region": "UK",
@@ -9741,6 +9860,30 @@
     "operations",
     "consulting",
     "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "82a608afee1c2e",
+   "company": "BCG",
+   "region": "UK",
+   "title": "LAB Employee Engagement Senior Manager",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/67472/LAB-Employee-Engagement-Senior-Manager",
+   "posted": "2026-11-26T00:00:00.000+0000",
+   "posted_date": "2026-11-26",
+   "posted_approx": false,
+   "first_seen": "2026-11-26",
+   "score": 20,
+   "hits": [
+    "mental health",
+    "strategy",
+    "operations",
+    "consultant"
    ],
    "lang": null,
    "visa": null,
@@ -9948,28 +10091,6 @@
    "baseline": false
   },
   {
-   "id": "7396310136b00b",
-   "company": "Novartis",
-   "region": "UK",
-   "title": "Medical Science Liaison - West/North/East Yorkshire, the North East of England and Scotland",
-   "location": "2 Locations",
-   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Field-Force-England--Wales/Medical-Science-Liaison---West-North-East-Yorkshire--the-North-East-of-England-and-Scotland_REQ-10093376",
-   "posted": "Today",
-   "posted_date": "2026-11-26",
-   "posted_approx": false,
-   "first_seen": "2026-11-26",
-   "score": 11,
-   "hits": [
-    "medical"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "c111502c90df68",
    "company": "EY Nederland",
    "region": "NL",
@@ -10075,26 +10196,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "55de640251cba3",
-   "company": "Novartis",
-   "region": "UK",
-   "title": "Global Program Safety Lead - Oncology",
-   "location": "London (The Westworks)",
-   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Global-Program-Safety-Lead---Oncology_REQ-10093059-1",
-   "posted": "8 Days Ago",
-   "posted_date": "2026-11-18",
-   "posted_approx": false,
-   "first_seen": "2026-11-26",
-   "score": 3,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "c930ef8143741e",
@@ -11453,25 +11554,6 @@
    "baseline": false
   },
   {
-   "id": "057d182e26b33d",
-   "company": "Fractal Analytics",
-   "region": "UK",
-   "title": "Principal Account Lead – Insurance Domain",
-   "location": "London",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
-   "posted": "17 Days Ago",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 4,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "31b05597740bf0",
    "company": "Stripe",
    "region": "UK",
@@ -11491,6 +11573,26 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "057d182e26b33d",
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "title": "Principal Account Lead – Insurance Domain",
+   "location": "London",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
+   "posted": "17 Days Ago",
+   "posted_date": "2026-11-24",
+   "posted_approx": false,
+   "first_seen": "2026-11-24",
+   "score": 4,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e6eb25e698147d",
@@ -15430,12 +15532,12 @@
    "baseline": false
   },
   {
-   "id": "6cb70d03c65b5d",
+   "id": "35e2d82aae2deb",
    "company": "BCG",
    "region": "UK",
-   "title": "BCG X People Experience and Programs Senior Specialist",
-   "location": "Lisbon, Portugal / London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/64106/BCG-X-People-Experience-and-Programs-Senior-Specialist",
+   "title": "Global Practice Area Manager - Climate & Sustainability (Temporary)",
+   "location": "London, United Kingdom / Lisbon, Portugal",
+   "url": "https://careers.bcg.com/global/en/job/64437/Global-Practice-Area-Manager-Climate-Sustainability-Temporary",
    "posted": "2026-11-17T00:00:00.000+0000",
    "posted_date": "2026-11-17",
    "posted_approx": false,
@@ -15454,12 +15556,12 @@
    "baseline": false
   },
   {
-   "id": "35e2d82aae2deb",
+   "id": "6cb70d03c65b5d",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Practice Area Manager - Climate & Sustainability (Temporary)",
-   "location": "London, United Kingdom / Lisbon, Portugal",
-   "url": "https://careers.bcg.com/global/en/job/64437/Global-Practice-Area-Manager-Climate-Sustainability-Temporary",
+   "title": "BCG X People Experience and Programs Senior Specialist",
+   "location": "Lisbon, Portugal / London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/64106/BCG-X-People-Experience-and-Programs-Senior-Specialist",
    "posted": "2026-11-17T00:00:00.000+0000",
    "posted_date": "2026-11-17",
    "posted_approx": false,
@@ -16477,31 +16579,6 @@
    "stale": true
   },
   {
-   "id": "f557046a22b44b",
-   "company": "Novartis",
-   "region": "UK",
-   "title": "Medical Safety Lead - CRM",
-   "location": "London (The Westworks)",
-   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/London-The-Westworks/Medical-Safety-Lead---CRM_REQ-10084895-1",
-   "posted": "13 Days Ago",
-   "posted_date": "2026-11-13",
-   "posted_approx": false,
-   "first_seen": "2026-11-13",
-   "score": 29,
-   "hits": [
-    "healthcare",
-    "patient",
-    "medical",
-    "process improvement"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "195edbd537a615",
    "company": "Accenture",
    "region": "UK",
@@ -16844,7 +16921,7 @@
    "title": "Senior Corporate Counsel (Privacy and AI Legal)",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Corporate-Counsel--Privacy-and-AI-Legal-_JR367952",
-   "posted": "28 Days Ago",
+   "posted": "29 Days Ago",
    "posted_date": "2026-11-13",
    "posted_approx": false,
    "first_seen": "2026-11-13",
@@ -17234,7 +17311,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "40680401ab5fb1",
@@ -19611,7 +19689,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "765da3340e55fd",
@@ -19903,7 +19982,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "08457c7b810617",
@@ -20591,7 +20671,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e13ebe61d416e6",
@@ -20687,7 +20768,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "f61ebfba5b185d",
@@ -21605,7 +21687,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "9a63bcc6692913",
@@ -22007,7 +22090,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "09d1bc44927ce8",
@@ -22397,7 +22481,7 @@
    "title": "Deployment Strategist - Public Sector, Nonprofit & Education",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Deployment-Strategist---Public-Sector--Nonprofit---Education_JR348859",
-   "posted": "15 Days Ago",
+   "posted": "16 Days Ago",
    "posted_date": "2026-11-04",
    "posted_approx": false,
    "first_seen": "2026-11-05",
@@ -25542,7 +25626,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7a4f6fe1e9fde0",
@@ -26140,7 +26225,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "78a4ece929cb4b",
@@ -26697,7 +26783,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "54f072d2b499c8",
@@ -27187,7 +27274,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3db80bbb83136e",
@@ -29139,7 +29227,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "2f71ad718ecdd7",
@@ -29341,8 +29430,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "569a17432099b3",
@@ -29440,7 +29528,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "730def16928223",
@@ -29944,7 +30033,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ee632ac93d2643",
@@ -30379,7 +30469,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7314fe8d7f64d8",
@@ -30613,28 +30704,6 @@
    "score": 10,
    "hits": [
     "operations",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "45e11ab87fdec3",
-   "company": "Stripe",
-   "region": "UK",
-   "title": "Partner Development Manager- Alliances & Channels",
-   "location": "London / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8267519",
-   "posted": "2026-10-16T05:52:11-04:00",
-   "posted_date": "2026-10-16",
-   "posted_approx": false,
-   "first_seen": "2026-10-16",
-   "score": 10,
-   "hits": [
-    "consulting",
     "transformation"
    ],
    "lang": null,
@@ -31514,7 +31583,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "7b19a3d20fdda6",
@@ -32128,7 +32198,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "e54357c1144190",
@@ -32150,7 +32221,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "b2a842656aadcb",
@@ -32224,74 +32296,6 @@
    "stale": true
   },
   {
-   "id": "2b485505800f33",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Project Manager, Feasibility Site Activation",
-   "location": "15 Locations",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Poland-Warsaw/Project-Manager--Feasibility-Site-Activation_JR159283",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 33,
-   "hits": [
-    "healthcare",
-    "strategy",
-    "project manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "09c4c971e6e63c",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Project Manager/Senior Project Manager - EMEA - General Medicines",
-   "location": "10 Locations",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/UK-Reading/Project-Manager_JR158054-1",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-09",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 33,
-   "hits": [
-    "healthcare",
-    "project manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "8814d9f6fc72a7",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Lead Consultant - Evidence Synthesis",
-   "location": "6 Locations",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Spain-Madrid/Lead-Consultant---Evidence-Synthesis_JR149548",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 33,
-   "hits": [
-    "healthcare",
-    "consultant",
-    "consulting"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "6d714ae3a2162b",
    "company": "Strategy& Middle East",
    "region": "ME",
@@ -32314,6 +32318,77 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "2b485505800f33",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Project Manager, Feasibility Site Activation",
+   "location": "15 Locations",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Poland-Warsaw/Project-Manager--Feasibility-Site-Activation_JR159283",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 33,
+   "hits": [
+    "healthcare",
+    "strategy",
+    "project manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
+  },
+  {
+   "id": "09c4c971e6e63c",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Project Manager/Senior Project Manager - EMEA - General Medicines",
+   "location": "10 Locations",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/UK-Reading/Project-Manager_JR158054-1",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-10-09",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 33,
+   "hits": [
+    "healthcare",
+    "project manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
+  },
+  {
+   "id": "8814d9f6fc72a7",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Lead Consultant - Evidence Synthesis",
+   "location": "6 Locations",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Spain-Madrid/Lead-Consultant---Evidence-Synthesis_JR149548",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 33,
+   "hits": [
+    "healthcare",
+    "consultant",
+    "consulting"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "7362f8e6914b55",
@@ -32514,7 +32589,7 @@
    "title": "Forward Deployed Process Consultant - Regrello",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Forward-Deployed-Consultant---Senior-Consultant--Value-Acceleration-_JR362407",
-   "posted": "23 Days Ago",
+   "posted": "24 Days Ago",
    "posted_date": "2026-10-08",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -33724,7 +33799,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "2d9db50a850ded",
@@ -33930,7 +34006,7 @@
    "title": "Agentforce Operations FDE",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Agentforce-Operations-FDE_JR357941",
-   "posted": "9 Days Ago",
+   "posted": "10 Days Ago",
    "posted_date": "2026-09-13",
    "posted_approx": true,
    "first_seen": "2026-10-13",
@@ -34125,7 +34201,7 @@
    "title": "Senior Agentic Customer Success Manager - Regrello",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Agentic-Customer-Success-Manager_JR362550-1",
-   "posted": "23 Days Ago",
+   "posted": "24 Days Ago",
    "posted_date": "2026-10-02",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -34163,7 +34239,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "104ec867021b1c",
@@ -34625,72 +34702,6 @@
    "baseline": true
   },
   {
-   "id": "686d36019ec163",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Clinical Data Risk Analyst - Mandarin speaker",
-   "location": "6 Locations",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Bulgaria-Sofia/Clinical-Data-Risk-Analyst---Mandarin-speaker_JR161645",
-   "posted": "Yesterday",
-   "posted_date": "2026-10-05",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 24,
-   "hits": [
-    "healthcare",
-    "clinical"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "5469866dc0f5fd",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Principal Medical Writer",
-   "location": "9 Locations",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Germany-Frankfurt/Principal-Medical-Writer_JR150969",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 24,
-   "hits": [
-    "healthcare",
-    "medical"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "41735987e02a2f",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Medical Writer II",
-   "location": "UK, Reading",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/UK-Reading/Medical-Writer-II_JR152057",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 24,
-   "hits": [
-    "healthcare",
-    "medical"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "5639dcb4dc97fd",
    "company": "M42",
    "region": "ME",
@@ -34712,6 +34723,75 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "686d36019ec163",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Clinical Data Risk Analyst - Mandarin speaker",
+   "location": "6 Locations",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Bulgaria-Sofia/Clinical-Data-Risk-Analyst---Mandarin-speaker_JR161645",
+   "posted": "Yesterday",
+   "posted_date": "2026-10-05",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 24,
+   "hits": [
+    "healthcare",
+    "clinical"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
+  },
+  {
+   "id": "5469866dc0f5fd",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Principal Medical Writer",
+   "location": "9 Locations",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Germany-Frankfurt/Principal-Medical-Writer_JR150969",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 24,
+   "hits": [
+    "healthcare",
+    "medical"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
+  },
+  {
+   "id": "41735987e02a2f",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Medical Writer II",
+   "location": "UK, Reading",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/UK-Reading/Medical-Writer-II_JR152057",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 24,
+   "hits": [
+    "healthcare",
+    "medical"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "7a3a864a85b4c8",
@@ -35049,30 +35129,6 @@
    "baseline": true
   },
   {
-   "id": "32ff1d2098ad94",
-   "company": "ICON",
-   "region": "UK",
-   "title": "HR Technology Operations Manager",
-   "location": "12 Locations",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/UK-Reading/Workday-HRIS-Lead-Specialist_JR156310",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-09",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 23,
-   "hits": [
-    "healthcare",
-    "strategy",
-    "operations",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "87f2cfdcc49736",
    "company": "Siemens Healthineers",
    "region": "UK",
@@ -35095,6 +35151,31 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "32ff1d2098ad94",
+   "company": "ICON",
+   "region": "UK",
+   "title": "HR Technology Operations Manager",
+   "location": "12 Locations",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/UK-Reading/Workday-HRIS-Lead-Specialist_JR156310",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-10-09",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 23,
+   "hits": [
+    "healthcare",
+    "strategy",
+    "operations",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "1582ceee8bca1b",
@@ -35386,12 +35467,12 @@
    "baseline": true
   },
   {
-   "id": "25d5a34980758f",
+   "id": "f8e5ca4bd4a67c",
    "company": "BCG",
    "region": "UK",
-   "title": "BCG X Global PA AI Strategy & Portfolio Manager",
+   "title": "BCG X Global PA AI Strategy & Portfolio Senior Manager",
    "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59802/BCG-X-Global-PA-AI-Strategy-Portfolio-Manager",
+   "url": "https://careers.bcg.com/global/en/job/59803/BCG-X-Global-PA-AI-Strategy-Portfolio-Senior-Manager",
    "posted": "2026-10-02T00:00:00.000+0000",
    "posted_date": "2026-10-02",
    "posted_approx": false,
@@ -35409,12 +35490,12 @@
    "baseline": true
   },
   {
-   "id": "f8e5ca4bd4a67c",
+   "id": "25d5a34980758f",
    "company": "BCG",
    "region": "UK",
-   "title": "BCG X Global PA AI Strategy & Portfolio Senior Manager",
+   "title": "BCG X Global PA AI Strategy & Portfolio Manager",
    "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59803/BCG-X-Global-PA-AI-Strategy-Portfolio-Senior-Manager",
+   "url": "https://careers.bcg.com/global/en/job/59802/BCG-X-Global-PA-AI-Strategy-Portfolio-Manager",
    "posted": "2026-10-02T00:00:00.000+0000",
    "posted_date": "2026-10-02",
    "posted_approx": false,
@@ -35486,7 +35567,7 @@
    "title": "Field Service Specialist",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Field-Service-Specialist_JR345644",
-   "posted": "Yesterday",
+   "posted": "2 Days Ago",
    "posted_date": "2026-10-01",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -35510,7 +35591,7 @@
    "title": "Technical Strategist, Product Strategy & Innovation",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Product-Strategy---Office-of-the-CEO_JR360049",
-   "posted": "23 Days Ago",
+   "posted": "24 Days Ago",
    "posted_date": "2026-10-12",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -35619,50 +35700,6 @@
    "baseline": true
   },
   {
-   "id": "4f57c908582199",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Senior CRA",
-   "location": "UK, Reading",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/UK-Reading/Senior-CRA_JR145193",
-   "posted": "Yesterday",
-   "posted_date": "2026-09-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 22,
-   "hits": [
-    "healthcare",
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "bf67a865610070",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Senior Medical Writer",
-   "location": "10 Locations",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Spain-Madrid/Senior-Medical-Writer_JR161589",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-13",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 22,
-   "hits": [
-    "healthcare",
-    "medical"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "65d33c97dce72c",
    "company": "M42",
    "region": "ME",
@@ -35685,6 +35722,52 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "4f57c908582199",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Senior CRA",
+   "location": "UK, Reading",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/UK-Reading/Senior-CRA_JR145193",
+   "posted": "Yesterday",
+   "posted_date": "2026-09-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 22,
+   "hits": [
+    "healthcare",
+    "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
+  },
+  {
+   "id": "bf67a865610070",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Senior Medical Writer",
+   "location": "10 Locations",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Spain-Madrid/Senior-Medical-Writer_JR161589",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-10-13",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 22,
+   "hits": [
+    "healthcare",
+    "medical"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "64b9742c14e797",
@@ -36185,7 +36268,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "3a6539799daf83",
@@ -36207,7 +36291,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "c99c559f03859d",
@@ -36229,7 +36314,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "0675896f2779ff",
@@ -36305,6 +36391,30 @@
    "stale": true
   },
   {
+   "id": "64e436f5b4d7e3",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Global Product Senior Specialist – DC – Team Productivity",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59569/Global-Product-Senior-Specialist-DC-Team-Productivity",
+   "posted": "2026-09-23T00:00:00.000+0000",
+   "posted_date": "2026-09-23",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consulting",
+    "transformation",
+    "change management"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
    "id": "db193c86092dfd",
    "company": "BCG",
    "region": "UK",
@@ -36319,6 +36429,30 @@
    "hits": [
     "healthcare",
     "strategy",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
+   "id": "d54755264d7c61",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Events Technology Manager",
+   "location": "London, United Kingdom / Munich, Germany / Lisbon, Portugal",
+   "url": "https://careers.bcg.com/global/en/job/57791/Events-Technology-Manager",
+   "posted": "2026-04-14T00:00:00.000+0000",
+   "posted_date": "2026-04-14",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "operations",
     "consulting",
     "transformation"
    ],
@@ -36369,54 +36503,6 @@
     "consultant",
     "consulting",
     "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "d54755264d7c61",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Events Technology Manager",
-   "location": "London, United Kingdom / Munich, Germany / Lisbon, Portugal",
-   "url": "https://careers.bcg.com/global/en/job/57791/Events-Technology-Manager",
-   "posted": "2026-04-14T00:00:00.000+0000",
-   "posted_date": "2026-04-14",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "operations",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "64e436f5b4d7e3",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Global Product Senior Specialist – DC – Team Productivity",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59569/Global-Product-Senior-Specialist-DC-Team-Productivity",
-   "posted": "2026-09-23T00:00:00.000+0000",
-   "posted_date": "2026-09-23",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation",
-    "change management"
    ],
    "lang": null,
    "visa": null,
@@ -36484,27 +36570,6 @@
    "hits": [
     "program manager",
     "process improvement"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "8d3f2866b1e5db",
-   "company": "ICON",
-   "region": "UK",
-   "title": "Manager, Feasibility & Site Activation",
-   "location": "6 Locations",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Poland-Warsaw/Manager--FSA_JR157034",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-09",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 20,
-   "hits": [
-    "healthcare"
    ],
    "lang": null,
    "visa": null,
@@ -36582,6 +36647,28 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "8d3f2866b1e5db",
+   "company": "ICON",
+   "region": "UK",
+   "title": "Manager, Feasibility & Site Activation",
+   "location": "6 Locations",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Poland-Warsaw/Manager--FSA_JR157034",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-10-09",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 20,
+   "hits": [
+    "healthcare"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "da81eed49cce3e",
@@ -37331,7 +37418,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "2d44d10687e318",
@@ -38036,21 +38124,20 @@
    "baseline": true
   },
   {
-   "id": "dcb6b4f769da7e",
-   "company": "Salesforce",
-   "region": "UK",
-   "title": "Engagement Delivery Senior Manager (Project Management)",
-   "location": "United Kingdom - London",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Engagement-Delivery-Senior-Manager--Project-Management-_JR362933",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-12",
+   "id": "370bcb6676581a",
+   "company": "M42",
+   "region": "ME",
+   "title": "Senior Bioinformatician",
+   "location": "Abu Dhabi, United Arab Emirates / IHS - Bioinformatics",
+   "url": "https://careers.m42.ae/jobs/6960?lang=en-us",
+   "posted": "2026-09-24T07:24:00+0000",
+   "posted_date": "2026-09-24",
    "posted_approx": false,
    "first_seen": "2026-10-13",
    "score": 17,
    "hits": [
-    "consulting",
-    "implementation",
-    "transformation"
+    "healthcare",
+    "ehr"
    ],
    "lang": null,
    "visa": null,
@@ -38077,29 +38164,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "370bcb6676581a",
-   "company": "M42",
-   "region": "ME",
-   "title": "Senior Bioinformatician",
-   "location": "Abu Dhabi, United Arab Emirates / IHS - Bioinformatics",
-   "url": "https://careers.m42.ae/jobs/6960?lang=en-us",
-   "posted": "2026-09-24T07:24:00+0000",
-   "posted_date": "2026-09-24",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 17,
-   "hits": [
-    "healthcare",
-    "ehr"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "9d5468c93017e3",
@@ -45702,6 +45768,13 @@
    "alert": false
   },
   {
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "KPMG",
    "region": "UK",
    "url": "https://kpmg.com/uk/en/careers.html",
@@ -45947,6 +46020,13 @@
    "alert": false
   },
   {
+   "company": "ICON",
+   "region": "UK",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Janssen",
    "region": "UK",
    "url": "https://jj.wd5.myworkdayjobs.com/JJ",
@@ -45964,13 +46044,6 @@
    "company": "Medtronic",
    "region": "UK",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
-   "kind": "feed_error",
-   "alert": false
-  },
-  {
-   "company": "Novartis",
-   "region": "UK",
-   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers",
    "kind": "feed_error",
    "alert": false
   },
@@ -46390,6 +46463,16 @@
   },
   {
    "companies": [
+    "Fractal Analytics"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "GE HealthCare Middle East"
    ],
    "source": "workday",
@@ -46414,6 +46497,16 @@
    ],
    "source": "greenhouse",
    "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/hs/jobs?content=true",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "ICON"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://icon.wd3.myworkdayjobs.com/wday/cxs/icon/broadbean_external/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -46479,16 +46572,6 @@
    ],
    "source": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs",
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Novartis"
-   ],
-   "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -46636,7 +46719,7 @@
    "error": null,
    "total": 709,
    "in_region": 709,
-   "kept": 268
+   "kept": 269
   },
   {
    "companies": [
@@ -46877,7 +46960,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 185,
+   "total": 186,
    "in_region": 120,
    "kept": 34
   },
@@ -46920,8 +47003,8 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1460,
-   "in_region": 1460,
+   "total": 1459,
+   "in_region": 1459,
    "kept": 134
   },
   {
@@ -46971,19 +47054,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 38,
+   "total": 39,
    "in_region": 24,
    "kept": 8
-  },
-  {
-   "companies": [
-    "Fractal Analytics"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 7,
-   "in_region": 7,
-   "kept": 2
   },
   {
    "companies": [
@@ -47024,16 +47097,6 @@
    "total": 6,
    "in_region": 4,
    "kept": 3
-  },
-  {
-   "companies": [
-    "ICON"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 112,
-   "in_region": 112,
-   "kept": 77
   },
   {
    "companies": [
@@ -47162,8 +47225,8 @@
    ],
    "source": "pcsx",
    "error": null,
-   "total": 78,
-   "in_region": 73,
+   "total": 79,
+   "in_region": 74,
    "kept": 23
   },
   {
@@ -47192,8 +47255,8 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 66,
-   "in_region": 54,
+   "total": 65,
+   "in_region": 53,
    "kept": 15
   },
   {
@@ -47232,8 +47295,18 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 452,
+   "total": 451,
    "in_region": 9,
+   "kept": 5
+  },
+  {
+   "companies": [
+    "Novartis"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 17,
+   "in_region": 17,
    "kept": 5
   },
   {
@@ -47364,9 +47437,9 @@
    ],
    "source": "jibe",
    "error": null,
-   "total": 3253,
-   "in_region": 306,
-   "kept": 125
+   "total": 3263,
+   "in_region": 307,
+   "kept": 126
   },
   {
    "companies": [
@@ -47384,9 +47457,9 @@
    ],
    "source": "workday",
    "error": null,
-   "total": 79,
-   "in_region": 79,
-   "kept": 22
+   "total": 78,
+   "in_region": 78,
+   "kept": 21
   },
   {
    "companies": [
@@ -47498,9 +47571,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 734,
-   "in_region": 51,
-   "kept": 15
+   "total": 732,
+   "in_region": 50,
+   "kept": 14
   },
   {
    "companies": [
@@ -47508,7 +47581,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 340,
+   "total": 341,
    "in_region": 98,
    "kept": 5
   },
@@ -47528,7 +47601,7 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 449,
+   "total": 450,
    "in_region": 23,
    "kept": 3
   },
@@ -47619,7 +47692,7 @@
    "source": "sf_rmk",
    "error": null,
    "total": 400,
-   "in_region": 31,
+   "in_region": 34,
    "kept": 19
   },
   {
@@ -47629,7 +47702,7 @@
    "source": "page",
    "error": null,
    "total": 11,
-   "in_region": 1,
+   "in_region": 0,
    "kept": 0,
    "method": "structured data on job pages"
   },
@@ -47678,7 +47751,7 @@
   "companies": 215,
   "feeds": 126,
   "jobs": 1997,
-  "new_today": 43,
+  "new_today": 6,
   "pages": 5
  },
  "coverage": {
