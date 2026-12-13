@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-12T20:50:22+00:00",
+  "checked": "2026-12-13T04:54:55+00:00",
   "error": null,
   "changed_on": "2026-12-11",
   "new_links": {},
@@ -35,8 +35,10 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "428f67b796a9427a9f6758da5239738a2a21afeb",
+  "hash": "f26c18033f4a22fae9dea94d0aa095c42ba4c657",
   "postings": {
+   "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-hyderabad-jid-2994": "FinCrime Investigator - AML Investigations",
+   "https://wise.jobs/job/senior-solutions-engineer-ic3-apac-in-singapore-jid-4653": "Senior Solutions Engineer (IC3) - APAC",
    "https://wise.jobs/job/customer-support-specialist-pt-in-sao-paulo-jid-4652": "Customer Support Specialist (PT)",
    "https://wise.jobs/job/business-operations-associate-manager-risk-assurance-in-singapore-jid-4651": "Business Operations Associate Manager - Risk Assurance",
    "https://wise.jobs/job/fp-and-a-analyst-finance-business-partnering-in-hyderabad-jid-4263": "FP&A Analyst (Finance Business Partnering)",
@@ -46,17 +48,14 @@
    "https://wise.jobs/job/risk-and-controls-team-senior-specialist-in-tallinn-jid-3972": "Risk and Controls Team Senior Specialist",
    "https://wise.jobs/job/apac-regional-technical-compliance-lead-in-singapore-jid-4650": "APAC Regional Technical Compliance Lead",
    "https://wise.jobs/job/tax-manager-in-austin-jid-4332": "Tax Manager",
-   "https://wise.jobs/job/kyc-operations-senior-analyst-total-service-in-sao-paulo-jid-4649": "KYC Operations Senior Analyst - Total Service",
-   "https://wise.jobs/job/kyc-operations-senior-lead-global-business-in-sao-paulo-jid-4648": "KYC Operations Senior Lead - Global Business"
+   "https://wise.jobs/job/kyc-operations-senior-analyst-total-service-in-sao-paulo-jid-4649": "KYC Operations Senior Analyst - Total Service"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-12T20:50:22+00:00",
+  "checked": "2026-12-13T04:54:55+00:00",
   "error": null,
-  "changed_on": "2026-12-12",
-  "new_links": {
-   "https://wise.jobs/job/customer-support-specialist-pt-in-sao-paulo-jid-4652": "Customer Support Specialist (PT)"
-  },
+  "changed_on": "2026-12-13",
+  "new_links": {},
   "new_on": "2026-12-12"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
@@ -81,7 +80,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-12T20:50:22+00:00",
+  "checked": "2026-12-13T04:54:55+00:00",
   "error": null,
   "changed_on": "2026-12-11",
   "new_links": {},
@@ -98,7 +97,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-12T20:50:22+00:00",
+  "checked": "2026-12-13T04:54:55+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -107,7 +106,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "6d3a6935cedbb352d039c23dac7035d549911419",
+  "hash": "5b636bd18aaf308411b8b3f88c8d6da7c1f05d7b",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-psychiatry-1100051012/": "Senior Registrar - Psychiatry",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-education-1100093586/": "Nurse Education",
@@ -122,9 +121,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-12T20:50:22+00:00",
+  "checked": "2026-12-13T04:54:55+00:00",
   "error": null,
-  "changed_on": "2026-12-12",
+  "changed_on": "2026-12-13",
   "new_links": {},
   "new_on": "2026-12-10"
  }
