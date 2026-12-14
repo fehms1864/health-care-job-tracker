@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:59:59+00:00",
+ "generated_at": "2026-12-14T03:59:12+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -252,7 +252,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "378fbde0cb2f83",
@@ -276,7 +277,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "35d86fe9c0f89d",
@@ -439,7 +441,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8ec4d1bd45eb65",
@@ -460,7 +463,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "fc3415c4cd01c0",
@@ -614,7 +618,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "271a418eaa7f33",
@@ -633,7 +638,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3b4008f298cc8b",
@@ -652,7 +658,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "fd66f9312e0e3e",
@@ -671,7 +678,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "729b8f7870132c",
@@ -690,7 +698,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a74481309f08ca",
@@ -709,7 +718,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "79ae7fdb1aa8c6",
@@ -1052,27 +1062,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "771d0021e5ffff",
-   "company": "Publicis",
-   "region": "UK",
-   "title": "Planning Manager - Entertainment client",
-   "location": "London, United Kingdom / 2 Television Centre",
-   "url": "https://careers.publicisgroupe.com/jobs/173268?lang=en-us",
-   "posted": "2026-12-12T11:26:00+0000",
-   "posted_date": "2026-12-12",
-   "posted_approx": false,
-   "first_seen": "2026-12-12",
-   "score": 13,
-   "hits": [
-    "strategy"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "a45ebd258efabe",
@@ -2493,13 +2482,13 @@
    "baseline": false
   },
   {
-   "id": "a42e41351859ea",
+   "id": "c37f35d89ddc3d",
    "company": "GoCardless",
    "region": "UK",
    "title": "Data Protection Officer (12 month FTC)",
-   "location": "London, UK / Leeds",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473336",
-   "posted": "2026-12-11T05:52:14-05:00",
+   "location": "Leeds, UK",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8385979",
+   "posted": "2026-12-11T05:52:12-05:00",
    "posted_date": "2026-12-11",
    "posted_approx": false,
    "first_seen": "2026-12-11",
@@ -2514,13 +2503,13 @@
    "baseline": false
   },
   {
-   "id": "c37f35d89ddc3d",
+   "id": "a42e41351859ea",
    "company": "GoCardless",
    "region": "UK",
    "title": "Data Protection Officer (12 month FTC)",
-   "location": "Leeds, UK",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8385979",
-   "posted": "2026-12-11T05:52:12-05:00",
+   "location": "London, UK / Leeds",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473336",
+   "posted": "2026-12-11T05:52:14-05:00",
    "posted_date": "2026-12-11",
    "posted_approx": false,
    "first_seen": "2026-12-11",
@@ -5388,13 +5377,13 @@
    "baseline": false
   },
   {
-   "id": "a311788656df7b",
+   "id": "9e703451af390c",
    "company": "Stripe",
    "region": "UK",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "Dublin / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
-   "posted": "2026-11-20T14:53:56-05:00",
+   "location": "London / United Kingdom Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
+   "posted": "2026-11-20T14:52:23-05:00",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -5410,13 +5399,13 @@
    "baseline": false
   },
   {
-   "id": "9e703451af390c",
+   "id": "a311788656df7b",
    "company": "Stripe",
    "region": "UK",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "London / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
-   "posted": "2026-11-20T14:52:23-05:00",
+   "location": "Dublin / United Kingdom Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+   "posted": "2026-11-20T14:53:56-05:00",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -6072,28 +6061,6 @@
    "baseline": false
   },
   {
-   "id": "832ee516fe2bbc",
-   "company": "HCA Healthcare UK",
-   "region": "UK",
-   "title": "Part Time Kitchen Porter",
-   "location": "London, United Kingdom",
-   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0054413",
-   "posted": "2026-12-07",
-   "posted_date": "2026-12-07",
-   "posted_approx": false,
-   "first_seen": "2026-12-07",
-   "score": 16,
-   "hits": [
-    "healthcare",
-    "hospital"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "7e6e3d999fc530",
    "company": "Lendable",
    "region": "UK",
@@ -6479,7 +6446,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ec422a9bc03802",
@@ -6565,7 +6533,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8db16256e7252a",
@@ -9399,7 +9368,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a4f244b4886d9f",
@@ -10776,30 +10746,6 @@
    "baseline": false
   },
   {
-   "id": "aab5e20c76c0a0",
-   "company": "Baringa",
-   "region": "UK",
-   "title": "Consultant - Senior Manager, Data & AI Strategy & Governance",
-   "location": "London, United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/5044938101",
-   "posted": "2026-11-23T19:00:03-05:00",
-   "posted_date": "2026-11-23",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 47,
-   "hits": [
-    "strategy",
-    "consultant",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "4f2eff07c82836",
    "company": "Microsoft",
    "region": "UK",
@@ -10814,30 +10760,6 @@
    "hits": [
     "operations",
     "operations manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "53517c81337606",
-   "company": "Baringa",
-   "region": "UK",
-   "title": "Senior Consultant - Senior Manager, Decision & Insight Lead",
-   "location": "London, United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/5044955101",
-   "posted": "2026-11-23T19:00:03-05:00",
-   "posted_date": "2026-11-23",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 30,
-   "hits": [
-    "strategy",
-    "consultant",
-    "consulting",
-    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -11652,25 +11574,6 @@
    "baseline": false
   },
   {
-   "id": "057d182e26b33d",
-   "company": "Fractal Analytics",
-   "region": "UK",
-   "title": "Principal Account Lead – Insurance Domain",
-   "location": "London",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
-   "posted": "19 Days Ago",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 4,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "31b05597740bf0",
    "company": "Stripe",
    "region": "UK",
@@ -11690,6 +11593,26 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "057d182e26b33d",
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "title": "Principal Account Lead – Insurance Domain",
+   "location": "London",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
+   "posted": "19 Days Ago",
+   "posted_date": "2026-11-24",
+   "posted_approx": false,
+   "first_seen": "2026-11-24",
+   "score": 4,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e6eb25e698147d",
@@ -12182,7 +12105,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "35633a48e66ada",
@@ -12245,7 +12169,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "f414fddccd16ce",
@@ -12264,7 +12189,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8dedadb22e14ba",
@@ -12283,7 +12209,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "13b50d92a1c556",
@@ -12302,7 +12229,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "20b3de5e4bdbaf",
@@ -12321,7 +12249,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "6a2e2311e66fa3",
@@ -12340,7 +12269,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "974e9611c654d4",
@@ -12359,7 +12289,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4c8692dac026bc",
@@ -12378,7 +12309,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a1f6556c8374ee",
@@ -12397,7 +12329,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3e04e7d6e51479",
@@ -12416,7 +12349,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "218febe17553c9",
@@ -12435,7 +12369,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "6d0f7a70f38d89",
@@ -12454,7 +12389,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "76c95672920c5a",
@@ -12473,7 +12409,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "649b11ec3cfead",
@@ -12492,7 +12429,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "97251a89db599c",
@@ -12511,7 +12449,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e6f88b9e069af0",
@@ -20793,28 +20732,6 @@
    "stale": true
   },
   {
-   "id": "d778ed13736939",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Territory Manager Endovascular (London & South East)",
-   "location": "United Kingdom > Maidenhead : Remote",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom--Maidenhead--Remote/Territory-Manager-Endovascular--London---South-East-_31159811",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-11-09",
-   "posted_approx": false,
-   "first_seen": "2026-11-09",
-   "score": 18,
-   "hits": [
-    "healthcare",
-    "health care"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "ef5f54c3ce18ac",
    "company": "ChannelEngine",
    "region": "NL",
@@ -20835,6 +20752,29 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "d778ed13736939",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Territory Manager Endovascular (London & South East)",
+   "location": "United Kingdom > Maidenhead : Remote",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom--Maidenhead--Remote/Territory-Manager-Endovascular--London---South-East-_31159811",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-11-09",
+   "posted_approx": false,
+   "first_seen": "2026-11-09",
+   "score": 18,
+   "hits": [
+    "healthcare",
+    "health care"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "bdbeecfcf4edd3",
@@ -21567,13 +21507,13 @@
    "stale": true
   },
   {
-   "id": "f6889ac8873bb7",
+   "id": "2a29e518e3abed",
    "company": "Databricks",
    "region": "UK",
    "title": "Senior Delivery Partner Manager, Services",
-   "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
-   "posted": "2026-11-06T10:16:57-05:00",
+   "location": "Paris, France / London, United Kingdom London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
+   "posted": "2026-11-06T10:18:37-05:00",
    "posted_date": "2026-11-06",
    "posted_approx": false,
    "first_seen": "2026-11-06",
@@ -21590,13 +21530,13 @@
    "baseline": false
   },
   {
-   "id": "2a29e518e3abed",
+   "id": "f6889ac8873bb7",
    "company": "Databricks",
    "region": "UK",
    "title": "Senior Delivery Partner Manager, Services",
-   "location": "Paris, France / London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
-   "posted": "2026-11-06T10:18:37-05:00",
+   "location": "London, United Kingdom London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
+   "posted": "2026-11-06T10:16:57-05:00",
    "posted_date": "2026-11-06",
    "posted_approx": false,
    "first_seen": "2026-11-06",
@@ -25959,7 +25899,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4c3944b83d6267",
@@ -28577,7 +28518,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4f98794ffdab93",
@@ -28908,7 +28850,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "2e8feb793df273",
@@ -29121,27 +29064,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "de3a8b192e8f2c",
-   "company": "Adyen",
-   "region": "NL",
-   "title": "Product Manager - Interface Foundations",
-   "location": "Amsterdam Amsterdam",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8244728",
-   "posted": "2026-10-20T15:39:32-04:00",
-   "posted_date": "2026-10-20",
-   "posted_approx": false,
-   "first_seen": "2026-10-21",
-   "score": 11,
-   "hits": [
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "a8612028dea287",
@@ -30425,27 +30347,6 @@
    "baseline": false
   },
   {
-   "id": "34f5437aaa845b",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Territory Manager Radiofrequency Ablation (RF) - South West",
-   "location": "4 Locations",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Solihull--Remote/Territory-Manager-Radiofrequency-Ablation--RF----South-West_31158541",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-16",
-   "posted_approx": true,
-   "first_seen": "2026-10-16",
-   "score": 12,
-   "hits": [
-    "healthcare"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "923258a834678a",
    "company": "Adyen",
    "region": "NL",
@@ -30488,6 +30389,28 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "34f5437aaa845b",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Territory Manager Radiofrequency Ablation (RF) - South West",
+   "location": "4 Locations",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Solihull--Remote/Territory-Manager-Radiofrequency-Ablation--RF----South-West_31158541",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-16",
+   "posted_approx": true,
+   "first_seen": "2026-10-16",
+   "score": 12,
+   "hits": [
+    "healthcare"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "10956ca1661f42",
@@ -32070,30 +31993,6 @@
    "stale": true
   },
   {
-   "id": "7362f8e6914b55",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Clinical Development Specialist Electrophysiology London/South East UK",
-   "location": "United Kingdom-London",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom-London/Clinical-Development-Specialist-Electrophysiology-London-South-East-UK_31160099",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 33,
-   "hits": [
-    "healthcare",
-    "health care",
-    "clinical",
-    "patient"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "6d714ae3a2162b",
    "company": "Strategy& Middle East",
    "region": "ME",
@@ -32116,6 +32015,31 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "7362f8e6914b55",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Clinical Development Specialist Electrophysiology London/South East UK",
+   "location": "United Kingdom-London",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom-London/Clinical-Development-Specialist-Electrophysiology-London-South-East-UK_31160099",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 33,
+   "hits": [
+    "healthcare",
+    "health care",
+    "clinical",
+    "patient"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "2b485505800f33",
@@ -34180,7 +34104,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "0019f78c7cf209",
@@ -34826,30 +34751,6 @@
    "baseline": true
   },
   {
-   "id": "a9098bdff48c96",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Senior Manager, Design Transfer",
-   "location": "United Kingdom - Witney",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Senior-Manager--Design-Transfer_31163944",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-06",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 23,
-   "hits": [
-    "healthcare",
-    "hospital",
-    "digital health",
-    "strategy"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "87f2cfdcc49736",
    "company": "Siemens Healthineers",
    "region": "UK",
@@ -34872,6 +34773,31 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "a9098bdff48c96",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Senior Manager, Design Transfer",
+   "location": "United Kingdom - Witney",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Senior-Manager--Design-Transfer_31163944",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-10-06",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 23,
+   "hits": [
+    "healthcare",
+    "hospital",
+    "digital health",
+    "strategy"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "32ff1d2098ad94",
@@ -37485,50 +37411,6 @@
    "baseline": true
   },
   {
-   "id": "f2514b92c785af",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "(Senior) Territory Manager Electrophysiology - South Coast",
-   "location": "2 Locations",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Solihull--Remote/XMLNAME--Senior--Territory-Manager-Electrophysiology---South-Coast_31157153",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-13",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 18,
-   "hits": [
-    "healthcare",
-    "health care"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "dea47daf287cbf",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Occupational Health Advisors (Pipeline for current and future openings in the UK)",
-   "location": "8 Locations",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Loughton--Remote/Occupational-Health-Advisors--Pipeline-for-current-and-future-openings-in-the-UK-_31078872",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 18,
-   "hits": [
-    "healthcare",
-    "health"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "d4fea8cc8f4c65",
    "company": "Siemens Healthineers",
    "region": "UK",
@@ -37550,6 +37432,52 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "f2514b92c785af",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "(Senior) Territory Manager Electrophysiology - South Coast",
+   "location": "2 Locations",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Solihull--Remote/XMLNAME--Senior--Territory-Manager-Electrophysiology---South-Coast_31157153",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-10-13",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 18,
+   "hits": [
+    "healthcare",
+    "health care"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "dea47daf287cbf",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Occupational Health Advisors (Pipeline for current and future openings in the UK)",
+   "location": "8 Locations",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Loughton--Remote/Occupational-Health-Advisors--Pipeline-for-current-and-future-openings-in-the-UK-_31078872",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 18,
+   "hits": [
+    "healthcare",
+    "health"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "eca710938a0af4",
@@ -38204,7 +38132,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "62c908d452ee33",
@@ -41256,7 +41185,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "d4cf15ab1c30da",
@@ -43869,14 +43799,14 @@
    "baseline": false
   },
   {
-   "id": "e6a2d181965e1e",
+   "id": "81c39b525e545a",
    "company": "Intercom",
    "region": "UK",
    "title": "Staff AI Product Manager",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7464291",
-   "posted": "2025-12-12T04:36:29-05:00",
-   "posted_date": "2025-12-12",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200",
+   "posted": "2025-11-20T08:26:34-05:00",
+   "posted_date": "2025-11-20",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 20,
@@ -43893,14 +43823,14 @@
    "baseline": false
   },
   {
-   "id": "81c39b525e545a",
+   "id": "e6a2d181965e1e",
    "company": "Intercom",
    "region": "UK",
    "title": "Staff AI Product Manager",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200",
-   "posted": "2025-11-20T08:26:34-05:00",
-   "posted_date": "2025-11-20",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7464291",
+   "posted": "2025-12-12T04:36:29-05:00",
+   "posted_date": "2025-12-12",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 20,
@@ -45317,6 +45247,13 @@
    "alert": false
   },
   {
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "KPMG",
    "region": "UK",
    "url": "https://kpmg.com/uk/en/careers.html",
@@ -45450,6 +45387,13 @@
    "alert": true
   },
   {
+   "company": "Zendesk",
+   "region": "UK",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Darktrace",
    "region": "UK",
    "url": "https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal",
@@ -45499,6 +45443,13 @@
    "company": "Philips UK",
    "region": "UK",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Abbott UK",
+   "region": "UK",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
    "kind": "feed_error",
    "alert": false
   },
@@ -45604,6 +45555,13 @@
    "url": "https://careers.castoredc.com/vacancies/",
    "kind": "link",
    "note": "careers.castoredc.com/vacancies/",
+   "alert": false
+  },
+  {
+   "company": "Abbott NL",
+   "region": "NL",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
+   "kind": "feed_error",
    "alert": false
   },
   {
@@ -45932,6 +45890,17 @@
  "status": [
   {
    "companies": [
+    "Abbott UK",
+    "Abbott NL"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Accenture",
     "Accenture NL"
    ],
@@ -45967,6 +45936,16 @@
    ],
    "source": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Fractal Analytics"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -46171,14 +46150,13 @@
   },
   {
    "companies": [
-    "Abbott UK",
-    "Abbott NL"
+    "Zendesk"
    ],
    "source": "workday",
-   "error": null,
-   "total": 98,
-   "in_region": 98,
-   "kept": 38
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
   },
   {
    "companies": [
@@ -46196,9 +46174,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 239,
-   "in_region": 75,
-   "kept": 29
+   "total": 238,
+   "in_region": 74,
+   "kept": 28
   },
   {
    "companies": [
@@ -46218,8 +46196,8 @@
    ],
    "source": "amazon",
    "error": null,
-   "total": 707,
-   "in_region": 707,
+   "total": 708,
+   "in_region": 708,
    "kept": 267
   },
   {
@@ -46228,7 +46206,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 718,
+   "total": 719,
    "in_region": 53,
    "kept": 15
   },
@@ -46238,7 +46216,7 @@
    ],
    "source": "atlassian",
    "error": null,
-   "total": 202,
+   "total": 201,
    "in_region": 41,
    "kept": 10
   },
@@ -46269,9 +46247,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 98,
-   "in_region": 53,
-   "kept": 28
+   "total": 96,
+   "in_region": 51,
+   "kept": 26
   },
   {
    "companies": [
@@ -46410,7 +46388,7 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 384,
+   "total": 385,
    "in_region": 228,
    "kept": 3
   },
@@ -46441,7 +46419,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 802,
+   "total": 801,
    "in_region": 94,
    "kept": 13
   },
@@ -46561,16 +46539,6 @@
   },
   {
    "companies": [
-    "Fractal Analytics"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 7,
-   "in_region": 7,
-   "kept": 2
-  },
-  {
-   "companies": [
     "GoCardless"
    ],
    "source": "greenhouse",
@@ -46585,9 +46553,9 @@
    ],
    "source": "yext_hca",
    "error": null,
-   "total": 39,
-   "in_region": 39,
-   "kept": 22
+   "total": 38,
+   "in_region": 38,
+   "kept": 21
   },
   {
    "companies": [
@@ -46736,8 +46704,8 @@
    ],
    "source": "pcsx",
    "error": null,
-   "total": 73,
-   "in_region": 68,
+   "total": 72,
+   "in_region": 67,
    "kept": 21
   },
   {
@@ -46938,9 +46906,9 @@
    ],
    "source": "jibe",
    "error": null,
-   "total": 3263,
-   "in_region": 307,
-   "kept": 126
+   "total": 3256,
+   "in_region": 306,
+   "kept": 125
   },
   {
    "companies": [
@@ -46958,8 +46926,8 @@
    ],
    "source": "workday",
    "error": null,
-   "total": 78,
-   "in_region": 78,
+   "total": 77,
+   "in_region": 77,
    "kept": 21
   },
   {
@@ -47072,7 +47040,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 731,
+   "total": 730,
    "in_region": 50,
    "kept": 14
   },
@@ -47162,7 +47130,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 350,
+   "total": 349,
    "in_region": 22,
    "kept": 3
   },
@@ -47233,7 +47201,7 @@
    ],
    "source": "jibe",
    "error": null,
-   "total": 285,
+   "total": 286,
    "in_region": 3,
    "kept": 2
   },
@@ -47249,16 +47217,6 @@
   },
   {
    "companies": [
-    "Zendesk"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 13,
-   "in_region": 13,
-   "kept": 2
-  },
-  {
-   "companies": [
     "ZorgDomein"
    ],
    "source": "recruitee",
@@ -47271,8 +47229,8 @@
  "counts": {
   "companies": 215,
   "feeds": 126,
-  "jobs": 1979,
-  "new_today": 11,
+  "jobs": 1974,
+  "new_today": 0,
   "pages": 5
  },
  "coverage": {
