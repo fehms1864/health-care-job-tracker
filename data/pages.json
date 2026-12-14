@@ -2,13 +2,14 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "32b4f0dc2c48af921d423832c629608bf8badd6d",
+  "hash": "a8901782613dc0924abfb19161806b9896837a55",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Junior-Delivery-Manager-Defence-and-Security/25120": "Agile Junior Delivery Manager, Defence and Security",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/AI-and-Data-Architect-Strategy-Governance-Architecture-AI-Data/24375": "AI and Data Architect, Strategy, Governance & Architecture, AI & Data",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/AI-Governance-Lead-Manager-Financial-Services/24374": "AI Governance Lead, Manager, Financial Services",
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Analyst-Client-and-Engagement-Set-up/25303": "Analyst, Client and Engagement Set-up",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Architect-Manager-Senior-Manager-Commerce/24737": "Architect, Manager/Senior Manager - Commerce",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Architect-Senior-Manager-Insurance-Deloitte-Digital/24385": "Architect, Senior Manager, Insurance, Deloitte Digital",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Life-Sciences-and-Healthcare-Commercial-Due-Diligence/25704": "Assistant Director Life Sciences and Healthcare, Commercial Due Diligence",
@@ -21,38 +22,38 @@
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Government-and-Public-Sector-Occupiers-and-Capital-Projects/22155": "Assistant Director, Government and Public Sector Occupiers and Capital Projects",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Legal-Strategy-Strategy-and-Business-Design/23845": "Assistant Director, Legal Strategy, Strategy and Business Design",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People/25837": "Assistant Director, M&A People",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24945": "Assistant Director, M&A Technology",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24541": "Assistant Director, M&A Technology"
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24945": "Assistant Director, M&A Technology"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-14T03:59:12+00:00",
+  "checked": "2026-12-14T22:50:40+00:00",
   "error": null,
   "changed_on": "2026-12-14",
-  "new_links": {},
-  "new_on": "2026-11-05"
+  "new_links": {
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Analyst-Client-and-Engagement-Set-up/25303": "Analyst, Client and Engagement Set-up"
+  },
+  "new_on": "2026-12-14"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "c5e25df05a4019dd0cd4168c4660081181747626",
+  "hash": "54ed9d93570f820a095749975afb31b690a5e91a",
   "postings": {
-   "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-hyderabad-jid-2994": "FinCrime Investigator - AML Investigations",
-   "https://wise.jobs/job/senior-solutions-engineer-ic3-apac-in-singapore-jid-4653": "Senior Solutions Engineer (IC3) - APAC",
-   "https://wise.jobs/job/customer-support-specialist-pt-in-sao-paulo-jid-4652": "Customer Support Specialist (PT)",
-   "https://wise.jobs/job/business-operations-associate-manager-risk-assurance-in-singapore-jid-4651": "Business Operations Associate Manager - Risk Assurance",
-   "https://wise.jobs/job/fp-and-a-analyst-finance-business-partnering-in-hyderabad-jid-4263": "FP&A Analyst (Finance Business Partnering)",
-   "https://wise.jobs/job/global-compliance-monitoring-and-testing-manager-in-hyderabad-jid-4363": "Global Compliance Monitoring & Testing Manager",
-   "https://wise.jobs/job/people-operations-intern-in-hyderabad-jid-4403": "People Operations Intern",
-   "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-tokyo-jid-3154": "Payment Operations Regional Senior Specialist",
-   "https://wise.jobs/job/risk-and-controls-team-senior-specialist-in-tallinn-jid-3972": "Risk and Controls Team Senior Specialist",
-   "https://wise.jobs/job/apac-regional-technical-compliance-lead-in-singapore-jid-4650": "APAC Regional Technical Compliance Lead",
-   "https://wise.jobs/job/tax-manager-in-austin-jid-4332": "Tax Manager",
-   "https://wise.jobs/job/kyc-operations-senior-analyst-total-service-in-sao-paulo-jid-4649": "KYC Operations Senior Analyst - Total Service"
+   "https://wise.jobs/job/senior-software-engineer-ii-wise-for-banks-in-london-jid-4530": "Senior Software Engineer II - Wise for Banks",
+   "https://wise.jobs/job/senior-software-engineer-wise-platform-in-london-jid-4052": "Senior Software Engineer - Wise Platform",
+   "https://wise.jobs/job/senior-software-engineer-ii-cash-management-in-london-jid-4392": "Senior Software Engineer II - Cash Management",
+   "https://wise.jobs/job/engineering-lead-api-experience-in-london-jid-4529": "Engineering Lead - API Experience",
+   "https://wise.jobs/job/engineering-lead-send-for-partners-in-london-jid-4398": "Engineering Lead - Send for Partners",
+   "https://wise.jobs/job/engineering-lead-wise-for-enterprise-in-london-jid-3755": "Engineering Lead - Wise for Enterprise",
+   "https://wise.jobs/job/senior-business-development-manager-nordics-in-london-jid-4005": "Senior Business Development Manager, Nordics",
+   "https://wise.jobs/job/senior-brand-designer-web-in-london-jid-4523": "Senior Brand Designer (Web)",
+   "https://wise.jobs/job/engineering-lead-business-operations-tooling-in-tallinn-jid-4657": "Engineering Lead - Business Operations Tooling",
+   "https://wise.jobs/job/senior-product-compliance-and-risk-manager-uk-tax-and-investments-in-london-jid-4607": "Senior Product Compliance & Risk Manager UK (Tax and Investments)",
+   "https://wise.jobs/job/enterprise-pricing-manager-emea-in-london-jid-4312": "Enterprise Pricing Manager (EMEA)"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-14T03:59:12+00:00",
+  "checked": "2026-12-14T22:50:40+00:00",
   "error": null,
   "changed_on": "2026-12-14",
   "new_links": {},
@@ -61,8 +62,9 @@
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "730f0e47620d4e27e0aac12a304115c578cfd0a7",
+  "hash": "7764e467c16da85d5b1296e37b7e7a149a71d997",
   "postings": {
+   "https://optiver.com/join-us/jobs/trading/sydney/trading-operations-analyst-2/": "Trading Operations Analyst",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-researcher/": "Quantitative Researcher",
    "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-us-treasuries/": "Quantitative Strategist - Systematic US Treasuries",
@@ -75,12 +77,11 @@
    "https://optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/": "FutureFocus: Tech 2027",
    "https://optiver.com/join-us/jobs/technology/shanghai/technology-procurement-sourcing-specialist/": "Technology Procurement Sourcing Specialist",
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/mumbai/operational-risk-manager/": "Operational Risk Manager",
-   "https://optiver.com/join-us/jobs/technology/new-york/software-engineer-ai-lab/": "Software Engineer - AI Lab",
-   "https://optiver.com/join-us/jobs/technology/london/software-engineer-digital-assets-2/": "Software Engineer - Digital Assets"
+   "https://optiver.com/join-us/jobs/technology/new-york/software-engineer-ai-lab/": "Software Engineer - AI Lab"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-14T03:59:12+00:00",
+  "checked": "2026-12-14T22:50:40+00:00",
   "error": null,
   "changed_on": "2026-12-14",
   "new_links": {},
@@ -97,7 +98,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-14T03:59:12+00:00",
+  "checked": "2026-12-14T22:50:40+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -106,25 +107,29 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "a8f6fe2f2aac7541077d638b40bdf00bc38df20a",
+  "hash": "a4fed7652d36dbaaf85594d3bf0ce7349010fef0",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-fwa-ai-engineer-1100088889/": "Manager - FWA AI Engineer",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-internal-events-engagement-1100093641/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-sustainability-1100093640/": "Tamheer - Sustainability",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-executive-manager-population-health-management-care-programs-1100093636/": "Senior Executive Manager – Population Health Management & Care Programs",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-actuarial-1100091203/": "Manager - Actuarial",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-psychiatry-1100051012/": "Senior Registrar - Psychiatry",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-education-1100093586/": "Nurse Education",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-adult-endocrinology-1100093585/": "Assistant Consultant - Adult Endocrinology",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-adult-endocrinology-1100089121/": "Consultant - Adult Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-project-management-office-pipeline-1100093496/": "Manager - Project Management Office (Pipeline)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-business-performance-and-planning-1100093447/": "COOP - Business Performance and Planning",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-internal-medicine-1100077991/": "Registrar - Internal Medicine",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-family-medicine-1100093440/": "Registrar - Family Medicine"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-14T03:59:12+00:00",
+  "checked": "2026-12-14T22:50:40+00:00",
   "error": null,
   "changed_on": "2026-12-14",
-  "new_links": {},
-  "new_on": "2026-12-10"
+  "new_links": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-internal-events-engagement-1100093641/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-sustainability-1100093640/": "Tamheer - Sustainability",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-executive-manager-population-health-management-care-programs-1100093636/": "Senior Executive Manager – Population Health Management & Care Programs"
+  },
+  "new_on": "2026-12-14"
  }
 }
