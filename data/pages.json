@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "a8901782613dc0924abfb19161806b9896837a55",
+  "hash": "38232b7bce75b8b8081724a0dd140f8fe7150c08",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,19 +26,18 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-14T22:50:40+00:00",
+  "checked": "2026-12-15T10:20:06+00:00",
   "error": null,
-  "changed_on": "2026-12-14",
-  "new_links": {
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Analyst-Client-and-Engagement-Set-up/25303": "Analyst, Client and Engagement Set-up"
-  },
+  "changed_on": "2026-12-15",
+  "new_links": {},
   "new_on": "2026-12-14"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "54ed9d93570f820a095749975afb31b690a5e91a",
+  "hash": "035742f6886eb4e0907f859186ae38eeeda824f5",
   "postings": {
+   "https://wise.jobs/job/fincrime-operations-team-lead-sar-reporting-in-hyderabad-jid-4534": "FinCrime Operations Team Lead - SAR Reporting",
    "https://wise.jobs/job/senior-software-engineer-ii-wise-for-banks-in-london-jid-4530": "Senior Software Engineer II - Wise for Banks",
    "https://wise.jobs/job/senior-software-engineer-wise-platform-in-london-jid-4052": "Senior Software Engineer - Wise Platform",
    "https://wise.jobs/job/senior-software-engineer-ii-cash-management-in-london-jid-4392": "Senior Software Engineer II - Cash Management",
@@ -48,21 +47,22 @@
    "https://wise.jobs/job/senior-business-development-manager-nordics-in-london-jid-4005": "Senior Business Development Manager, Nordics",
    "https://wise.jobs/job/senior-brand-designer-web-in-london-jid-4523": "Senior Brand Designer (Web)",
    "https://wise.jobs/job/engineering-lead-business-operations-tooling-in-tallinn-jid-4657": "Engineering Lead - Business Operations Tooling",
-   "https://wise.jobs/job/senior-product-compliance-and-risk-manager-uk-tax-and-investments-in-london-jid-4607": "Senior Product Compliance & Risk Manager UK (Tax and Investments)",
-   "https://wise.jobs/job/enterprise-pricing-manager-emea-in-london-jid-4312": "Enterprise Pricing Manager (EMEA)"
+   "https://wise.jobs/job/senior-product-compliance-and-risk-manager-uk-tax-and-investments-in-london-jid-4607": "Senior Product Compliance & Risk Manager UK (Tax and Investments)"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-14T22:50:40+00:00",
+  "checked": "2026-12-15T10:20:06+00:00",
   "error": null,
-  "changed_on": "2026-12-14",
-  "new_links": {},
-  "new_on": "2026-12-12"
+  "changed_on": "2026-12-15",
+  "new_links": {
+   "https://wise.jobs/job/fincrime-operations-team-lead-sar-reporting-in-hyderabad-jid-4534": "FinCrime Operations Team Lead - SAR Reporting"
+  },
+  "new_on": "2026-12-15"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "7764e467c16da85d5b1296e37b7e7a149a71d997",
+  "hash": "6f5566092e7512dc9d1df124b6c7e8ce11163dd9",
   "postings": {
    "https://optiver.com/join-us/jobs/trading/sydney/trading-operations-analyst-2/": "Trading Operations Analyst",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-researcher/": "Quantitative Researcher",
@@ -81,9 +81,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-14T22:50:40+00:00",
+  "checked": "2026-12-15T10:20:06+00:00",
   "error": null,
-  "changed_on": "2026-12-14",
+  "changed_on": "2026-12-15",
   "new_links": {},
   "new_on": "2026-12-04"
  },
@@ -98,7 +98,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-14T22:50:40+00:00",
+  "checked": "2026-12-15T10:20:06+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -107,8 +107,10 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "a4fed7652d36dbaaf85594d3bf0ce7349010fef0",
+  "hash": "3afa8264b2a52b2f6972a73653155fcea048a304",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-culture-engagement-1100093682/": "Tamheer - Culture & Engagement",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-fwa-ai-engineer-1100088889/": "Manager - FWA AI Engineer",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-internal-events-engagement-1100093641/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-sustainability-1100093640/": "Tamheer - Sustainability",
@@ -116,20 +118,17 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-actuarial-1100091203/": "Manager - Actuarial",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-registrar-psychiatry-1100051012/": "Senior Registrar - Psychiatry",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-education-1100093586/": "Nurse Education",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-adult-endocrinology-1100093585/": "Assistant Consultant - Adult Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/consultant-adult-endocrinology-1100089121/": "Consultant - Adult Endocrinology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-adult-endocrinology-1100093585/": "Assistant Consultant - Adult Endocrinology"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-14T22:50:40+00:00",
+  "checked": "2026-12-15T10:20:06+00:00",
   "error": null,
-  "changed_on": "2026-12-14",
+  "changed_on": "2026-12-15",
   "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-internal-events-engagement-1100093641/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-sustainability-1100093640/": "Tamheer - Sustainability",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-executive-manager-population-health-management-care-programs-1100093636/": "Senior Executive Manager – Population Health Management & Care Programs"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-culture-engagement-1100093682/": "Tamheer - Culture & Engagement",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement"
   },
-  "new_on": "2026-12-14"
+  "new_on": "2026-12-15"
  }
 }
