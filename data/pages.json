@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "402accd819c58bdfd84c63f27666741e45f79ce9",
+  "hash": "7e4d1d36e537dc6660af565b703ac9e775bdb416",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T16:03:16+00:00",
+  "checked": "2026-12-16T21:24:30+00:00",
   "error": null,
   "changed_on": "2026-12-16",
   "new_links": {},
@@ -35,8 +35,10 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "377f6836b56568a8edd1ae07b68e3b5e62d95baf",
+  "hash": "4f788e117d0da1e7061d39a0d61f64d4d2f33558",
   "postings": {
+   "https://wise.jobs/job/kyc-operations-team-lead-platform-in-sao-paulo-jid-4669": "KYC Operations Team Lead - Platform",
+   "https://wise.jobs/job/kyc-operations-analyst-platform-in-sao-paulo-jid-4668": "KYC Operations Analyst - Platform",
    "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
    "https://wise.jobs/job/design-director-global-kyc-and-onboarding-in-london-jid-3612": "Design Director - Global KYC & Onboarding",
    "https://wise.jobs/job/senior-software-engineer-risk-and-control-governance-team-in-tallinn-jid-4667": "Senior Software Engineer- Risk & Control Governance team",
@@ -46,13 +48,11 @@
    "https://wise.jobs/job/global-people-operations-lead-in-budapest-jid-4665": "Global People Operations Lead",
    "https://wise.jobs/job/senior-workplace-operations-manager-hyd-in-hyderabad-jid-4664": "Senior Workplace Operations Manager - HYD",
    "https://wise.jobs/job/complaints-and-ombudsman-officer-in-sao-paulo-jid-4663": "Complaints & Ombudsman Officer",
-   "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-sao-paulo-jid-4662": "Payment Operations Regional Senior Specialist",
-   "https://wise.jobs/job/reporting-operations-specialist-in-sao-paulo-jid-4661": "Reporting Operations Specialist",
-   "https://wise.jobs/job/global-complaints-senior-lead-in-sao-paulo-jid-2559": "Global Complaints Senior Lead"
+   "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-sao-paulo-jid-4662": "Payment Operations Regional Senior Specialist"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T16:03:16+00:00",
+  "checked": "2026-12-16T21:24:30+00:00",
   "error": null,
   "changed_on": "2026-12-16",
   "new_links": {
@@ -65,7 +65,7 @@
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "69858f2383fc35d693960db723bfa09e42ac8813",
+  "hash": "f5252fcae2c54c7bd9bd973723dfb32c5045055c",
   "postings": {
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/": "Senior Compliance Manager",
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/payroll-officer/": "Payroll Officer",
@@ -84,7 +84,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T16:03:16+00:00",
+  "checked": "2026-12-16T21:24:30+00:00",
   "error": null,
   "changed_on": "2026-12-16",
   "new_links": {
@@ -103,7 +103,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-16T16:03:16+00:00",
+  "checked": "2026-12-16T21:24:30+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -112,7 +112,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "103f225935866a80822cebddc000d460653950b4",
+  "hash": "dbe43edf3a18e804d7f4888e24aec0dcf22db4bb",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-home-healthcare-1100093228/": "View Job Details",
@@ -127,7 +127,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T16:03:16+00:00",
+  "checked": "2026-12-16T21:24:30+00:00",
   "error": null,
   "changed_on": "2026-12-16",
   "new_links": {
