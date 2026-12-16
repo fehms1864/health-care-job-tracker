@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T01:18:21+00:00",
+  "checked": "2026-12-16T06:07:39+00:00",
   "error": null,
   "changed_on": "2026-12-16",
   "new_links": {},
@@ -35,8 +35,9 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "64632030926d03027563cb974e6002c37c9f57cb",
+  "hash": "8a0cb88a982f386fa682bc2f86bf69c653e925ac",
   "postings": {
+   "https://wise.jobs/job/senior-workplace-operations-manager-hyd-in-hyderabad-jid-4664": "Senior Workplace Operations Manager - HYD",
    "https://wise.jobs/job/complaints-and-ombudsman-officer-in-sao-paulo-jid-4663": "Complaints & Ombudsman Officer",
    "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-sao-paulo-jid-4662": "Payment Operations Regional Senior Specialist",
    "https://wise.jobs/job/reporting-operations-specialist-in-sao-paulo-jid-4661": "Reporting Operations Specialist",
@@ -47,28 +48,25 @@
    "https://wise.jobs/job/fincrime-operations-team-lead-sar-reporting-in-hyderabad-jid-4534": "FinCrime Operations Team Lead - SAR Reporting",
    "https://wise.jobs/job/senior-software-engineer-ii-wise-for-banks-in-london-jid-4530": "Senior Software Engineer II - Wise for Banks",
    "https://wise.jobs/job/senior-software-engineer-wise-platform-in-london-jid-4052": "Senior Software Engineer - Wise Platform",
-   "https://wise.jobs/job/senior-software-engineer-ii-cash-management-in-london-jid-4392": "Senior Software Engineer II - Cash Management",
-   "https://wise.jobs/job/engineering-lead-api-experience-in-london-jid-4529": "Engineering Lead - API Experience"
+   "https://wise.jobs/job/senior-software-engineer-ii-cash-management-in-london-jid-4392": "Senior Software Engineer II - Cash Management"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T01:18:21+00:00",
+  "checked": "2026-12-16T06:07:39+00:00",
   "error": null,
   "changed_on": "2026-12-16",
   "new_links": {
-   "https://wise.jobs/job/complaints-and-ombudsman-officer-in-sao-paulo-jid-4663": "Complaints & Ombudsman Officer",
-   "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-sao-paulo-jid-4662": "Payment Operations Regional Senior Specialist",
-   "https://wise.jobs/job/reporting-operations-specialist-in-sao-paulo-jid-4661": "Reporting Operations Specialist",
-   "https://wise.jobs/job/global-complaints-senior-lead-in-sao-paulo-jid-2559": "Global Complaints Senior Lead",
-   "https://wise.jobs/job/senior-product-compliance-manager-fincrime-risk-assessment-in-london-jid-4151": "Senior Product Compliance Manager - FinCrime Risk Assessment"
+   "https://wise.jobs/job/senior-workplace-operations-manager-hyd-in-hyderabad-jid-4664": "Senior Workplace Operations Manager - HYD"
   },
   "new_on": "2026-12-16"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "0c8dea0fb2041a18f8776ece0a759ffa953b85a9",
+  "hash": "f5252fcae2c54c7bd9bd973723dfb32c5045055c",
   "postings": {
+   "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/": "Senior Compliance Manager",
+   "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/payroll-officer/": "Payroll Officer",
    "https://optiver.com/join-us/jobs/trading/sydney/trading-operations-analyst-2/": "Trading Operations Analyst",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-researcher/": "Quantitative Researcher",
    "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)",
@@ -80,17 +78,17 @@
    "https://optiver.com/join-us/jobs/technology/london/data-center-engineer/": "Data Center Engineer",
    "https://optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/": "FutureFocus: Quants 2027",
    "https://optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/": "FutureFocus: Tech 2027",
-   "https://optiver.com/join-us/jobs/technology/shanghai/technology-procurement-sourcing-specialist/": "Technology Procurement Sourcing Specialist",
-   "https://optiver.com/join-us/jobs/risk-finance-and-legal/mumbai/operational-risk-manager/": "Operational Risk Manager",
-   "https://optiver.com/join-us/jobs/technology/new-york/software-engineer-ai-lab/": "Software Engineer - AI Lab"
+   "https://optiver.com/join-us/jobs/technology/shanghai/technology-procurement-sourcing-specialist/": "Technology Procurement Sourcing Specialist"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T01:18:21+00:00",
+  "checked": "2026-12-16T06:07:39+00:00",
   "error": null,
   "changed_on": "2026-12-16",
-  "new_links": {},
-  "new_on": "2026-12-04"
+  "new_links": {
+   "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/": "Senior Compliance Manager"
+  },
+  "new_on": "2026-12-16"
  },
  "https://careers.shezlong.com/": {
   "company": "Shezlong",
@@ -103,7 +101,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-16T01:18:21+00:00",
+  "checked": "2026-12-16T06:07:39+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -112,7 +110,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "be2dcd249012b1443d0837aef685e50860f47279",
+  "hash": "1c535695f2fe4c8377b43e82168288b9b6280600",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-culture-engagement-1100093682/": "Tamheer - Culture & Engagement",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement",
@@ -127,7 +125,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T01:18:21+00:00",
+  "checked": "2026-12-16T06:07:39+00:00",
   "error": null,
   "changed_on": "2026-12-16",
   "new_links": {},
