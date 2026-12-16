@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "38232b7bce75b8b8081724a0dd140f8fe7150c08",
+  "hash": "c61653fa747321ed1d8460499ab13ce3c2666045",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,43 +26,48 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-15T10:20:06+00:00",
+  "checked": "2026-12-16T01:18:21+00:00",
   "error": null,
-  "changed_on": "2026-12-15",
+  "changed_on": "2026-12-16",
   "new_links": {},
   "new_on": "2026-12-14"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "035742f6886eb4e0907f859186ae38eeeda824f5",
+  "hash": "64632030926d03027563cb974e6002c37c9f57cb",
   "postings": {
+   "https://wise.jobs/job/complaints-and-ombudsman-officer-in-sao-paulo-jid-4663": "Complaints & Ombudsman Officer",
+   "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-sao-paulo-jid-4662": "Payment Operations Regional Senior Specialist",
+   "https://wise.jobs/job/reporting-operations-specialist-in-sao-paulo-jid-4661": "Reporting Operations Specialist",
+   "https://wise.jobs/job/global-complaints-senior-lead-in-sao-paulo-jid-2559": "Global Complaints Senior Lead",
+   "https://wise.jobs/job/ai-implementation-manager-kyc-and-kyb-in-london-jid-4660": "AI Implementation Manager [KYC & KYB]",
+   "https://wise.jobs/job/senior-product-compliance-manager-fincrime-risk-assessment-in-london-jid-4151": "Senior Product Compliance Manager - FinCrime Risk Assessment",
+   "https://wise.jobs/job/senior-backend-engineer-case-lifecycle-platform-in-budapest-jid-4659": "Senior Backend Engineer - Case Lifecycle Platform",
    "https://wise.jobs/job/fincrime-operations-team-lead-sar-reporting-in-hyderabad-jid-4534": "FinCrime Operations Team Lead - SAR Reporting",
    "https://wise.jobs/job/senior-software-engineer-ii-wise-for-banks-in-london-jid-4530": "Senior Software Engineer II - Wise for Banks",
    "https://wise.jobs/job/senior-software-engineer-wise-platform-in-london-jid-4052": "Senior Software Engineer - Wise Platform",
    "https://wise.jobs/job/senior-software-engineer-ii-cash-management-in-london-jid-4392": "Senior Software Engineer II - Cash Management",
-   "https://wise.jobs/job/engineering-lead-api-experience-in-london-jid-4529": "Engineering Lead - API Experience",
-   "https://wise.jobs/job/engineering-lead-send-for-partners-in-london-jid-4398": "Engineering Lead - Send for Partners",
-   "https://wise.jobs/job/engineering-lead-wise-for-enterprise-in-london-jid-3755": "Engineering Lead - Wise for Enterprise",
-   "https://wise.jobs/job/senior-business-development-manager-nordics-in-london-jid-4005": "Senior Business Development Manager, Nordics",
-   "https://wise.jobs/job/senior-brand-designer-web-in-london-jid-4523": "Senior Brand Designer (Web)",
-   "https://wise.jobs/job/engineering-lead-business-operations-tooling-in-tallinn-jid-4657": "Engineering Lead - Business Operations Tooling",
-   "https://wise.jobs/job/senior-product-compliance-and-risk-manager-uk-tax-and-investments-in-london-jid-4607": "Senior Product Compliance & Risk Manager UK (Tax and Investments)"
+   "https://wise.jobs/job/engineering-lead-api-experience-in-london-jid-4529": "Engineering Lead - API Experience"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-15T10:20:06+00:00",
+  "checked": "2026-12-16T01:18:21+00:00",
   "error": null,
-  "changed_on": "2026-12-15",
+  "changed_on": "2026-12-16",
   "new_links": {
-   "https://wise.jobs/job/fincrime-operations-team-lead-sar-reporting-in-hyderabad-jid-4534": "FinCrime Operations Team Lead - SAR Reporting"
+   "https://wise.jobs/job/complaints-and-ombudsman-officer-in-sao-paulo-jid-4663": "Complaints & Ombudsman Officer",
+   "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-sao-paulo-jid-4662": "Payment Operations Regional Senior Specialist",
+   "https://wise.jobs/job/reporting-operations-specialist-in-sao-paulo-jid-4661": "Reporting Operations Specialist",
+   "https://wise.jobs/job/global-complaints-senior-lead-in-sao-paulo-jid-2559": "Global Complaints Senior Lead",
+   "https://wise.jobs/job/senior-product-compliance-manager-fincrime-risk-assessment-in-london-jid-4151": "Senior Product Compliance Manager - FinCrime Risk Assessment"
   },
-  "new_on": "2026-12-15"
+  "new_on": "2026-12-16"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "6f5566092e7512dc9d1df124b6c7e8ce11163dd9",
+  "hash": "0c8dea0fb2041a18f8776ece0a759ffa953b85a9",
   "postings": {
    "https://optiver.com/join-us/jobs/trading/sydney/trading-operations-analyst-2/": "Trading Operations Analyst",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-researcher/": "Quantitative Researcher",
@@ -81,9 +86,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-15T10:20:06+00:00",
+  "checked": "2026-12-16T01:18:21+00:00",
   "error": null,
-  "changed_on": "2026-12-15",
+  "changed_on": "2026-12-16",
   "new_links": {},
   "new_on": "2026-12-04"
  },
@@ -98,7 +103,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-15T10:20:06+00:00",
+  "checked": "2026-12-16T01:18:21+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -107,7 +112,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "3afa8264b2a52b2f6972a73653155fcea048a304",
+  "hash": "be2dcd249012b1443d0837aef685e50860f47279",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-culture-engagement-1100093682/": "Tamheer - Culture & Engagement",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement",
@@ -122,13 +127,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-15T10:20:06+00:00",
+  "checked": "2026-12-16T01:18:21+00:00",
   "error": null,
-  "changed_on": "2026-12-15",
-  "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-culture-engagement-1100093682/": "Tamheer - Culture & Engagement",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement"
-  },
+  "changed_on": "2026-12-16",
+  "new_links": {},
   "new_on": "2026-12-15"
  }
 }
