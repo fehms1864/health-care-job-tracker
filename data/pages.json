@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "7e4d1d36e537dc6660af565b703ac9e775bdb416",
+  "hash": "538552400bef4d8612481e870d57ed30a03abafd",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,41 +26,40 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T21:24:30+00:00",
+  "checked": "2026-12-17T11:44:35+00:00",
   "error": null,
-  "changed_on": "2026-12-16",
+  "changed_on": "2026-12-17",
   "new_links": {},
   "new_on": "2026-12-14"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "4f788e117d0da1e7061d39a0d61f64d4d2f33558",
+  "hash": "b634abadd00bde0ab7a801154e1048131dde98fe",
   "postings": {
+   "https://wise.jobs/job/lead-product-analyst-in-london-jid-3846": "Lead Product Analyst",
+   "https://wise.jobs/job/copywriter-wise-platform-in-london-jid-4671": "Copywriter - Wise Platform",
+   "https://wise.jobs/job/assistant-manager-finance-risk-and-controls-in-hyderabad-jid-4528": "Assistant Manager - Finance Risk and Controls",
+   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager",
+   "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-sao-paulo-jid-4636": "FinCrime Investigator - AML Investigations",
+   "https://wise.jobs/job/senior-software-engineer-ii-risk-control-and-governance-in-london-jid-4621": "Senior Software Engineer II - Risk Control & Governance",
+   "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
    "https://wise.jobs/job/kyc-operations-team-lead-platform-in-sao-paulo-jid-4669": "KYC Operations Team Lead - Platform",
    "https://wise.jobs/job/kyc-operations-analyst-platform-in-sao-paulo-jid-4668": "KYC Operations Analyst - Platform",
-   "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
    "https://wise.jobs/job/design-director-global-kyc-and-onboarding-in-london-jid-3612": "Design Director - Global KYC & Onboarding",
    "https://wise.jobs/job/senior-software-engineer-risk-and-control-governance-team-in-tallinn-jid-4667": "Senior Software Engineer- Risk & Control Governance team",
-   "https://wise.jobs/job/global-head-of-partnerships-b2b-in-london-jid-4666": "Global Head of Partnerships - B2B",
-   "https://wise.jobs/job/fp-and-a-analyst-finance-business-partnering-in-hyderabad-jid-4263": "FP&A Analyst (Finance Business Partnering)",
-   "https://wise.jobs/job/fincrime-operations-team-lead-pep-in-kuala-lumpur-jid-4554": "FinCrime Operations Team Lead - PEP",
-   "https://wise.jobs/job/global-people-operations-lead-in-budapest-jid-4665": "Global People Operations Lead",
-   "https://wise.jobs/job/senior-workplace-operations-manager-hyd-in-hyderabad-jid-4664": "Senior Workplace Operations Manager - HYD",
-   "https://wise.jobs/job/complaints-and-ombudsman-officer-in-sao-paulo-jid-4663": "Complaints & Ombudsman Officer",
-   "https://wise.jobs/job/payment-operations-regional-senior-specialist-in-sao-paulo-jid-4662": "Payment Operations Regional Senior Specialist"
+   "https://wise.jobs/job/global-head-of-partnerships-b2b-in-london-jid-4666": "Global Head of Partnerships - B2B"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T21:24:30+00:00",
+  "checked": "2026-12-17T11:44:35+00:00",
   "error": null,
-  "changed_on": "2026-12-16",
+  "changed_on": "2026-12-17",
   "new_links": {
-   "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
-   "https://wise.jobs/job/fincrime-operations-team-lead-pep-in-kuala-lumpur-jid-4554": "FinCrime Operations Team Lead - PEP",
-   "https://wise.jobs/job/global-people-operations-lead-in-budapest-jid-4665": "Global People Operations Lead"
+   "https://wise.jobs/job/lead-product-analyst-in-london-jid-3846": "Lead Product Analyst",
+   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager"
   },
-  "new_on": "2026-12-16"
+  "new_on": "2026-12-17"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -84,12 +83,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T21:24:30+00:00",
+  "checked": "2026-12-17T11:44:35+00:00",
   "error": null,
   "changed_on": "2026-12-16",
-  "new_links": {
-   "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/": "Senior Compliance Manager"
-  },
+  "new_links": {},
   "new_on": "2026-12-16"
  },
  "https://careers.shezlong.com/": {
@@ -103,7 +100,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-16T21:24:30+00:00",
+  "checked": "2026-12-17T11:44:35+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -112,8 +109,9 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "dbe43edf3a18e804d7f4888e24aec0dcf22db4bb",
+  "hash": "67d681ac232a1cad4829b3685c4171e7f3249542",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-1100093792/": "Assistant Consultant - Internal Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-home-healthcare-1100093228/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-associate-key-account-customer-care-pipeline-1100093716/": "View Job Details",
@@ -121,21 +119,15 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-culture-engagement-1100093682/": "Tamheer - Culture & Engagement",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-fwa-ai-engineer-1100088889/": "Manager - FWA AI Engineer",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-internal-events-engagement-1100093641/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-sustainability-1100093640/": "Tamheer - Sustainability",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-executive-manager-population-health-management-care-programs-1100093636/": "Senior Executive Manager – Population Health Management & Care Programs"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-16T21:24:30+00:00",
+  "checked": "2026-12-17T11:44:35+00:00",
   "error": null,
-  "changed_on": "2026-12-16",
-  "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-home-healthcare-1100093228/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-associate-key-account-customer-care-pipeline-1100093716/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100073541/": "Manager - Pre Authorization (Pipeline)"
-  },
+  "changed_on": "2026-12-17",
+  "new_links": {},
   "new_on": "2026-12-16"
  }
 }
