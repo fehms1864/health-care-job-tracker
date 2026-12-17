@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "538552400bef4d8612481e870d57ed30a03abafd",
+  "hash": "e21236d7d57abca7661366f35ceaf6116222b55e",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-17T11:44:35+00:00",
+  "checked": "2026-12-17T18:03:38+00:00",
   "error": null,
   "changed_on": "2026-12-17",
   "new_links": {},
@@ -35,8 +35,10 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "b634abadd00bde0ab7a801154e1048131dde98fe",
+  "hash": "dcf36ee6967b059dac3b34c5e72416cea5e78320",
   "postings": {
+   "https://wise.jobs/job/product-compliance-senior-manager-global-safeguarding-in-london-jid-4672": "Product Compliance Senior Manager - Global Safeguarding",
+   "https://wise.jobs/job/senior-analytics-manager-aml-prevent-in-london-jid-4539": "Senior Analytics Manager - AML Prevent",
    "https://wise.jobs/job/lead-product-analyst-in-london-jid-3846": "Lead Product Analyst",
    "https://wise.jobs/job/copywriter-wise-platform-in-london-jid-4671": "Copywriter - Wise Platform",
    "https://wise.jobs/job/assistant-manager-finance-risk-and-controls-in-hyderabad-jid-4528": "Assistant Manager - Finance Risk and Controls",
@@ -46,25 +48,22 @@
    "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
    "https://wise.jobs/job/kyc-operations-team-lead-platform-in-sao-paulo-jid-4669": "KYC Operations Team Lead - Platform",
    "https://wise.jobs/job/kyc-operations-analyst-platform-in-sao-paulo-jid-4668": "KYC Operations Analyst - Platform",
-   "https://wise.jobs/job/design-director-global-kyc-and-onboarding-in-london-jid-3612": "Design Director - Global KYC & Onboarding",
-   "https://wise.jobs/job/senior-software-engineer-risk-and-control-governance-team-in-tallinn-jid-4667": "Senior Software Engineer- Risk & Control Governance team",
-   "https://wise.jobs/job/global-head-of-partnerships-b2b-in-london-jid-4666": "Global Head of Partnerships - B2B"
+   "https://wise.jobs/job/design-director-global-kyc-and-onboarding-in-london-jid-3612": "Design Director - Global KYC & Onboarding"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-17T11:44:35+00:00",
+  "checked": "2026-12-17T18:03:38+00:00",
   "error": null,
   "changed_on": "2026-12-17",
   "new_links": {
-   "https://wise.jobs/job/lead-product-analyst-in-london-jid-3846": "Lead Product Analyst",
-   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager"
+   "https://wise.jobs/job/product-compliance-senior-manager-global-safeguarding-in-london-jid-4672": "Product Compliance Senior Manager - Global Safeguarding"
   },
   "new_on": "2026-12-17"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "f5252fcae2c54c7bd9bd973723dfb32c5045055c",
+  "hash": "6442e4f69b59d989c832e7f52a6b24aa7b1dbbd8",
   "postings": {
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/": "Senior Compliance Manager",
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/payroll-officer/": "Payroll Officer",
@@ -83,9 +82,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-17T11:44:35+00:00",
+  "checked": "2026-12-17T18:03:38+00:00",
   "error": null,
-  "changed_on": "2026-12-16",
+  "changed_on": "2026-12-17",
   "new_links": {},
   "new_on": "2026-12-16"
  },
@@ -100,7 +99,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-17T11:44:35+00:00",
+  "checked": "2026-12-17T18:03:38+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -109,7 +108,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "67d681ac232a1cad4829b3685c4171e7f3249542",
+  "hash": "5e6f99ef2cd295b1385fd946c60f501ecd9ec9c2",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-1100093792/": "Assistant Consultant - Internal Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
@@ -124,7 +123,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-17T11:44:35+00:00",
+  "checked": "2026-12-17T18:03:38+00:00",
   "error": null,
   "changed_on": "2026-12-17",
   "new_links": {},
