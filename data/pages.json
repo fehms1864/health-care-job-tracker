@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "e21236d7d57abca7661366f35ceaf6116222b55e",
+  "hash": "5becefce1d99aab709721c8bb5755fe5e02bc330",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,17 +26,21 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-17T18:03:38+00:00",
+  "checked": "2026-12-18T11:26:09+00:00",
   "error": null,
-  "changed_on": "2026-12-17",
+  "changed_on": "2026-12-18",
   "new_links": {},
   "new_on": "2026-12-14"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "dcf36ee6967b059dac3b34c5e72416cea5e78320",
+  "hash": "a0ca6949a8b9076332deee59afdc584b4d3829d3",
   "postings": {
+   "https://wise.jobs/job/global-compliance-assurance-planning-and-enablement-senior-manager-in-hyderabad-jid-4675": "Global Compliance Assurance Planning & Enablement Senior Manager",
+   "https://wise.jobs/job/regulatory-compliance-officer-malaysia-in-kuala-lumpur-jid-4674": "Regulatory Compliance Officer - Malaysia",
+   "https://wise.jobs/job/apac-regional-technical-compliance-lead-in-singapore-jid-4650": "APAC Regional Technical Compliance Lead",
+   "https://wise.jobs/job/automation-senior-analyst-in-singapore-jid-4673": "Automation Senior Analyst",
    "https://wise.jobs/job/product-compliance-senior-manager-global-safeguarding-in-london-jid-4672": "Product Compliance Senior Manager - Global Safeguarding",
    "https://wise.jobs/job/senior-analytics-manager-aml-prevent-in-london-jid-4539": "Senior Analytics Manager - AML Prevent",
    "https://wise.jobs/job/lead-product-analyst-in-london-jid-3846": "Lead Product Analyst",
@@ -44,27 +48,29 @@
    "https://wise.jobs/job/assistant-manager-finance-risk-and-controls-in-hyderabad-jid-4528": "Assistant Manager - Finance Risk and Controls",
    "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager",
    "https://wise.jobs/job/fincrime-investigator-aml-investigations-in-sao-paulo-jid-4636": "FinCrime Investigator - AML Investigations",
-   "https://wise.jobs/job/senior-software-engineer-ii-risk-control-and-governance-in-london-jid-4621": "Senior Software Engineer II - Risk Control & Governance",
-   "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
-   "https://wise.jobs/job/kyc-operations-team-lead-platform-in-sao-paulo-jid-4669": "KYC Operations Team Lead - Platform",
-   "https://wise.jobs/job/kyc-operations-analyst-platform-in-sao-paulo-jid-4668": "KYC Operations Analyst - Platform",
-   "https://wise.jobs/job/design-director-global-kyc-and-onboarding-in-london-jid-3612": "Design Director - Global KYC & Onboarding"
+   "https://wise.jobs/job/senior-software-engineer-ii-risk-control-and-governance-in-london-jid-4621": "Senior Software Engineer II - Risk Control & Governance"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-17T18:03:38+00:00",
+  "checked": "2026-12-18T11:26:09+00:00",
   "error": null,
-  "changed_on": "2026-12-17",
+  "changed_on": "2026-12-18",
   "new_links": {
-   "https://wise.jobs/job/product-compliance-senior-manager-global-safeguarding-in-london-jid-4672": "Product Compliance Senior Manager - Global Safeguarding"
+   "https://wise.jobs/job/global-compliance-assurance-planning-and-enablement-senior-manager-in-hyderabad-jid-4675": "Global Compliance Assurance Planning & Enablement Senior Manager",
+   "https://wise.jobs/job/regulatory-compliance-officer-malaysia-in-kuala-lumpur-jid-4674": "Regulatory Compliance Officer - Malaysia",
+   "https://wise.jobs/job/apac-regional-technical-compliance-lead-in-singapore-jid-4650": "APAC Regional Technical Compliance Lead",
+   "https://wise.jobs/job/automation-senior-analyst-in-singapore-jid-4673": "Automation Senior Analyst"
   },
-  "new_on": "2026-12-17"
+  "new_on": "2026-12-18"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "6442e4f69b59d989c832e7f52a6b24aa7b1dbbd8",
+  "hash": "e364780a29ccea29167504b6e64c9120428e8bb4",
   "postings": {
+   "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-front-end-design-engineer/": "Graduate ASIC Front-End Design Engineer",
+   "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-physical-design-engineer/": "Graduate ASIC Physical Design Engineer",
+   "https://optiver.com/join-us/jobs/technology/chicago/production-software-engineering-team-lead/": "Production Software Engineering Team Lead",
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/": "Senior Compliance Manager",
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/payroll-officer/": "Payroll Officer",
    "https://optiver.com/join-us/jobs/trading/sydney/trading-operations-analyst-2/": "Trading Operations Analyst",
@@ -75,16 +81,13 @@
    "https://optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/": "Positional Credit Trader",
    "https://optiver.com/join-us/jobs/business-operations/chicago/people-program-manager/": "People Program Manager",
    "https://optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/": "Solution Architect, Network Enablement & Optimisation",
-   "https://optiver.com/join-us/jobs/technology/london/data-center-engineer/": "Data Center Engineer",
-   "https://optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/": "FutureFocus: Quants 2027",
-   "https://optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/": "FutureFocus: Tech 2027",
-   "https://optiver.com/join-us/jobs/technology/shanghai/technology-procurement-sourcing-specialist/": "Technology Procurement Sourcing Specialist"
+   "https://optiver.com/join-us/jobs/technology/london/data-center-engineer/": "Data Center Engineer"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-17T18:03:38+00:00",
+  "checked": "2026-12-18T11:26:09+00:00",
   "error": null,
-  "changed_on": "2026-12-17",
+  "changed_on": "2026-12-18",
   "new_links": {},
   "new_on": "2026-12-16"
  },
@@ -99,7 +102,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-17T18:03:38+00:00",
+  "checked": "2026-12-18T11:26:09+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -108,7 +111,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "5e6f99ef2cd295b1385fd946c60f501ecd9ec9c2",
+  "hash": "99175df1cf7cf9d1ec707def64a7d98cb065362c",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-1100093792/": "Assistant Consultant - Internal Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
@@ -123,9 +126,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-17T18:03:38+00:00",
+  "checked": "2026-12-18T11:26:09+00:00",
   "error": null,
-  "changed_on": "2026-12-17",
+  "changed_on": "2026-12-18",
   "new_links": {},
   "new_on": "2026-12-16"
  }
