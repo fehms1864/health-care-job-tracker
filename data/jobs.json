@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:54:10+00:00",
+ "generated_at": "2026-12-19T10:50:39+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -158,6 +158,123 @@
   "IQVIA Middle East & Africa": "{\"site\": \"IQVIA\", \"tenant\": \"iqvia\", \"type\": \"workday\", \"wd\": \"wd1\"}"
  },
  "jobs": [
+  {
+   "id": "5e1e258807320a",
+   "company": "Deliveroo",
+   "region": "UK",
+   "title": "Senior Manager, Product Strategy & Operations, DashOS",
+   "location": "London, United Kingdom - Deliveroo / Helsinki, Finland",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8500595",
+   "posted": "2026-12-18T14:28:07-05:00",
+   "posted_date": "2026-12-18",
+   "posted_approx": false,
+   "first_seen": "2026-12-19",
+   "score": 57,
+   "hits": [
+    "strategy",
+    "operations",
+    "consulting",
+    "product operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "41a113f4cde798",
+   "company": "GE HealthCare Middle East",
+   "region": "ME",
+   "title": "Healthcare Strategic Advisory Services Leader International Region (f/m/d)",
+   "location": "9 Locations",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Chalfont-St-Giles/Healthcare-Strategic-Advisory-Services-Leader-International-Region--f-m-d-_R4050135-2",
+   "posted": "9 Days Ago",
+   "posted_date": "2026-12-10",
+   "posted_approx": false,
+   "first_seen": "2026-12-19",
+   "score": 38,
+   "hits": [
+    "healthcare",
+    "hospital",
+    "strategy",
+    "consulting"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "b41f151b3c46da",
+   "company": "Salesforce",
+   "region": "UK",
+   "title": "Customer Success Lead",
+   "location": "United Kingdom - London",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Customer-Success-Lead_JR373264",
+   "posted": "Yesterday",
+   "posted_date": "2026-12-18",
+   "posted_approx": false,
+   "first_seen": "2026-12-19",
+   "score": 24,
+   "hits": [
+    "strategy",
+    "operations",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "13eee81e1db1d7",
+   "company": "Salesforce",
+   "region": "UK",
+   "title": "Senior Product Manager",
+   "location": "United Kingdom - London",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Product-Manager_JR373256",
+   "posted": "Yesterday",
+   "posted_date": "2026-12-18",
+   "posted_approx": false,
+   "first_seen": "2026-12-19",
+   "score": 16,
+   "hits": [
+    "strategy",
+    "transformation",
+    "product manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "8b28f8f2ef6666",
+   "company": "Salesforce",
+   "region": "UK",
+   "title": "Principal Technical Instructor",
+   "location": "United Kingdom - London",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732",
+   "posted": "Today",
+   "posted_date": "2026-12-19",
+   "posted_approx": false,
+   "first_seen": "2026-12-19",
+   "score": 12,
+   "hits": [
+    "transformation",
+    "change management"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
   {
    "id": "d63c0d77cc9ccc",
    "company": "Cera Care",
@@ -2154,7 +2271,7 @@
    "title": "Forward Deployed Process Consultant - Regrello",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Forward-Deployed-Consultant---Senior-Consultant--Value-Acceleration-_JR362407",
-   "posted": "Yesterday",
+   "posted": "2 Days Ago",
    "posted_date": "2026-12-17",
    "posted_approx": false,
    "first_seen": "2026-12-17",
@@ -2430,7 +2547,7 @@
    "title": "Senior/Principal Value Strategist, Agentic AI",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Consumption-Value-Senior-Manager--AI---API-Solutions_JR369240",
-   "posted": "Yesterday",
+   "posted": "2 Days Ago",
    "posted_date": "2026-12-17",
    "posted_approx": false,
    "first_seen": "2026-12-17",
@@ -3668,52 +3785,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "4f98794ffdab93",
-   "company": "Adyen",
-   "region": "NL",
-   "title": "Senior Product Manager - Domestic Card Schemes",
-   "location": "Amsterdam Amsterdam",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8302785",
-   "posted": "2026-10-21T19:15:02-04:00",
-   "posted_date": "2026-10-21",
-   "posted_approx": false,
-   "first_seen": "2026-12-16",
-   "score": 18,
-   "hits": [
-    "strategy",
-    "operations",
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "96382dff1d4dbb",
-   "company": "Adyen",
-   "region": "NL",
-   "title": "Senior Product Manager - Local Payment Methods EMEA",
-   "location": "Amsterdam Amsterdam",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8471167",
-   "posted": "2026-12-09T17:39:40-05:00",
-   "posted_date": "2026-12-09",
-   "posted_approx": false,
-   "first_seen": "2026-12-16",
-   "score": 18,
-   "hits": [
-    "strategy",
-    "operations",
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "b850b33cfd6262",
@@ -6024,7 +6095,7 @@
    "title": "Sr Principal Partner Development Manager oCIO EMEA",
    "location": "United Kingdom, London",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/United-Kingdom-London/Sr-Principal-Partner-Development-Manager-oCIO-EMEA_JR-0112238",
-   "posted": "7 Days Ago",
+   "posted": "9 Days Ago",
    "posted_date": "2026-12-10",
    "posted_approx": false,
    "first_seen": "2026-12-13",
@@ -6037,8 +6108,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "800f25ecff5032",
@@ -8532,14 +8602,14 @@
    "baseline": false
   },
   {
-   "id": "fcae2b29a7b4ee",
+   "id": "93c9357cd003ae",
    "company": "Intercom",
    "region": "UK",
    "title": "Recruiting Coordinator (12 Month FTC)",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8470437",
-   "posted": "2026-12-09T14:44:19-05:00",
-   "posted_date": "2026-12-09",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8336999",
+   "posted": "2026-10-30T13:10:18-04:00",
+   "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-12-10",
    "score": 18,
@@ -8554,14 +8624,14 @@
    "baseline": false
   },
   {
-   "id": "93c9357cd003ae",
+   "id": "fcae2b29a7b4ee",
    "company": "Intercom",
    "region": "UK",
    "title": "Recruiting Coordinator (12 Month FTC)",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8336999",
-   "posted": "2026-10-30T13:10:18-04:00",
-   "posted_date": "2026-10-30",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8470437",
+   "posted": "2026-12-09T14:44:19-05:00",
+   "posted_date": "2026-12-09",
    "posted_approx": false,
    "first_seen": "2026-12-10",
    "score": 18,
@@ -8949,30 +9019,6 @@
    "baseline": false
   },
   {
-   "id": "6647721be0473b",
-   "company": "HCA Healthcare UK",
-   "region": "UK",
-   "title": "Health Information Management Specialist",
-   "location": "London, United Kingdom",
-   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0054858",
-   "posted": "2026-12-09",
-   "posted_date": "2026-12-09",
-   "posted_approx": false,
-   "first_seen": "2026-12-09",
-   "score": 32,
-   "hits": [
-    "healthcare",
-    "health",
-    "patient",
-    "hospital"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "70bd0514bd6c36",
    "company": "M42",
    "region": "ME",
@@ -8996,30 +9042,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "51fc475aaf7dd5",
-   "company": "HCA Healthcare UK",
-   "region": "UK",
-   "title": "Supply Chain Coordinator (Harborne)",
-   "location": "Birmingham, United Kingdom",
-   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0055295",
-   "posted": "2026-12-09",
-   "posted_date": "2026-12-09",
-   "posted_approx": false,
-   "first_seen": "2026-12-09",
-   "score": 29,
-   "hits": [
-    "healthcare",
-    "patient",
-    "hospital",
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "00ddafece05a40",
@@ -9549,6 +9571,30 @@
    "baseline": false
   },
   {
+   "id": "fc84a6917555e1",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Project Leader/Principal-Technology, Media & Telecoms (TMT)",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/69321/Project-Leader-Principal-Technology-Media-Telecoms-TMT",
+   "posted": "2026-12-08T00:00:00.000+0000",
+   "posted_date": "2026-12-08",
+   "posted_approx": false,
+   "first_seen": "2026-12-08",
+   "score": 20,
+   "hits": [
+    "mental health",
+    "strategy",
+    "operations",
+    "consultant"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "c977b346db11d1",
    "company": "BCG",
    "region": "UK",
@@ -9579,30 +9625,6 @@
    "title": "LAB Teaming Senior Manager",
    "location": "London, United Kingdom",
    "url": "https://careers.bcg.com/global/en/job/70244/LAB-Teaming-Senior-Manager",
-   "posted": "2026-12-08T00:00:00.000+0000",
-   "posted_date": "2026-12-08",
-   "posted_approx": false,
-   "first_seen": "2026-12-08",
-   "score": 20,
-   "hits": [
-    "mental health",
-    "strategy",
-    "operations",
-    "consultant"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "fc84a6917555e1",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Project Leader/Principal-Technology, Media & Telecoms (TMT)",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/69321/Project-Leader-Principal-Technology-Media-Telecoms-TMT",
    "posted": "2026-12-08T00:00:00.000+0000",
    "posted_date": "2026-12-08",
    "posted_approx": false,
@@ -10494,7 +10516,7 @@
    "title": "Senior Executive Assistant, Employee Success (EMEA)",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Executive-Assistant--Employee-Success--EMEA-_JR370621",
-   "posted": "11 Days Ago",
+   "posted": "12 Days Ago",
    "posted_date": "2026-12-07",
    "posted_approx": false,
    "first_seen": "2026-12-07",
@@ -10557,7 +10579,7 @@
    "title": "Value Manager",
    "location": "United Kingdom, London",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/United-Kingdom-London/Value-Manager_JR-0112226-1",
-   "posted": "13 Days Ago",
+   "posted": "15 Days Ago",
    "posted_date": "2026-12-04",
    "posted_approx": false,
    "first_seen": "2026-12-06",
@@ -10567,8 +10589,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "e1927944f0243e",
@@ -10650,7 +10671,7 @@
    "title": "Customer Success Manager, Regulated Markets",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Customer-Success-Manager--Regulated-Markets_JR368341",
-   "posted": "29 Days Ago",
+   "posted": "30 Days Ago",
    "posted_date": "2026-11-19",
    "posted_approx": false,
    "first_seen": "2026-12-05",
@@ -10734,29 +10755,6 @@
    "stale": true
   },
   {
-   "id": "6a5db357579085",
-   "company": "GE HealthCare Middle East",
-   "region": "ME",
-   "title": "Global Customs Classification Specialist",
-   "location": "8 Locations",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/MEX03-01-Mexico-City-SAMARA/Global-Customs-Classification-Specialist_R4050156-1",
-   "posted": "4 Days Ago",
-   "posted_date": "2026-12-02",
-   "posted_approx": false,
-   "first_seen": "2026-12-05",
-   "score": 11,
-   "hits": [
-    "operations",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "8c81924beee6e6",
    "company": "Zendesk",
    "region": "UK",
@@ -10773,7 +10771,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8db16256e7252a",
@@ -11633,6 +11632,29 @@
    "baseline": false
   },
   {
+   "id": "7f205c049941fc",
+   "company": "Intercom",
+   "region": "UK",
+   "title": "Staff Forward Deployed Product Manager",
+   "location": "London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437863",
+   "posted": "2026-12-02T10:50:59-05:00",
+   "posted_date": "2026-12-02",
+   "posted_approx": false,
+   "first_seen": "2026-12-03",
+   "score": 21,
+   "hits": [
+    "strategy",
+    "transformation",
+    "product manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "6aa50546f2e928",
    "company": "BCG",
    "region": "UK",
@@ -11670,29 +11692,6 @@
    "score": 19,
    "hits": [
     "healthcare",
-    "transformation",
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "7f205c049941fc",
-   "company": "Intercom",
-   "region": "UK",
-   "title": "Staff Forward Deployed Product Manager",
-   "location": "London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437863",
-   "posted": "2026-12-02T10:50:59-05:00",
-   "posted_date": "2026-12-02",
-   "posted_approx": false,
-   "first_seen": "2026-12-03",
-   "score": 19,
-   "hits": [
-    "strategy",
     "transformation",
     "product manager"
    ],
@@ -11942,6 +11941,27 @@
    "baseline": false
   },
   {
+   "id": "180dc955a1429c",
+   "company": "Workday",
+   "region": "UK",
+   "title": "Sr Talent, Recruiting, Learning Consultant - Workday Success Plans",
+   "location": "2 Locations",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/United-Kingdom-London/Sr-Talent--Recruiting--Learning-Consultant---Workday-Success-Plans_JR-0111910",
+   "posted": "18 Days Ago",
+   "posted_date": "2026-12-01",
+   "posted_approx": false,
+   "first_seen": "2026-12-03",
+   "score": 12,
+   "hits": [
+    "consultant"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "5eb4ead7c01a92",
    "company": "Publicis",
    "region": "UK",
@@ -11956,28 +11976,6 @@
    "hits": [
     "strategy",
     "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
-   "id": "180dc955a1429c",
-   "company": "Workday",
-   "region": "UK",
-   "title": "Sr Talent, Recruiting, Learning Consultant - Workday Success Plans",
-   "location": "2 Locations",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/United-Kingdom-London/Sr-Talent--Recruiting--Learning-Consultant---Workday-Success-Plans_JR-0111910",
-   "posted": "16 Days Ago",
-   "posted_date": "2026-12-01",
-   "posted_approx": false,
-   "first_seen": "2026-12-03",
-   "score": 12,
-   "hits": [
-    "consultant"
    ],
    "lang": null,
    "visa": null,
@@ -12408,30 +12406,6 @@
    "baseline": false
   },
   {
-   "id": "bb30963dbe4248",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Life Sciences Supply Chain Manufacturing Ops & AI Transformation Delivery- Senior Manager",
-   "location": "Chicago, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Chicago-Life-Sciences-Supply-Chain-Manufacturing-Ops-&amp;-AI-Transformation-Delivery-Senior-Manager-IL-60606/1445415133/",
-   "posted": null,
-   "posted_date": "2026-12-01",
-   "posted_approx": true,
-   "first_seen": "2026-12-01",
-   "score": 32,
-   "hits": [
-    "life sciences",
-    "operations",
-    "implementation",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "c29f97bf7b7690",
    "company": "M42",
    "region": "ME",
@@ -12835,28 +12809,6 @@
    "hits": [
     "strategy",
     "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "5a2fee0e45c7af",
-   "company": "Amazon / AWS (UK)",
-   "region": "UK",
-   "title": "HR Partner, AWS Builder Experience Team",
-   "location": "London, England, GBR",
-   "url": "https://www.amazon.jobs/en/jobs/10616738/hr-partner-aws-builder-experience-team",
-   "posted": "November 30, 2026",
-   "posted_date": "2026-12-01",
-   "posted_approx": true,
-   "first_seen": "2026-12-01",
-   "score": 7,
-   "hits": [
-    "strategy",
-    "consulting"
    ],
    "lang": null,
    "visa": null,
@@ -13309,7 +13261,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a4f244b4886d9f",
@@ -13811,30 +13764,6 @@
    "baseline": false
   },
   {
-   "id": "4e60dd29808780",
-   "company": "BCG",
-   "region": "UK",
-   "title": "LAB Career Development Senior Manager",
-   "location": "London, United Kingdom / Amsterdam, Netherlands / Brussels, Belgium",
-   "url": "https://careers.bcg.com/global/en/job/67605/LAB-Career-Development-Senior-Manager",
-   "posted": "2026-11-26T00:00:00.000+0000",
-   "posted_date": "2026-11-26",
-   "posted_approx": false,
-   "first_seen": "2026-11-26",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "operations",
-    "consulting",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "82a608afee1c2e",
    "company": "BCG",
    "region": "UK",
@@ -13851,6 +13780,30 @@
     "strategy",
     "operations",
     "consultant"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "4e60dd29808780",
+   "company": "BCG",
+   "region": "UK",
+   "title": "LAB Career Development Senior Manager",
+   "location": "London, United Kingdom / Amsterdam, Netherlands / Brussels, Belgium",
+   "url": "https://careers.bcg.com/global/en/job/67605/LAB-Career-Development-Senior-Manager",
+   "posted": "2026-11-26T00:00:00.000+0000",
+   "posted_date": "2026-11-26",
+   "posted_approx": false,
+   "first_seen": "2026-11-26",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "operations",
+    "consulting",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -14168,6 +14121,29 @@
    "baseline": false
   },
   {
+   "id": "f7dda9d2a87e87",
+   "company": "Intercom",
+   "region": "UK",
+   "title": "Staff Forward Deployed Product Manager",
+   "location": "San Francisco, California / Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom / San Francisco, CA San Francisco,",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7111007",
+   "posted": "2025-07-28T13:07:36-04:00",
+   "posted_date": "2025-07-28",
+   "posted_approx": false,
+   "first_seen": "2026-11-25",
+   "score": 21,
+   "hits": [
+    "strategy",
+    "transformation",
+    "product manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "4c0ee20c571e5e",
    "company": "Intercom",
    "region": "UK",
@@ -14228,29 +14204,6 @@
    "hits": [
     "transformation",
     "engagement manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "f7dda9d2a87e87",
-   "company": "Intercom",
-   "region": "UK",
-   "title": "Staff Forward Deployed Product Manager",
-   "location": "San Francisco, California / Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom / San Francisco, CA San Francisco,",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7111007",
-   "posted": "2025-07-28T13:07:36-04:00",
-   "posted_date": "2025-07-28",
-   "posted_approx": false,
-   "first_seen": "2026-11-25",
-   "score": 19,
-   "hits": [
-    "strategy",
-    "transformation",
-    "product manager"
    ],
    "lang": null,
    "visa": null,
@@ -14427,25 +14380,6 @@
    "hits": [
     "strategy"
    ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "9776351c045410",
-   "company": "Wipro",
-   "region": "UK",
-   "title": "Customer Service Advisor (Telford)",
-   "location": "Telford, GBR-SH, GBR / United Kingdom",
-   "url": "https://careers.wipro.com/job/Customer-Service-Advisor-%28Telford%29/222313-en_US",
-   "posted": "11/25/26",
-   "posted_date": "2026-11-25",
-   "posted_approx": false,
-   "first_seen": "2026-11-25",
-   "score": 4,
-   "hits": [],
    "lang": null,
    "visa": null,
    "details": true,
@@ -15742,7 +15676,7 @@
    "title": "Solution Consultant",
    "location": "United Kingdom, London",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/United-Kingdom-London/Solution-Consultant_JR-0110760",
-   "posted": "27 Days Ago",
+   "posted": "29 Days Ago",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-11-21",
@@ -15755,8 +15689,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "0f3f3567a6acf0",
@@ -16106,30 +16039,6 @@
    "baseline": false
   },
   {
-   "id": "168e2eb68c2fd6",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "FSO - Insurance - Life & Group Transformation - Technology Consulting - Senior Manager",
-   "location": "Boston FSO, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-FSO-Insurance-Life-&amp;-Group-Transformation-Technology-Consulting-Senior-Manager-MA-02116/1448670233/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 44,
-   "hits": [
-    "strategy",
-    "operations",
-    "consulting",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "52f767c1dc9b74",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -16144,6 +16053,30 @@
    "hits": [
     "operations",
     "consultant",
+    "consulting",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "168e2eb68c2fd6",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "FSO - Insurance - Life & Group Transformation - Technology Consulting - Senior Manager",
+   "location": "Boston FSO, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Boston-FSO-Insurance-Life-&amp;-Group-Transformation-Technology-Consulting-Senior-Manager-MA-02116/1448670233/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 44,
+   "hits": [
+    "strategy",
+    "operations",
     "consulting",
     "implementation"
    ],
@@ -16202,30 +16135,6 @@
    "baseline": false
   },
   {
-   "id": "3ad254e915d4cb",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "FSO - Insurance - Life & Group Transformation - Technology Consulting - Senior",
-   "location": "Boston FSO, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-FSO-Insurance-Life-&amp;-Group-Transformation-Technology-Consulting-Senior-MA-02116/1446410633/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 40,
-   "hits": [
-    "consultant",
-    "consulting",
-    "implementation",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "09c8e3f84e4656",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -16250,22 +16159,22 @@
    "baseline": false
   },
   {
-   "id": "fc8c133e73968f",
+   "id": "3ad254e915d4cb",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "EY-Parthenon - Strategy and Execution - Commercial Strategy - Senior Associate-Consultant",
-   "location": "Boston EY, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Commercial-Strategy-Senior-Associate-Consultant-MA-02116/1450052933/",
+   "title": "FSO - Insurance - Life & Group Transformation - Technology Consulting - Senior",
+   "location": "Boston FSO, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Boston-FSO-Insurance-Life-&amp;-Group-Transformation-Technology-Consulting-Senior-MA-02116/1446410633/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
    "first_seen": "2026-11-20",
-   "score": 38,
+   "score": 40,
    "hits": [
-    "strategy",
-    "operations",
     "consultant",
-    "consulting"
+    "consulting",
+    "implementation",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -16298,21 +16207,22 @@
    "baseline": false
   },
   {
-   "id": "86cadc7bb63188",
+   "id": "fc8c133e73968f",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "FSO - Insurance - Life & Group Transformation - Technology Consulting - Manager",
-   "location": "Boston FSO, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-FSO-Insurance-Life-&amp;-Group-Transformation-Technology-Consulting-Manager-MA-02116/1446410433/",
+   "title": "EY-Parthenon - Strategy and Execution - Commercial Strategy - Senior Associate-Consultant",
+   "location": "Boston EY, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Commercial-Strategy-Senior-Associate-Consultant-MA-02116/1450052933/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
    "first_seen": "2026-11-20",
-   "score": 36,
+   "score": 38,
    "hits": [
+    "strategy",
     "operations",
-    "consulting",
-    "transformation"
+    "consultant",
+    "consulting"
    ],
    "lang": null,
    "visa": null,
@@ -16359,6 +16269,29 @@
    "hits": [
     "strategy",
     "consultant",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "86cadc7bb63188",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "FSO - Insurance - Life & Group Transformation - Technology Consulting - Manager",
+   "location": "Boston FSO, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Boston-FSO-Insurance-Life-&amp;-Group-Transformation-Technology-Consulting-Manager-MA-02116/1446410433/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 36,
+   "hits": [
+    "operations",
     "consulting",
     "transformation"
    ],
@@ -16417,6 +16350,30 @@
    "baseline": false
   },
   {
+   "id": "0753d386a271fd",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "Government and Public Sector - HR Transformation - People Consulting - Staff 2",
+   "location": "McLean, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/McLean-Government-and-Public-Sector-HR-Transformation-People-Consulting-Staff-2-VA-22102/1428879533/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 32,
+   "hits": [
+    "healthcare",
+    "strategy",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "60fa7c5e8db51e",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -16464,30 +16421,6 @@
    "baseline": false
   },
   {
-   "id": "0753d386a271fd",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Government and Public Sector - HR Transformation - People Consulting - Staff 2",
-   "location": "McLean, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/McLean-Government-and-Public-Sector-HR-Transformation-People-Consulting-Staff-2-VA-22102/1428879533/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 32,
-   "hits": [
-    "healthcare",
-    "strategy",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "9c6a8815affdf6",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -16526,29 +16459,6 @@
     "operations",
     "consultant",
     "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "2cc78e8dd534c3",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Life Sciences Supply Chain Manufacturing Ops & AI Transformation Delivery- Manager",
-   "location": "Boston, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-Life-Sciences-Supply-Chain-Manufacturing-Ops-&amp;-AI-Transformation-Delivery-Manager-MA-02116/1445414533/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 29,
-   "hits": [
-    "life sciences",
-    "implementation",
-    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -16788,12 +16698,12 @@
    "baseline": false
   },
   {
-   "id": "672b658acd4414",
+   "id": "ed24b24a947993",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Sector Transformation - Aerospace, Defense and Automotive - Manager",
-   "location": "Chicago, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Manager-IL-60606/1458531633/",
+   "title": "Senior  Manager, Wealth & Asset Management, Business Transformation",
+   "location": "London, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Wealth-&amp;-Asset-Management%2C-Business-Transformation-E14-5EY/1454661533/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -16801,6 +16711,7 @@
    "score": 22,
    "hits": [
     "strategy",
+    "consulting",
     "implementation",
     "transformation"
    ],
@@ -16834,12 +16745,12 @@
    "baseline": false
   },
   {
-   "id": "ed24b24a947993",
+   "id": "672b658acd4414",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Senior  Manager, Wealth & Asset Management, Business Transformation",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Wealth-&amp;-Asset-Management%2C-Business-Transformation-E14-5EY/1454661533/",
+   "title": "Sector Transformation - Aerospace, Defense and Automotive - Manager",
+   "location": "Chicago, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Chicago-Sector-Transformation-Aerospace%2C-Defense-and-Automotive-Manager-IL-60606/1458531633/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -16847,7 +16758,6 @@
    "score": 22,
    "hits": [
     "strategy",
-    "consulting",
     "implementation",
     "transformation"
    ],
@@ -16858,57 +16768,12 @@
    "baseline": false
   },
   {
-   "id": "37cbef687291af",
+   "id": "10aabd1ffd9bf1",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "SAP GEBU Transformation CE Lead (24 Months FTC)",
-   "location": "London SAP GEBU, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-SAP-GEBU-Transformation-CE-Lead-%2824-Months-FTC%29-SE1-2AF/1438309133/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "operations",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "b1f71cfe83c70c",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "EY-Parthenon - Strategy and Execution-Commercial Due Diligence-Associate",
-   "location": "Boston EY, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Commercial-Due-Diligence-Associate-MA-02116/1437294933/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consulting"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "9a04d51449f5f7",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
+   "title": "Senior Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
    "location": "Belfast, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Belfast-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442445233/",
+   "url": "https://careers.ey.com/ey/job/Belfast-Senior-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442446633/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -16947,12 +16812,12 @@
    "baseline": false
   },
   {
-   "id": "10aabd1ffd9bf1",
+   "id": "9a04d51449f5f7",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Senior Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
+   "title": "Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
    "location": "Belfast, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Belfast-Senior-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442446633/",
+   "url": "https://careers.ey.com/ey/job/Belfast-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442445233/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -16961,6 +16826,51 @@
    "hits": [
     "strategy",
     "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "b1f71cfe83c70c",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "EY-Parthenon - Strategy and Execution-Commercial Due Diligence-Associate",
+   "location": "Boston EY, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Commercial-Due-Diligence-Associate-MA-02116/1437294933/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consulting"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "37cbef687291af",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "SAP GEBU Transformation CE Lead (24 Months FTC)",
+   "location": "London SAP GEBU, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/London-SAP-GEBU-Transformation-CE-Lead-%2824-Months-FTC%29-SE1-2AF/1438309133/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "operations",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -16992,21 +16902,20 @@
    "baseline": false
   },
   {
-   "id": "b583f602921ff4",
+   "id": "2adaa516b0fc53",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "FSO, Business Transformation - WAM Asset Manager 1",
-   "location": "New, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/New-York-FSO%2C-Business-Transformation-WAM-Asset-Manager-1-NY-10001-8604/1457412333/",
+   "title": "Manager - Tech - Strategy and Execution - EY Parthenon",
+   "location": "London, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/London-Manager-Tech-Strategy-and-Execution-EY-Parthenon-SE1-2AF/1457698433/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
    "first_seen": "2026-11-20",
    "score": 19,
    "hits": [
-    "consultant",
-    "consulting",
-    "transformation"
+    "strategy",
+    "operations"
    ],
    "lang": null,
    "visa": null,
@@ -17037,12 +16946,35 @@
    "baseline": false
   },
   {
-   "id": "2adaa516b0fc53",
+   "id": "b583f602921ff4",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Manager - Tech - Strategy and Execution - EY Parthenon",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Manager-Tech-Strategy-and-Execution-EY-Parthenon-SE1-2AF/1457698433/",
+   "title": "FSO, Business Transformation - WAM Asset Manager 1",
+   "location": "New, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/New-York-FSO%2C-Business-Transformation-WAM-Asset-Manager-1-NY-10001-8604/1457412333/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 19,
+   "hits": [
+    "consultant",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "455534efe9afb4",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "EY-Parthenon - Senior Consultant - M&A Technology",
+   "location": "Amsterdam EY, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Senior-Consultant-M&amp;A-Technology-1083-HP/1436648833/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -17050,7 +16982,8 @@
    "score": 19,
    "hits": [
     "strategy",
-    "operations"
+    "consultant",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -17083,29 +17016,6 @@
    "baseline": false
   },
   {
-   "id": "455534efe9afb4",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "EY-Parthenon - Senior Consultant - M&A Technology",
-   "location": "Amsterdam EY, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Senior-Consultant-M&amp;A-Technology-1083-HP/1436648833/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 19,
-   "hits": [
-    "strategy",
-    "consultant",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "0ff9a71a4cec8a",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -17121,28 +17031,6 @@
     "operations",
     "process improvement",
     "onboarding"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "63560102edffb1",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "EY-Parthenon - Manager Strategy",
-   "location": "Amsterdam EY, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Manager-Strategy-1083-HP/1448999433/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 17,
-   "hits": [
-    "strategy",
-    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -17173,20 +17061,20 @@
    "baseline": false
   },
   {
-   "id": "38b7fa90be1b5a",
+   "id": "63560102edffb1",
    "company": "EY Nederland",
    "region": "NL",
-   "title": "Manager Organization and Workforce Transformation",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Manager-Organization-and-Workforce-Transformation-1083-HP/1444666933/",
+   "title": "EY-Parthenon - Manager Strategy",
+   "location": "Amsterdam EY, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Manager-Strategy-1083-HP/1448999433/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
    "first_seen": "2026-11-20",
-   "score": 16,
+   "score": 17,
    "hits": [
-    "consulting",
-    "transformation"
+    "strategy",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -17209,6 +17097,28 @@
    "hits": [
     "consultant",
     "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "38b7fa90be1b5a",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "Manager Organization and Workforce Transformation",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Manager-Organization-and-Workforce-Transformation-1083-HP/1444666933/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 16,
+   "hits": [
+    "consulting",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -18461,28 +18371,6 @@
    "baseline": false
   },
   {
-   "id": "79b24620910864",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "Senior Consultant Risk Consulting (Publiek)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Consultant-Risk-Consulting-%28Publiek%29-1083-HP/1379394133/",
-   "posted": null,
-   "posted_date": "2026-11-17",
-   "posted_approx": true,
-   "first_seen": "2026-11-17",
-   "score": 24,
-   "hits": [
-    "consultant",
-    "consulting"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "ed931e6ff16498",
    "company": "EY Nederland",
    "region": "NL",
@@ -18497,6 +18385,28 @@
    "hits": [
     "strategy",
     "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "79b24620910864",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "Senior Consultant Risk Consulting (Publiek)",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Consultant-Risk-Consulting-%28Publiek%29-1083-HP/1379394133/",
+   "posted": null,
+   "posted_date": "2026-11-17",
+   "posted_approx": true,
+   "first_seen": "2026-11-17",
+   "score": 24,
+   "hits": [
+    "consultant",
+    "consulting"
    ],
    "lang": null,
    "visa": null,
@@ -18576,12 +18486,12 @@
    "baseline": false
   },
   {
-   "id": "35e2d82aae2deb",
+   "id": "6cb70d03c65b5d",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Practice Area Manager - Climate & Sustainability (Temporary)",
-   "location": "London, United Kingdom / Lisbon, Portugal",
-   "url": "https://careers.bcg.com/global/en/job/64437/Global-Practice-Area-Manager-Climate-Sustainability-Temporary",
+   "title": "BCG X People Experience and Programs Senior Specialist",
+   "location": "Lisbon, Portugal / London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/64106/BCG-X-People-Experience-and-Programs-Senior-Specialist",
    "posted": "2026-11-17T00:00:00.000+0000",
    "posted_date": "2026-11-17",
    "posted_approx": false,
@@ -18600,12 +18510,12 @@
    "baseline": false
   },
   {
-   "id": "6cb70d03c65b5d",
+   "id": "35e2d82aae2deb",
    "company": "BCG",
    "region": "UK",
-   "title": "BCG X People Experience and Programs Senior Specialist",
-   "location": "Lisbon, Portugal / London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/64106/BCG-X-People-Experience-and-Programs-Senior-Specialist",
+   "title": "Global Practice Area Manager - Climate & Sustainability (Temporary)",
+   "location": "London, United Kingdom / Lisbon, Portugal",
+   "url": "https://careers.bcg.com/global/en/job/64437/Global-Practice-Area-Manager-Climate-Sustainability-Temporary",
    "posted": "2026-11-17T00:00:00.000+0000",
    "posted_date": "2026-11-17",
    "posted_approx": false,
@@ -24997,7 +24907,7 @@
    "title": "Deployment Strategist - Public Sector, Nonprofit & Education",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Deployment-Strategist---Public-Sector--Nonprofit---Education_JR348859",
-   "posted": "22 Days Ago",
+   "posted": "23 Days Ago",
    "posted_date": "2026-11-04",
    "posted_approx": false,
    "first_seen": "2026-11-05",
@@ -25007,6 +24917,29 @@
     "consulting",
     "transformation",
     "change management"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "6dcb8e024b0231",
+   "company": "Workday",
+   "region": "UK",
+   "title": "Managing Partner - Platform EMEA",
+   "location": "2 Locations",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/France-Paris/Managing-Partner---Platform-EMEA_JR-0111108",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-11-05",
+   "posted_approx": false,
+   "first_seen": "2026-11-05",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consulting",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -25036,30 +24969,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "6dcb8e024b0231",
-   "company": "Workday",
-   "region": "UK",
-   "title": "Managing Partner - Platform EMEA",
-   "location": "2 Locations",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/France-Paris/Managing-Partner---Platform-EMEA_JR-0111108",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-11-05",
-   "posted_approx": false,
-   "first_seen": "2026-11-05",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "ffc2f496c1c780",
@@ -26447,29 +26356,6 @@
    "baseline": false
   },
   {
-   "id": "359a6fec80a80a",
-   "company": "GE HealthCare Middle East",
-   "region": "ME",
-   "title": "Zone Clinical Leader Surgery EAGM",
-   "location": "2 Locations",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/EGY07-01-Cairo-Summit-44-Tesseen/Zone-Clinical-Leader-Surgery-EAGM_R4048477-1",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-11-03",
-   "posted_approx": false,
-   "first_seen": "2026-11-03",
-   "score": 18,
-   "hits": [
-    "healthcare",
-    "clinical"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "7f74c9ce2ef044",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -26779,12 +26665,12 @@
    "stale": true
   },
   {
-   "id": "3148b3e3642ae5",
+   "id": "159ed5551dd02c",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
    "posted": null,
    "posted_date": "2026-11-03",
    "posted_approx": true,
@@ -26798,12 +26684,12 @@
    "baseline": false
   },
   {
-   "id": "159ed5551dd02c",
+   "id": "3148b3e3642ae5",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
    "posted": null,
    "posted_date": "2026-11-03",
    "posted_approx": true,
@@ -27909,7 +27795,7 @@
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
-   "score": 12,
+   "score": 13,
    "hits": [
     "transformation"
    ],
@@ -27930,7 +27816,7 @@
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
-   "score": 12,
+   "score": 13,
    "hits": [
     "transformation"
    ],
@@ -29668,7 +29554,7 @@
    "title": "Enterprise Solutions Accounts Manager",
    "location": "Riyadh",
    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Riyadh/Enterprise-Solutions-Accounts-Manager_R4047601-1",
-   "posted": "30+ Days Ago",
+   "posted": "Yesterday",
    "posted_date": "2026-10-26",
    "posted_approx": false,
    "first_seen": "2026-10-26",
@@ -29683,8 +29569,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "7d4e20139a4e21",
@@ -32956,12 +32841,12 @@
    "stale": true
   },
   {
-   "id": "48646c45ad9b9f",
+   "id": "b3dd434526d0b0",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Digital Quality Transformation - Senior Consultant - Life Sciences (QMS)",
+   "title": "Digital Lab Transformation - Senior Consultant - Life Sciences (LIMS)",
    "location": "New, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/New-York-Digital-Quality-Transformation-Senior-Consultant-Life-Sciences-%28QMS%29-NY-10001-8604/1407620633/",
+   "url": "https://careers.ey.com/ey/job/New-York-Digital-Lab-Transformation-Senior-Consultant-Life-Sciences-%28LIMS%29-NY-10001-8604/1407620333/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -32980,12 +32865,12 @@
    "baseline": true
   },
   {
-   "id": "b3dd434526d0b0",
+   "id": "48646c45ad9b9f",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Digital Lab Transformation - Senior Consultant - Life Sciences (LIMS)",
+   "title": "Digital Quality Transformation - Senior Consultant - Life Sciences (QMS)",
    "location": "New, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/New-York-Digital-Lab-Transformation-Senior-Consultant-Life-Sciences-%28LIMS%29-NY-10001-8604/1407620333/",
+   "url": "https://careers.ey.com/ey/job/New-York-Digital-Quality-Transformation-Senior-Consultant-Life-Sciences-%28QMS%29-NY-10001-8604/1407620633/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -35212,7 +35097,7 @@
    "title": "Agentforce Operations FDE",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Agentforce-Operations-FDE_JR357941",
-   "posted": "16 Days Ago",
+   "posted": "17 Days Ago",
    "posted_date": "2026-09-13",
    "posted_approx": true,
    "first_seen": "2026-10-13",
@@ -35382,7 +35267,7 @@
    "title": "Senior Agentic Customer Success Manager - Regrello",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Agentic-Customer-Success-Manager_JR362550-1",
-   "posted": "30 Days Ago",
+   "posted": "30+ Days Ago",
    "posted_date": "2026-10-02",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -36532,29 +36417,6 @@
    "stale": true
   },
   {
-   "id": "3a5e946376a7ed",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "FSO Business Transformation - WAM, Wealth Senior Consultant",
-   "location": "New, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/New-York-FSO-Business-Transformation-WAM%2C-Wealth-Senior-Consultant-NY-10001-8604/1416893733/",
-   "posted": null,
-   "posted_date": "2026-10-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 22,
-   "hits": [
-    "consultant",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "0c4fcfe4d591a4",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -36578,6 +36440,29 @@
    "baseline": true
   },
   {
+   "id": "3a5e946376a7ed",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "FSO Business Transformation - WAM, Wealth Senior Consultant",
+   "location": "New, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/New-York-FSO-Business-Transformation-WAM%2C-Wealth-Senior-Consultant-NY-10001-8604/1416893733/",
+   "posted": null,
+   "posted_date": "2026-10-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 22,
+   "hits": [
+    "consultant",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
    "id": "bc5d66c7163481",
    "company": "BCG Middle East",
    "region": "ME",
@@ -36592,29 +36477,6 @@
    "hits": [
     "strategy",
     "consultant",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "f8e5ca4bd4a67c",
-   "company": "BCG",
-   "region": "UK",
-   "title": "BCG X Global PA AI Strategy & Portfolio Senior Manager",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59803/BCG-X-Global-PA-AI-Strategy-Portfolio-Senior-Manager",
-   "posted": "2026-10-02T00:00:00.000+0000",
-   "posted_date": "2026-10-02",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 22,
-   "hits": [
-    "strategy",
     "consulting",
     "transformation"
    ],
@@ -36648,13 +36510,36 @@
    "baseline": true
   },
   {
+   "id": "f8e5ca4bd4a67c",
+   "company": "BCG",
+   "region": "UK",
+   "title": "BCG X Global PA AI Strategy & Portfolio Senior Manager",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59803/BCG-X-Global-PA-AI-Strategy-Portfolio-Senior-Manager",
+   "posted": "2026-10-02T00:00:00.000+0000",
+   "posted_date": "2026-10-02",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 22,
+   "hits": [
+    "strategy",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
    "id": "4cc77792e6858b",
    "company": "Salesforce",
    "region": "UK",
    "title": "Field Service Specialist",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Field-Service-Specialist_JR345644",
-   "posted": "8 Days Ago",
+   "posted": "9 Days Ago",
    "posted_date": "2026-10-01",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -36678,7 +36563,7 @@
    "title": "Technical Strategist, Product Strategy & Innovation",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Product-Strategy---Office-of-the-CEO_JR360049",
-   "posted": "30 Days Ago",
+   "posted": "30+ Days Ago",
    "posted_date": "2026-10-12",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -37481,30 +37366,6 @@
    "stale": true
   },
   {
-   "id": "64e436f5b4d7e3",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Global Product Senior Specialist – DC – Team Productivity",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59569/Global-Product-Senior-Specialist-DC-Team-Productivity",
-   "posted": "2026-09-23T00:00:00.000+0000",
-   "posted_date": "2026-09-23",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation",
-    "change management"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "db193c86092dfd",
    "company": "BCG",
    "region": "UK",
@@ -37521,6 +37382,30 @@
     "strategy",
     "consulting",
     "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
+   "id": "074c20eeccd890",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Global Staffing Senior Manager",
+   "location": "Lisbon, Portugal / London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59700/Global-Staffing-Senior-Manager",
+   "posted": "2026-10-06T00:00:00.000+0000",
+   "posted_date": "2026-10-06",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consultant",
+    "consulting",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -37553,22 +37438,22 @@
    "baseline": true
   },
   {
-   "id": "074c20eeccd890",
+   "id": "64e436f5b4d7e3",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Staffing Senior Manager",
-   "location": "Lisbon, Portugal / London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59700/Global-Staffing-Senior-Manager",
-   "posted": "2026-10-06T00:00:00.000+0000",
-   "posted_date": "2026-10-06",
+   "title": "Global Product Senior Specialist – DC – Team Productivity",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59569/Global-Product-Senior-Specialist-DC-Team-Productivity",
+   "posted": "2026-09-23T00:00:00.000+0000",
+   "posted_date": "2026-09-23",
    "posted_approx": false,
    "first_seen": "2026-10-13",
    "score": 20,
    "hits": [
     "strategy",
-    "consultant",
     "consulting",
-    "implementation"
+    "transformation",
+    "change management"
    ],
    "lang": null,
    "visa": null,
@@ -39222,6 +39107,28 @@
    "stale": true
   },
   {
+   "id": "8f84dc05585eab",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "Senior Consultant SAP S/4HANA Procure-to-Pay (MM)",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Consultant-SAP-S4HANA-Procure-to-Pay-%28MM%29-1083-HP/1394391833/",
+   "posted": null,
+   "posted_date": "2026-10-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 16,
+   "hits": [
+    "consultant",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
    "id": "34999132b50ddc",
    "company": "EY Nederland",
    "region": "NL",
@@ -39238,28 +39145,6 @@
     "consultant",
     "implementation",
     "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "8f84dc05585eab",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "Senior Consultant SAP S/4HANA Procure-to-Pay (MM)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Consultant-SAP-S4HANA-Procure-to-Pay-%28MM%29-1083-HP/1394391833/",
-   "posted": null,
-   "posted_date": "2026-10-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 16,
-   "hits": [
-    "consultant",
-    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -41112,8 +40997,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true,
-   "stale": true
+   "baseline": true
   },
   {
    "id": "544950350d700d",
@@ -42519,12 +42403,12 @@
    "baseline": true
   },
   {
-   "id": "028f14f9731bb6",
+   "id": "d4cf15ab1c30da",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Senior Manager, Private Capital Transactions, London",
+   "title": "Senior, Private Capital Transactions, London",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
+   "url": "https://careers.ey.com/ey/job/London-Senior%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250586401/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -42538,12 +42422,12 @@
    "baseline": true
   },
   {
-   "id": "d4cf15ab1c30da",
+   "id": "028f14f9731bb6",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Senior, Private Capital Transactions, London",
+   "title": "Senior Manager, Private Capital Transactions, London",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Senior%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250586401/",
+   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -46351,6 +46235,13 @@
    "alert": true
   },
   {
+   "company": "Zendesk",
+   "region": "UK",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Darktrace",
    "region": "UK",
    "url": "https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal",
@@ -46386,13 +46277,6 @@
    "url": "https://retool.com/careers",
    "kind": "link",
    "note": "",
-   "alert": false
-  },
-  {
-   "company": "Workday",
-   "region": "UK",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday",
-   "kind": "feed_error",
    "alert": false
   },
   {
@@ -46813,13 +46697,6 @@
    "alert": true
   },
   {
-   "company": "GE HealthCare Middle East",
-   "region": "ME",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite",
-   "kind": "feed_error",
-   "alert": false
-  },
-  {
    "company": "Philips Middle East",
    "region": "ME",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
@@ -46923,16 +46800,6 @@
   },
   {
    "companies": [
-    "GE HealthCare Middle East"
-   ],
-   "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs",
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
     "GSK"
    ],
    "source": "workday",
@@ -46956,7 +46823,7 @@
     "ICON"
    ],
    "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://icon.wd3.myworkdayjobs.com/wday/cxs/icon/broadbean_external/jobs",
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://icon.wd3.myworkdayjobs.com/wday/cxs/icon/broadbean_external/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -47141,20 +47008,20 @@
   },
   {
    "companies": [
-    "Workday"
+    "ZS Associates"
    ],
-   "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
+   "source": "jibe",
+   "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 2)",
    "total": 0,
    "in_region": 0,
    "kept": 0
   },
   {
    "companies": [
-    "ZS Associates"
+    "Zendesk"
    ],
-   "source": "jibe",
-   "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 2)",
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -47175,9 +47042,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 215,
-   "in_region": 64,
-   "kept": 25
+   "total": 206,
+   "in_region": 60,
+   "kept": 23
   },
   {
    "companies": [
@@ -47197,9 +47064,9 @@
    ],
    "source": "amazon",
    "error": null,
-   "total": 672,
-   "in_region": 672,
-   "kept": 260
+   "total": 673,
+   "in_region": 673,
+   "kept": 259
   },
   {
    "companies": [
@@ -47207,7 +47074,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 721,
+   "total": 726,
    "in_region": 39,
    "kept": 11
   },
@@ -47420,7 +47287,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 749,
+   "total": 745,
    "in_region": 92,
    "kept": 14
   },
@@ -47430,7 +47297,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 394,
+   "total": 392,
    "in_region": 37,
    "kept": 9
   },
@@ -47440,9 +47307,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 187,
-   "in_region": 122,
-   "kept": 34
+   "total": 188,
+   "in_region": 123,
+   "kept": 35
   },
   {
    "companies": [
@@ -47483,9 +47350,9 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1451,
-   "in_region": 1451,
-   "kept": 130
+   "total": 1438,
+   "in_region": 1438,
+   "kept": 128
   },
   {
    "companies": [
@@ -47523,7 +47390,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 156,
+   "total": 152,
    "in_region": 18,
    "kept": 6
   },
@@ -47537,6 +47404,16 @@
    "total": 39,
    "in_region": 24,
    "kept": 8
+  },
+  {
+   "companies": [
+    "GE HealthCare Middle East"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 5,
+   "in_region": 5,
+   "kept": 2
   },
   {
    "companies": [
@@ -47554,9 +47431,9 @@
    ],
    "source": "yext_hca",
    "error": null,
-   "total": 40,
-   "in_region": 40,
-   "kept": 25
+   "total": 37,
+   "in_region": 37,
+   "kept": 23
   },
   {
    "companies": [
@@ -47604,8 +47481,8 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 155,
-   "in_region": 51,
+   "total": 160,
+   "in_region": 54,
    "kept": 17
   },
   {
@@ -47695,8 +47572,8 @@
    ],
    "source": "pcsx",
    "error": null,
-   "total": 78,
-   "in_region": 73,
+   "total": 77,
+   "in_region": 72,
    "kept": 24
   },
   {
@@ -47765,7 +47642,7 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 449,
+   "total": 451,
    "in_region": 7,
    "kept": 3
   },
@@ -47805,7 +47682,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 903,
+   "total": 908,
    "in_region": 51,
    "kept": 15
   },
@@ -47825,7 +47702,7 @@
    ],
    "source": "page",
    "error": null,
-   "total": 8,
+   "total": 9,
    "in_region": 0,
    "kept": 0,
    "method": "structured data on job pages"
@@ -47847,7 +47724,7 @@
    ],
    "source": "lever",
    "error": null,
-   "total": 314,
+   "total": 315,
    "in_region": 43,
    "kept": 11
   },
@@ -47907,9 +47784,9 @@
    ],
    "source": "workday",
    "error": null,
-   "total": 65,
-   "in_region": 65,
-   "kept": 13
+   "total": 73,
+   "in_region": 73,
+   "kept": 16
   },
   {
    "companies": [
@@ -47991,7 +47868,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 36,
+   "total": 37,
    "in_region": 4,
    "kept": 0
   },
@@ -48021,8 +47898,8 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 743,
-   "in_region": 55,
+   "total": 741,
+   "in_region": 56,
    "kept": 15
   },
   {
@@ -48031,7 +47908,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 327,
+   "total": 326,
    "in_region": 91,
    "kept": 5
   },
@@ -48051,7 +47928,7 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 448,
+   "total": 449,
    "in_region": 24,
    "kept": 3
   },
@@ -48071,8 +47948,8 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 34,
-   "in_region": 33,
+   "total": 33,
+   "in_region": 32,
    "kept": 6
   },
   {
@@ -48142,8 +48019,8 @@
    "source": "sf_rmk",
    "error": null,
    "total": 400,
-   "in_region": 42,
-   "kept": 22
+   "in_region": 40,
+   "kept": 21
   },
   {
    "companies": [
@@ -48155,6 +48032,16 @@
    "in_region": 2,
    "kept": 2,
    "method": "structured data on job pages"
+  },
+  {
+   "companies": [
+    "Workday"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 18,
+   "in_region": 18,
+   "kept": 6
   },
   {
    "companies": [
@@ -48178,16 +48065,6 @@
   },
   {
    "companies": [
-    "Zendesk"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 16,
-   "in_region": 16,
-   "kept": 2
-  },
-  {
-   "companies": [
     "ZorgDomein"
    ],
    "source": "recruitee",
@@ -48200,8 +48077,8 @@
  "counts": {
   "companies": 215,
   "feeds": 126,
-  "jobs": 2006,
-  "new_today": 69,
+  "jobs": 2001,
+  "new_today": 5,
   "pages": 5
  },
  "coverage": {

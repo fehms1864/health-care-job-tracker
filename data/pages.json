@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-18T17:54:10+00:00",
+  "checked": "2026-12-19T10:50:39+00:00",
   "error": null,
   "changed_on": "2026-12-18",
   "new_links": {},
@@ -35,7 +35,7 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "b59cae0afba54b44a5124e2d6f0d05f5e7d25784",
+  "hash": "b9402c93321f0f58aee1826dd12a5a263843208b",
   "postings": {
    "https://wise.jobs/job/customer-support-senior-team-lead-in-sao-paulo-jid-4682": "Customer Support Senior Team Lead",
    "https://wise.jobs/job/northam-people-partner-lead-in-austin-jid-4681": "NorthAm People Partner Lead",
@@ -51,22 +51,16 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-18T17:54:10+00:00",
+  "checked": "2026-12-19T10:50:39+00:00",
   "error": null,
-  "changed_on": "2026-12-18",
-  "new_links": {
-   "https://wise.jobs/job/customer-support-senior-team-lead-in-sao-paulo-jid-4682": "Customer Support Senior Team Lead",
-   "https://wise.jobs/job/northam-people-partner-lead-in-austin-jid-4681": "NorthAm People Partner Lead",
-   "https://wise.jobs/job/customer-support-specialist-japanese-speaker-in-sao-paulo-jid-4680": "Customer Support Specialist - Japanese Speaker",
-   "https://wise.jobs/job/product-compliance-and-risk-manager-send-scam-prevention-in-london-jid-4676": "Product Compliance and Risk Manager - Send Scam Prevention",
-   "https://wise.jobs/job/product-compliance-lead-remediation-in-london-jid-4201": "Product Compliance Lead - Remediation"
-  },
+  "changed_on": "2026-12-19",
+  "new_links": {},
   "new_on": "2026-12-18"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "e364780a29ccea29167504b6e64c9120428e8bb4",
+  "hash": "5fa143e7c8680156730ca9aab3b74253964106d2",
   "postings": {
    "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-front-end-design-engineer/": "Graduate ASIC Front-End Design Engineer",
    "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-physical-design-engineer/": "Graduate ASIC Physical Design Engineer",
@@ -74,22 +68,26 @@
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/": "Senior Compliance Manager",
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/payroll-officer/": "Payroll Officer",
    "https://optiver.com/join-us/jobs/trading/sydney/trading-operations-analyst-2/": "Trading Operations Analyst",
-   "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-researcher/": "Quantitative Researcher",
    "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-us-treasuries/": "Quantitative Strategist - Systematic US Treasuries",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-credit-and-etf-trading/": "Quantitative Strategist - Systematic Credit & ETF Trading",
    "https://optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/": "Positional Credit Trader",
    "https://optiver.com/join-us/jobs/business-operations/chicago/people-program-manager/": "People Program Manager",
    "https://optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/": "Solution Architect, Network Enablement & Optimisation",
-   "https://optiver.com/join-us/jobs/technology/london/data-center-engineer/": "Data Center Engineer"
+   "https://optiver.com/join-us/jobs/technology/london/data-center-engineer/": "Data Center Engineer",
+   "https://optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/": "FutureFocus: Quants 2027",
+   "https://optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/": "FutureFocus: Tech 2027"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-18T17:54:10+00:00",
+  "checked": "2026-12-19T10:50:39+00:00",
   "error": null,
-  "changed_on": "2026-12-18",
-  "new_links": {},
-  "new_on": "2026-12-16"
+  "changed_on": "2026-12-19",
+  "new_links": {
+   "https://optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/": "FutureFocus: Quants 2027",
+   "https://optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/": "FutureFocus: Tech 2027"
+  },
+  "new_on": "2026-12-19"
  },
  "https://careers.shezlong.com/": {
   "company": "Shezlong",
@@ -102,7 +100,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-18T17:54:10+00:00",
+  "checked": "2026-12-19T10:50:39+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -111,7 +109,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "a092d4d1b68864f8ef2afbc754a6a9b33904a545",
+  "hash": "1014dbbb1c15c66ceebeca7c3966b71c66a210c6",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-1100093792/": "Assistant Consultant - Internal Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
@@ -126,9 +124,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-18T17:54:10+00:00",
+  "checked": "2026-12-19T10:50:39+00:00",
   "error": null,
-  "changed_on": "2026-12-18",
+  "changed_on": "2026-12-19",
   "new_links": {},
   "new_on": "2026-12-16"
  }
