@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-19T17:17:35+00:00",
+  "checked": "2026-12-20T10:54:15+00:00",
   "error": null,
   "changed_on": "2026-12-18",
   "new_links": {},
@@ -35,8 +35,9 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "e8588de0a3d80bba6b791154b0a0fd0e297ea8eb",
+  "hash": "931bd296bdafa26c302038c9c200c9b7e7a8ee7b",
   "postings": {
+   "https://wise.jobs/job/fincrime-operations-senior-lead-aml-investigations-in-hyderabad-jid-4285": "FinCrime Operations Senior Lead - AML Investigations",
    "https://wise.jobs/job/customer-support-senior-team-lead-in-sao-paulo-jid-4682": "Customer Support Senior Team Lead",
    "https://wise.jobs/job/northam-people-partner-lead-in-austin-jid-4681": "NorthAm People Partner Lead",
    "https://wise.jobs/job/customer-support-specialist-japanese-speaker-in-sao-paulo-jid-4680": "Customer Support Specialist - Japanese Speaker",
@@ -46,14 +47,13 @@
    "https://wise.jobs/job/engineering-lead-fincrime-aup-in-tallinn-jid-4454": "Engineering Lead - Fincrime (AUP)",
    "https://wise.jobs/job/staff-ml-scientist-engineer-in-tallinn-jid-4509": "Staff ML Scientist / Engineer",
    "https://wise.jobs/job/product-compliance-lead-remediation-in-london-jid-4201": "Product Compliance Lead - Remediation",
-   "https://wise.jobs/job/global-compliance-assurance-planning-and-enablement-senior-manager-in-hyderabad-jid-4675": "Global Compliance Assurance Planning & Enablement Senior Manager",
-   "https://wise.jobs/job/regulatory-compliance-officer-malaysia-in-kuala-lumpur-jid-4674": "Regulatory Compliance Officer - Malaysia"
+   "https://wise.jobs/job/global-compliance-assurance-planning-and-enablement-senior-manager-in-hyderabad-jid-4675": "Global Compliance Assurance Planning & Enablement Senior Manager"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-19T17:17:35+00:00",
+  "checked": "2026-12-20T10:54:15+00:00",
   "error": null,
-  "changed_on": "2026-12-19",
+  "changed_on": "2026-12-20",
   "new_links": {},
   "new_on": "2026-12-18"
  },
@@ -80,13 +80,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-19T17:17:35+00:00",
+  "checked": "2026-12-20T10:54:15+00:00",
   "error": null,
   "changed_on": "2026-12-19",
-  "new_links": {
-   "https://optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/": "FutureFocus: Quants 2027",
-   "https://optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/": "FutureFocus: Tech 2027"
-  },
+  "new_links": {},
   "new_on": "2026-12-19"
  },
  "https://careers.shezlong.com/": {
@@ -100,7 +97,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-19T17:17:35+00:00",
+  "checked": "2026-12-20T10:54:15+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -109,7 +106,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "01e1e7ea32e1caa8c40331ba479a2451f131f67f",
+  "hash": "4a0fc66063f2752fb9743c35663b7f120df6c8c0",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-1100093792/": "Assistant Consultant - Internal Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
@@ -124,9 +121,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-19T17:17:35+00:00",
+  "checked": "2026-12-20T10:54:15+00:00",
   "error": null,
-  "changed_on": "2026-12-19",
+  "changed_on": "2026-12-20",
   "new_links": {},
   "new_on": "2026-12-16"
  }
