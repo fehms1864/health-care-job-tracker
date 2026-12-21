@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "bcc22e2064a1444ce76e4a238a73a2bd40f552c9",
+  "hash": "bd7d9486b9b21cc02da38b6164dde33bbbb0587d",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -15,52 +15,56 @@
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Life-Sciences-and-Healthcare-Commercial-Due-Diligence/25704": "Assistant Director Life Sciences and Healthcare, Commercial Due Diligence",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Banking-Strategy-Strategy-Business-Design/24025": "Assistant Director, Banking Strategy, Strategy & Business Design",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Commercial-Financial-Advisory-Infrastructure-and-Capital-Programmes-Strategy-Risk-and-Transactions-Advisory/23181": "Assistant Director, Commercial & Financial Advisory, Infrastructure and Capital Programmes: Strategy, Risk and Transacti",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Equity-Capital-Markets-Finance-and-Transaction-Management-Office-EFT-M-A/24941": "Assistant Director, Equity Capital Markets, Finance, and Transaction Management Office (EFT), M&A",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Equity-Capital-Markets-Finance-and-Transaction-Management-Office-EFT-M-A/24259": "Assistant Director, Equity Capital Markets, Finance, and Transaction Management Office (EFT), M&A",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Financial-Due-Diligence-Financial-Services-Manchester/25282": "Assistant Director, Financial Due Diligence, Financial Services, Manchester",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Financial-Due-Diligence-Private-Equity-TMT-Tech/25545": "Assistant Director, Financial Due Diligence, Private Equity, TMT, Tech",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Legal-Strategy-Strategy-and-Business-Design/23845": "Assistant Director, Legal Strategy, Strategy and Business Design",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People/25837": "Assistant Director, M&A People",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24945": "Assistant Director, M&A Technology",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology-AI/22404": "Assistant Director, M&A Technology AI"
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology-AI/22404": "Assistant Director, M&A Technology AI",
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Value-Creation-Services/26042": "Assistant Director, M&A, Value Creation Services"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-20T17:30:05+00:00",
+  "checked": "2026-12-21T13:07:43+00:00",
   "error": null,
-  "changed_on": "2026-12-18",
+  "changed_on": "2026-12-21",
   "new_links": {},
   "new_on": "2026-12-14"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "d1a3999537156df248f5be6490b15858871940f6",
+  "hash": "a7826546f205fc69f45ba1c536c286e9ec7fc64e",
   "postings": {
+   "https://wise.jobs/job/business-customer-support-specialist-in-sao-paulo-jid-4683": "Business Customer Support Specialist",
+   "https://wise.jobs/job/crm-manager-uk-and-europe-in-london-jid-3433": "CRM Manager - UK & Europe",
    "https://wise.jobs/job/fincrime-operations-senior-lead-aml-investigations-in-hyderabad-jid-4285": "FinCrime Operations Senior Lead - AML Investigations",
+   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager",
    "https://wise.jobs/job/customer-support-senior-team-lead-in-sao-paulo-jid-4682": "Customer Support Senior Team Lead",
    "https://wise.jobs/job/northam-people-partner-lead-in-austin-jid-4681": "NorthAm People Partner Lead",
    "https://wise.jobs/job/customer-support-specialist-japanese-speaker-in-sao-paulo-jid-4680": "Customer Support Specialist - Japanese Speaker",
    "https://wise.jobs/job/kyc-operations-team-lead-in-sao-paulo-jid-4679": "KYC Operations Team Lead",
    "https://wise.jobs/job/kyc-operations-associate-analyst-in-sao-paulo-jid-4678": "KYC Operations Associate Analyst",
    "https://wise.jobs/job/product-compliance-and-risk-manager-send-scam-prevention-in-london-jid-4676": "Product Compliance and Risk Manager - Send Scam Prevention",
-   "https://wise.jobs/job/engineering-lead-fincrime-aup-in-tallinn-jid-4454": "Engineering Lead - Fincrime (AUP)",
-   "https://wise.jobs/job/staff-ml-scientist-engineer-in-tallinn-jid-4509": "Staff ML Scientist / Engineer",
-   "https://wise.jobs/job/product-compliance-lead-remediation-in-london-jid-4201": "Product Compliance Lead - Remediation",
-   "https://wise.jobs/job/global-compliance-assurance-planning-and-enablement-senior-manager-in-hyderabad-jid-4675": "Global Compliance Assurance Planning & Enablement Senior Manager"
+   "https://wise.jobs/job/product-compliance-lead-remediation-in-london-jid-4201": "Product Compliance Lead - Remediation"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-20T17:30:05+00:00",
+  "checked": "2026-12-21T13:07:43+00:00",
   "error": null,
-  "changed_on": "2026-12-20",
-  "new_links": {},
-  "new_on": "2026-12-18"
+  "changed_on": "2026-12-21",
+  "new_links": {
+   "https://wise.jobs/job/business-customer-support-specialist-in-sao-paulo-jid-4683": "Business Customer Support Specialist",
+   "https://wise.jobs/job/crm-manager-uk-and-europe-in-london-jid-3433": "CRM Manager - UK & Europe",
+   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager"
+  },
+  "new_on": "2026-12-21"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "5fa143e7c8680156730ca9aab3b74253964106d2",
+  "hash": "aa1bd25ac7c22ae8fe53535bae2f54ddbaaf94af",
   "postings": {
    "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-front-end-design-engineer/": "Graduate ASIC Front-End Design Engineer",
    "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-physical-design-engineer/": "Graduate ASIC Physical Design Engineer",
@@ -80,9 +84,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-20T17:30:05+00:00",
+  "checked": "2026-12-21T13:07:43+00:00",
   "error": null,
-  "changed_on": "2026-12-19",
+  "changed_on": "2026-12-21",
   "new_links": {},
   "new_on": "2026-12-19"
  },
@@ -97,7 +101,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-20T17:30:05+00:00",
+  "checked": "2026-12-21T13:07:43+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -106,25 +110,27 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "8df9cf1722f053501f4c19b4cce6614300112619",
+  "hash": "2982e7ba6551ec48c0f855a545d126d6e0e6dfde",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-1100093902/": "Nurse Supervisor",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-performance-analysis-reporting-1100093891/": "Coop – Performance Analysis & Reporting",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-1100093792/": "Assistant Consultant - Internal Medicine",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-home-healthcare-1100093228/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-associate-key-account-customer-care-pipeline-1100093716/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100073541/": "Manager - Pre Authorization (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-culture-engagement-1100093682/": "Tamheer - Culture & Engagement",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-fwa-ai-engineer-1100088889/": "Manager - FWA AI Engineer",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-sustainability-1100093640/": "Tamheer - Sustainability",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-executive-manager-population-health-management-care-programs-1100093636/": "Senior Executive Manager – Population Health Management & Care Programs"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-outreach-engagement-1100091234/": "Manager - Outreach Engagement"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-20T17:30:05+00:00",
+  "checked": "2026-12-21T13:07:43+00:00",
   "error": null,
-  "changed_on": "2026-12-20",
-  "new_links": {},
-  "new_on": "2026-12-16"
+  "changed_on": "2026-12-21",
+  "new_links": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)"
+  },
+  "new_on": "2026-12-21"
  }
 }
