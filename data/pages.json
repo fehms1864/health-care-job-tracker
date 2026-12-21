@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "bd7d9486b9b21cc02da38b6164dde33bbbb0587d",
+  "hash": "4629e347f2f3c7f9a635db4667896ebaf6d8f58a",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-21T13:07:43+00:00",
+  "checked": "2026-12-21T21:17:57+00:00",
   "error": null,
   "changed_on": "2026-12-21",
   "new_links": {},
@@ -35,8 +35,11 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "a7826546f205fc69f45ba1c536c286e9ec7fc64e",
+  "hash": "ec2f690b7e5ccd32d7ccbfa98a78edb0fee1d50a",
   "postings": {
+   "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
+   "https://wise.jobs/job/kyc-operations-associate-analyst-in-sao-paulo-jid-4678": "KYC Operations Associate Analyst",
+   "https://wise.jobs/job/kyc-operations-team-lead-in-sao-paulo-jid-4679": "KYC Operations Team Lead",
    "https://wise.jobs/job/business-customer-support-specialist-in-sao-paulo-jid-4683": "Business Customer Support Specialist",
    "https://wise.jobs/job/crm-manager-uk-and-europe-in-london-jid-3433": "CRM Manager - UK & Europe",
    "https://wise.jobs/job/fincrime-operations-senior-lead-aml-investigations-in-hyderabad-jid-4285": "FinCrime Operations Senior Lead - AML Investigations",
@@ -44,30 +47,26 @@
    "https://wise.jobs/job/customer-support-senior-team-lead-in-sao-paulo-jid-4682": "Customer Support Senior Team Lead",
    "https://wise.jobs/job/northam-people-partner-lead-in-austin-jid-4681": "NorthAm People Partner Lead",
    "https://wise.jobs/job/customer-support-specialist-japanese-speaker-in-sao-paulo-jid-4680": "Customer Support Specialist - Japanese Speaker",
-   "https://wise.jobs/job/kyc-operations-team-lead-in-sao-paulo-jid-4679": "KYC Operations Team Lead",
-   "https://wise.jobs/job/kyc-operations-associate-analyst-in-sao-paulo-jid-4678": "KYC Operations Associate Analyst",
-   "https://wise.jobs/job/product-compliance-and-risk-manager-send-scam-prevention-in-london-jid-4676": "Product Compliance and Risk Manager - Send Scam Prevention",
-   "https://wise.jobs/job/product-compliance-lead-remediation-in-london-jid-4201": "Product Compliance Lead - Remediation"
+   "https://wise.jobs/job/product-compliance-and-risk-manager-send-scam-prevention-in-london-jid-4676": "Product Compliance and Risk Manager - Send Scam Prevention"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-21T13:07:43+00:00",
+  "checked": "2026-12-21T21:17:57+00:00",
   "error": null,
   "changed_on": "2026-12-21",
   "new_links": {
-   "https://wise.jobs/job/business-customer-support-specialist-in-sao-paulo-jid-4683": "Business Customer Support Specialist",
-   "https://wise.jobs/job/crm-manager-uk-and-europe-in-london-jid-3433": "CRM Manager - UK & Europe",
-   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager"
+   "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager"
   },
   "new_on": "2026-12-21"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "aa1bd25ac7c22ae8fe53535bae2f54ddbaaf94af",
+  "hash": "0f0d0203e715ded3752a6121052fc110e9d96894",
   "postings": {
+   "https://optiver.com/join-us/jobs/technology/amsterdam/soc-architect/": "SoC Architect",
    "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-front-end-design-engineer/": "Graduate ASIC Front-End Design Engineer",
-   "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-physical-design-engineer/": "Graduate ASIC Physical Design Engineer",
+   "https://optiver.com/join-us/jobs/technology/london/graduate-asic-physical-design-engineer/": "Graduate ASIC Physical Design Engineer",
    "https://optiver.com/join-us/jobs/technology/chicago/production-software-engineering-team-lead/": "Production Software Engineering Team Lead",
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/": "Senior Compliance Manager",
    "https://optiver.com/join-us/jobs/risk-finance-and-legal/sydney/payroll-officer/": "Payroll Officer",
@@ -79,12 +78,11 @@
    "https://optiver.com/join-us/jobs/business-operations/chicago/people-program-manager/": "People Program Manager",
    "https://optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/": "Solution Architect, Network Enablement & Optimisation",
    "https://optiver.com/join-us/jobs/technology/london/data-center-engineer/": "Data Center Engineer",
-   "https://optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/": "FutureFocus: Quants 2027",
-   "https://optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/": "FutureFocus: Tech 2027"
+   "https://optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/": "FutureFocus: Quants 2027"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-21T13:07:43+00:00",
+  "checked": "2026-12-21T21:17:57+00:00",
   "error": null,
   "changed_on": "2026-12-21",
   "new_links": {},
@@ -101,7 +99,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-21T13:07:43+00:00",
+  "checked": "2026-12-21T21:17:57+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -110,7 +108,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "2982e7ba6551ec48c0f855a545d126d6e0e6dfde",
+  "hash": "f986ed2cfbca570ffbfca81274259d39cd64bdc6",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-1100093902/": "Nurse Supervisor",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)",
@@ -125,7 +123,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-21T13:07:43+00:00",
+  "checked": "2026-12-21T21:17:57+00:00",
   "error": null,
   "changed_on": "2026-12-21",
   "new_links": {
