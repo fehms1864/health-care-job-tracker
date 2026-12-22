@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "d1c8f6f4795d39844ac06bdd7ae27f210100854a",
+  "hash": "8a48a3d511a82e1287a21a8e3c984cd22421d687",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-22T12:46:29+00:00",
+  "checked": "2026-12-22T19:41:09+00:00",
   "error": null,
   "changed_on": "2026-12-22",
   "new_links": {},
@@ -35,8 +35,11 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "bda3dc6d6f0d113cbdeb2f9f3078284590908a3a",
+  "hash": "5a6e8b84b491ba68710d254fc1b7836b65e7371b",
   "postings": {
+   "https://wise.jobs/job/country-regulatory-compliance-manager-in-hyderabad-jid-2963": "Country Regulatory Compliance Manager",
+   "https://wise.jobs/job/compliance-officer-ifsca-in-hyderabad-jid-4685": "Compliance Officer - IFSCA",
+   "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo",
    "https://wise.jobs/job/financial-crime-reporting-specialist-in-tallinn-jid-4684": "Financial Crime Reporting Specialist",
    "https://wise.jobs/job/sales-associate-coordinator-french-speaker-in-london-jid-4579": "Sales Associate / Coordinator - French speaker",
    "https://wise.jobs/job/treasury-operations-senior-team-lead-in-tallinn-jid-4644": "Treasury Operations Senior Team Lead",
@@ -44,19 +47,17 @@
    "https://wise.jobs/job/assistant-manager-risk-and-controls-in-hyderabad-jid-4528": "Assistant Manager - Risk & Controls",
    "https://wise.jobs/job/banking-and-expansion-manager-in-bogota-jid-4242": "Banking & Expansion Manager",
    "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
-   "https://wise.jobs/job/kyc-operations-associate-analyst-in-sao-paulo-jid-4678": "KYC Operations Associate Analyst",
-   "https://wise.jobs/job/kyc-operations-team-lead-in-sao-paulo-jid-4679": "KYC Operations Team Lead",
-   "https://wise.jobs/job/business-customer-support-specialist-in-sao-paulo-jid-4683": "Business Customer Support Specialist",
-   "https://wise.jobs/job/crm-manager-uk-and-europe-in-london-jid-3433": "CRM Manager - UK & Europe"
+   "https://wise.jobs/job/kyc-operations-associate-analyst-in-sao-paulo-jid-4678": "KYC Operations Associate Analyst"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-22T12:46:29+00:00",
+  "checked": "2026-12-22T19:41:09+00:00",
   "error": null,
   "changed_on": "2026-12-22",
   "new_links": {
-   "https://wise.jobs/job/people-operations-specialist-in-hyderabad-jid-4576": "People Operations Specialist",
-   "https://wise.jobs/job/assistant-manager-risk-and-controls-in-hyderabad-jid-4528": "Assistant Manager - Risk & Controls"
+   "https://wise.jobs/job/country-regulatory-compliance-manager-in-hyderabad-jid-2963": "Country Regulatory Compliance Manager",
+   "https://wise.jobs/job/compliance-officer-ifsca-in-hyderabad-jid-4685": "Compliance Officer - IFSCA",
+   "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo"
   },
   "new_on": "2026-12-22"
  },
@@ -83,7 +84,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-22T12:46:29+00:00",
+  "checked": "2026-12-22T19:41:09+00:00",
   "error": null,
   "changed_on": "2026-12-22",
   "new_links": {},
@@ -100,7 +101,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-22T12:46:29+00:00",
+  "checked": "2026-12-22T19:41:09+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -109,7 +110,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "58bc8e1fce274d2504d4361b3741f201b4a323df",
+  "hash": "aa2937def313dab1108a763bd7a461b44165296c",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-1100093902/": "Nurse Supervisor",
@@ -124,7 +125,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-22T12:46:29+00:00",
+  "checked": "2026-12-22T19:41:09+00:00",
   "error": null,
   "changed_on": "2026-12-22",
   "new_links": {
