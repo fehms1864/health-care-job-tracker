@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "8a48a3d511a82e1287a21a8e3c984cd22421d687",
+  "hash": "0d9c3ff54cae726743dee96e4dac351c654b34d0",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -10,7 +10,6 @@
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/AI-and-Data-Architect-Strategy-Governance-Architecture-AI-Data/24375": "AI and Data Architect, Strategy, Governance & Architecture, AI & Data",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/AI-Governance-Lead-Manager-Financial-Services/24374": "AI Governance Lead, Manager, Financial Services",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/AI-Validation-Director/25907": "AI Validation Director",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Analyst-Client-and-Engagement-Set-up/25303": "Analyst, Client and Engagement Set-up",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Architect-Manager-Senior-Manager-Commerce/24737": "Architect, Manager/Senior Manager - Commerce",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Architect-Senior-Manager-Insurance-Deloitte-Digital/24385": "Architect, Senior Manager, Insurance, Deloitte Digital",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Life-Sciences-and-Healthcare-Commercial-Due-Diligence/25704": "Assistant Director Life Sciences and Healthcare, Commercial Due Diligence",
@@ -22,21 +21,23 @@
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Legal-Strategy-Strategy-and-Business-Design/23845": "Assistant Director, Legal Strategy, Strategy and Business Design",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People/25837": "Assistant Director, M&A People",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology/24945": "Assistant Director, M&A Technology",
-   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology-AI/22404": "Assistant Director, M&A Technology AI"
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Technology-AI/22404": "Assistant Director, M&A Technology AI",
+   "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-Value-Creation-Services/26042": "Assistant Director, M&A, Value Creation Services"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-23T12:25:16+00:00",
+  "checked": "2026-12-23T19:18:25+00:00",
   "error": null,
-  "changed_on": "2026-12-22",
+  "changed_on": "2026-12-23",
   "new_links": {},
   "new_on": "2026-12-14"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "458a4ceb33614ed36a8394220a1cefdb7e2c91e8",
+  "hash": "91d924473a6dd6ec1403016f53a9befd42695642",
   "postings": {
+   "https://wise.jobs/job/senior-software-engineer-machine-learning-platform-in-london-jid-4688": "Senior Software Engineer - Machine Learning Platform",
    "https://wise.jobs/job/fp-and-a-analyst-in-hyderabad-jid-4263": "FP&A Analyst",
    "https://wise.jobs/job/group-design-lead-spend-in-singapore-jid-2664": "Group Design Lead - Spend",
    "https://wise.jobs/job/senior-fp-and-a-manager-in-hyderabad-jid-4687": "Senior FP&A Manager",
@@ -46,12 +47,11 @@
    "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo",
    "https://wise.jobs/job/financial-crime-reporting-specialist-in-tallinn-jid-4684": "Financial Crime Reporting Specialist",
    "https://wise.jobs/job/sales-associate-coordinator-french-speaker-in-london-jid-4579": "Sales Associate / Coordinator - French speaker",
-   "https://wise.jobs/job/treasury-operations-senior-team-lead-in-tallinn-jid-4644": "Treasury Operations Senior Team Lead",
-   "https://wise.jobs/job/assistant-manager-risk-and-controls-in-hyderabad-jid-4528": "Assistant Manager - Risk & Controls"
+   "https://wise.jobs/job/treasury-operations-senior-team-lead-in-tallinn-jid-4644": "Treasury Operations Senior Team Lead"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-23T12:25:16+00:00",
+  "checked": "2026-12-23T19:18:25+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {
@@ -63,8 +63,10 @@
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "d8b559a49d9c51772c7fbb8edb12a8a9122c57dd",
+  "hash": "be1b8f36b87080444299679937634d0195795949",
   "postings": {
+   "https://optiver.com/join-us/jobs/trading/london/institutional-trader-4/": "Institutional Trader",
+   "https://optiver.com/join-us/jobs/trading/amsterdam/institutional-trader-3/": "Institutional Trader",
    "https://optiver.com/join-us/jobs/technology/amsterdam/soc-architect/": "SoC Architect",
    "https://optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-front-end-design-engineer/": "Graduate ASIC Front-End Design Engineer",
    "https://optiver.com/join-us/jobs/technology/london/graduate-asic-physical-design-engineer/": "Graduate ASIC Physical Design Engineer",
@@ -77,15 +79,13 @@
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-credit-and-etf-trading/": "Quantitative Strategist - Systematic Credit & ETF Trading",
    "https://optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/": "Positional Credit Trader",
    "https://optiver.com/join-us/jobs/business-operations/chicago/people-program-manager/": "People Program Manager",
-   "https://optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/": "Solution Architect, Network Enablement & Optimisation",
-   "https://optiver.com/join-us/jobs/technology/london/data-center-engineer/": "Data Center Engineer",
-   "https://optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/": "FutureFocus: Quants 2027"
+   "https://optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/": "Solution Architect, Network Enablement & Optimisation"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-23T12:25:16+00:00",
+  "checked": "2026-12-23T19:18:25+00:00",
   "error": null,
-  "changed_on": "2026-12-22",
+  "changed_on": "2026-12-23",
   "new_links": {},
   "new_on": "2026-12-19"
  },
@@ -100,7 +100,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-23T12:25:16+00:00",
+  "checked": "2026-12-23T19:18:25+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -109,7 +109,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "5ea873f9103afd389247aa898b3232b6c1ecd964",
+  "hash": "0adc77642fa09b2eb9a58b9dcc07733c2456bfbd",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-cardiology-1100085225/": "Registrar – Cardiology",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077905/": "Registrar OB/GYN",
@@ -124,7 +124,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-23T12:25:16+00:00",
+  "checked": "2026-12-23T19:18:25+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {
