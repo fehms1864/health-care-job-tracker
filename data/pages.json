@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-22T19:41:09+00:00",
+  "checked": "2026-12-23T12:25:16+00:00",
   "error": null,
   "changed_on": "2026-12-22",
   "new_links": {},
@@ -35,31 +35,30 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "5a6e8b84b491ba68710d254fc1b7836b65e7371b",
+  "hash": "458a4ceb33614ed36a8394220a1cefdb7e2c91e8",
   "postings": {
+   "https://wise.jobs/job/fp-and-a-analyst-in-hyderabad-jid-4263": "FP&A Analyst",
+   "https://wise.jobs/job/group-design-lead-spend-in-singapore-jid-2664": "Group Design Lead - Spend",
+   "https://wise.jobs/job/senior-fp-and-a-manager-in-hyderabad-jid-4687": "Senior FP&A Manager",
+   "https://wise.jobs/job/senior-product-manager-apac-expansion-in-singapore-jid-4686": "Senior Product Manager - APAC Expansion",
    "https://wise.jobs/job/country-regulatory-compliance-manager-in-hyderabad-jid-2963": "Country Regulatory Compliance Manager",
    "https://wise.jobs/job/compliance-officer-ifsca-in-hyderabad-jid-4685": "Compliance Officer - IFSCA",
    "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo",
    "https://wise.jobs/job/financial-crime-reporting-specialist-in-tallinn-jid-4684": "Financial Crime Reporting Specialist",
    "https://wise.jobs/job/sales-associate-coordinator-french-speaker-in-london-jid-4579": "Sales Associate / Coordinator - French speaker",
    "https://wise.jobs/job/treasury-operations-senior-team-lead-in-tallinn-jid-4644": "Treasury Operations Senior Team Lead",
-   "https://wise.jobs/job/people-operations-specialist-in-hyderabad-jid-4576": "People Operations Specialist",
-   "https://wise.jobs/job/assistant-manager-risk-and-controls-in-hyderabad-jid-4528": "Assistant Manager - Risk & Controls",
-   "https://wise.jobs/job/banking-and-expansion-manager-in-bogota-jid-4242": "Banking & Expansion Manager",
-   "https://wise.jobs/job/senior-partner-operations-manager-in-sao-paulo-jid-4279": "Senior Partner Operations Manager",
-   "https://wise.jobs/job/kyc-operations-associate-analyst-in-sao-paulo-jid-4678": "KYC Operations Associate Analyst"
+   "https://wise.jobs/job/assistant-manager-risk-and-controls-in-hyderabad-jid-4528": "Assistant Manager - Risk & Controls"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-22T19:41:09+00:00",
+  "checked": "2026-12-23T12:25:16+00:00",
   "error": null,
-  "changed_on": "2026-12-22",
+  "changed_on": "2026-12-23",
   "new_links": {
-   "https://wise.jobs/job/country-regulatory-compliance-manager-in-hyderabad-jid-2963": "Country Regulatory Compliance Manager",
-   "https://wise.jobs/job/compliance-officer-ifsca-in-hyderabad-jid-4685": "Compliance Officer - IFSCA",
-   "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo"
+   "https://wise.jobs/job/group-design-lead-spend-in-singapore-jid-2664": "Group Design Lead - Spend",
+   "https://wise.jobs/job/senior-product-manager-apac-expansion-in-singapore-jid-4686": "Senior Product Manager - APAC Expansion"
   },
-  "new_on": "2026-12-22"
+  "new_on": "2026-12-23"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -84,7 +83,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-22T19:41:09+00:00",
+  "checked": "2026-12-23T12:25:16+00:00",
   "error": null,
   "changed_on": "2026-12-22",
   "new_links": {},
@@ -101,7 +100,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-22T19:41:09+00:00",
+  "checked": "2026-12-23T12:25:16+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -110,27 +109,29 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "aa2937def313dab1108a763bd7a461b44165296c",
+  "hash": "5ea873f9103afd389247aa898b3232b6c1ecd964",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-cardiology-1100085225/": "Registrar – Cardiology",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077905/": "Registrar OB/GYN",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077950/": "Registrar OB/GYN",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-1100094001/": "Medical Specialist - Physiotherapy",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-1100093902/": "Nurse Supervisor",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-performance-analysis-reporting-1100093891/": "Coop – Performance Analysis & Reporting",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-1100093792/": "Assistant Consultant - Internal Medicine",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-home-healthcare-1100093228/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/senior-associate-key-account-customer-care-pipeline-1100093716/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100073541/": "Manager - Pre Authorization (Pipeline)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/tamheer-culture-engagement-1100093682/": "Tamheer - Culture & Engagement"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-22T19:41:09+00:00",
+  "checked": "2026-12-23T12:25:16+00:00",
   "error": null,
-  "changed_on": "2026-12-22",
+  "changed_on": "2026-12-23",
   "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077905/": "Registrar OB/GYN",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077950/": "Registrar OB/GYN",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-1100094001/": "Medical Specialist - Physiotherapy"
   },
-  "new_on": "2026-12-22"
+  "new_on": "2026-12-23"
  }
 }
