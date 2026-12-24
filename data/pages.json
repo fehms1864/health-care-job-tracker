@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-24T12:34:12+00:00",
+  "checked": "2026-12-24T19:15:22+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -35,7 +35,7 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "7c889a6d4fbe63e8c2d794b5a57a09e8a04a1f87",
+  "hash": "b5f7dbc6d01bca1bebff2d84e8a578e80ed3c3c8",
   "postings": {
    "https://wise.jobs/job/channel-sales-manager-apac-in-singapore-jid-4375": "Channel Sales Manager - APAC",
    "https://wise.jobs/job/head-of-analytics-apac-aml-and-risk-in-hyderabad-jid-4502": "Head of Analytics - APAC AML & Risk",
@@ -52,7 +52,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-24T12:34:12+00:00",
+  "checked": "2026-12-24T19:15:22+00:00",
   "error": null,
   "changed_on": "2026-12-24",
   "new_links": {
@@ -86,7 +86,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-24T12:34:12+00:00",
+  "checked": "2026-12-24T19:15:22+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -103,7 +103,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-24T12:34:12+00:00",
+  "checked": "2026-12-24T19:15:22+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -112,34 +112,29 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "d2f277b710e643be9aa270b231356ea3d929cdc3",
+  "hash": "b0834384c5546832cc71c2260b807119c3bec503",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-experience-1100088831/": "Coop - Design Experience",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094104/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094101/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094100/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-family-medicine-1100094076/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094059/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094058/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094056/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094050/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094037/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094035/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-cardiology-1100085225/": "Registrar – Cardiology"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094058/": "View Job Details"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-24T12:34:12+00:00",
+  "checked": "2026-12-24T19:15:22+00:00",
   "error": null,
   "changed_on": "2026-12-24",
   "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-family-medicine-1100094076/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094059/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094058/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094056/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094050/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094037/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094035/": "View Job Details"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094104/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094101/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094100/": "View Job Details"
   },
   "new_on": "2026-12-24"
  }

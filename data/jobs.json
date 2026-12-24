@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:34:12+00:00",
+ "generated_at": "2026-12-24T19:15:22+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -204,6 +204,30 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "e6bc30cc616e57",
+   "company": "Wolters Kluwer",
+   "region": "NL",
+   "title": "Project Manager Product Operations",
+   "location": "NLD - Alphen Aan Den Rijn",
+   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Project-Manager-Product-Operations_R0061468",
+   "posted": "10 Days Ago",
+   "posted_date": "2026-12-14",
+   "posted_approx": false,
+   "first_seen": "2026-12-24",
+   "score": 34,
+   "hits": [
+    "operations",
+    "project manager",
+    "product operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
    "baseline": false
   },
   {
@@ -274,7 +298,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "0b7e7c120cc8db",
@@ -293,6 +318,29 @@
     "patient",
     "medical",
     "strategy"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "b89c94357331ba",
+   "company": "Birdie",
+   "region": "UK",
+   "title": "Revenue Operations Associate",
+   "location": "London / United Kingdon",
+   "url": "https://jobs.ashbyhq.com/birdie/4bf40c85-a997-44b0-92e0-4b1079c9d5e5",
+   "posted": "2026-12-24T13:42:17.070+00:00",
+   "posted_date": "2026-12-24",
+   "posted_approx": false,
+   "first_seen": "2026-12-24",
+   "score": 27,
+   "hits": [
+    "healthcare",
+    "operations"
    ],
    "lang": null,
    "visa": null,
@@ -348,6 +396,28 @@
    "baseline": false
   },
   {
+   "id": "856fd8dbedf6ac",
+   "company": "Wolters Kluwer",
+   "region": "NL",
+   "title": "UX Tooling Operations Specialist",
+   "location": "NLD - Alphen Aan Den Rijn",
+   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/UX-Tooling-Operations-Specialist_R0061369-2",
+   "posted": "13 Days Ago",
+   "posted_date": "2026-12-11",
+   "posted_approx": false,
+   "first_seen": "2026-12-24",
+   "score": 22,
+   "hits": [
+    "operations",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "e936b197510b28",
    "company": "Abbott UK",
    "region": "UK",
@@ -363,6 +433,30 @@
     "healthcare",
     "operations",
     "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "5eb87248da7fa4",
+   "company": "Intercom",
+   "region": "UK",
+   "title": "Staff Forward Deployed Product Manager",
+   "location": "Sydney, Australia Sydney, Sydney, New South Wales, Australia",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8508873",
+   "posted": "2026-12-24T09:45:32-05:00",
+   "posted_date": "2026-12-24",
+   "posted_approx": false,
+   "first_seen": "2026-12-24",
+   "score": 21,
+   "hits": [
+    "strategy",
+    "transformation",
+    "product manager"
    ],
    "lang": null,
    "visa": null,
@@ -390,7 +484,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "329ff3ba4370b5",
@@ -406,6 +501,29 @@
    "score": 20,
    "hits": [
     "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "cf7c9d2c126387",
+   "company": "Version 1",
+   "region": "UK",
+   "title": "HR Administrator",
+   "location": "Belfast, Northern Ireland, gb",
+   "url": "https://jobs.smartrecruiters.com/version1/744000168896429",
+   "posted": "2026-12-24T13:39:52.768Z",
+   "posted_date": "2026-12-24",
+   "posted_approx": false,
+   "first_seen": "2026-12-24",
+   "score": 18,
+   "hits": [
+    "operations",
+    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -432,7 +550,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8b61b7a3a5e25a",
@@ -453,7 +572,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "520055a3b6672b",
@@ -469,6 +589,28 @@
    "score": 13,
    "hits": [
     "project manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "dc7da014e8f98d",
+   "company": "Wolters Kluwer",
+   "region": "NL",
+   "title": "Senior Business Consultant",
+   "location": "3 Locations",
+   "url": "https://wk.wd3.myworkdayjobs.com/External/job/BEL---Mechelen/Senior-Business-Consultant_R0060974",
+   "posted": "7 Days Ago",
+   "posted_date": "2026-12-17",
+   "posted_approx": false,
+   "first_seen": "2026-12-24",
+   "score": 12,
+   "hits": [
+    "consultant"
    ],
    "lang": null,
    "visa": null,
@@ -499,6 +641,27 @@
    "baseline": false
   },
   {
+   "id": "99be51a0cd38df",
+   "company": "Wolters Kluwer",
+   "region": "NL",
+   "title": "Senior Product Manager - Identity & Access Management (IAM)",
+   "location": "NLD - Alphen Aan Den Rijn",
+   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager---Identity---Access-Management--IAM-_R0061114",
+   "posted": "22 Days Ago",
+   "posted_date": "2026-12-02",
+   "posted_approx": false,
+   "first_seen": "2026-12-24",
+   "score": 8,
+   "hits": [
+    "product manager"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "0d0fb8acf92990",
    "company": "Parexel",
    "region": "UK",
@@ -515,7 +678,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "1e0b04ff509b67",
@@ -534,7 +698,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e8c93fdd2af09c",
@@ -553,7 +718,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8f7bb418253555",
@@ -572,7 +738,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "b453300cd03aa6",
@@ -591,7 +758,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "c5bf2f5c6f42a7",
@@ -610,7 +778,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "d610e9ccb23669",
@@ -629,7 +798,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "f86c5f15e68eab",
@@ -907,27 +1077,6 @@
    ],
    "lang": null,
    "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "8738b8cec620b1",
-   "company": "Cera Care",
-   "region": "UK",
-   "title": "Duel Field Care Supervisor / Care Coordinator",
-   "location": "Plymouth, England, gb",
-   "url": "https://jobs.smartrecruiters.com/ceracare/744000168798519",
-   "posted": "2026-12-23T18:29:01.594Z",
-   "posted_date": "2026-12-23",
-   "posted_approx": false,
-   "first_seen": "2026-12-23",
-   "score": 20,
-   "hits": [
-    "healthcare"
-   ],
-   "lang": null,
-   "visa": "no",
    "details": true,
    "lang_checked": true,
    "baseline": false
@@ -4240,28 +4389,6 @@
    "baseline": false
   },
   {
-   "id": "75a0a42213738c",
-   "company": "Amazon / AWS (UK)",
-   "region": "UK",
-   "title": "Field Quality Assurance (FQA) Specialist (Level 3), Process Excellence",
-   "location": "GBR",
-   "url": "https://www.amazon.jobs/en/jobs/10626749/field-quality-assurance-fqa-specialist-level-3-process-excellence",
-   "posted": "December 11, 2026",
-   "posted_date": "2026-12-17",
-   "posted_approx": true,
-   "first_seen": "2026-12-17",
-   "score": 11,
-   "hits": [
-    "operations",
-    "process improvement"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "589db2e6e843be",
    "company": "Monzo",
    "region": "UK",
@@ -4447,7 +4574,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7ef286d29c89ca",
@@ -4494,7 +4622,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7b46382cf4608c",
@@ -4590,7 +4719,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ad5cb1b4eeaa07",
@@ -4614,7 +4744,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "634b00f36f19e5",
@@ -4755,7 +4886,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "223df26b3cba31",
@@ -6808,7 +6940,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "378fbde0cb2f83",
@@ -6832,7 +6965,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "35d86fe9c0f89d",
@@ -6996,7 +7130,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "fc3415c4cd01c0",
@@ -7126,7 +7261,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3b4008f298cc8b",
@@ -7145,7 +7281,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "fd66f9312e0e3e",
@@ -7164,7 +7301,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "729b8f7870132c",
@@ -7183,7 +7321,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a74481309f08ca",
@@ -7202,7 +7341,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "79ae7fdb1aa8c6",
@@ -8706,13 +8846,13 @@
    "baseline": false
   },
   {
-   "id": "c37f35d89ddc3d",
+   "id": "a42e41351859ea",
    "company": "GoCardless",
    "region": "UK",
    "title": "Data Protection Officer (12 month FTC)",
-   "location": "Leeds, UK",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8385979",
-   "posted": "2026-12-11T05:52:12-05:00",
+   "location": "London, UK / Leeds",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473336",
+   "posted": "2026-12-11T05:52:14-05:00",
    "posted_date": "2026-12-11",
    "posted_approx": false,
    "first_seen": "2026-12-11",
@@ -8727,13 +8867,13 @@
    "baseline": false
   },
   {
-   "id": "a42e41351859ea",
+   "id": "c37f35d89ddc3d",
    "company": "GoCardless",
    "region": "UK",
    "title": "Data Protection Officer (12 month FTC)",
-   "location": "London, UK / Leeds",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473336",
-   "posted": "2026-12-11T05:52:14-05:00",
+   "location": "Leeds, UK",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8385979",
+   "posted": "2026-12-11T05:52:12-05:00",
    "posted_date": "2026-12-11",
    "posted_approx": false,
    "first_seen": "2026-12-11",
@@ -9440,14 +9580,14 @@
    "baseline": false
   },
   {
-   "id": "93c9357cd003ae",
+   "id": "fcae2b29a7b4ee",
    "company": "Intercom",
    "region": "UK",
    "title": "Recruiting Coordinator (12 Month FTC)",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8336999",
-   "posted": "2026-10-30T13:10:18-04:00",
-   "posted_date": "2026-10-30",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8470437",
+   "posted": "2026-12-09T14:44:19-05:00",
+   "posted_date": "2026-12-09",
    "posted_approx": false,
    "first_seen": "2026-12-10",
    "score": 18,
@@ -9462,14 +9602,14 @@
    "baseline": false
   },
   {
-   "id": "fcae2b29a7b4ee",
+   "id": "93c9357cd003ae",
    "company": "Intercom",
    "region": "UK",
    "title": "Recruiting Coordinator (12 Month FTC)",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8470437",
-   "posted": "2026-12-09T14:44:19-05:00",
-   "posted_date": "2026-12-09",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8336999",
+   "posted": "2026-10-30T13:10:18-04:00",
+   "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-12-10",
    "score": 18,
@@ -10507,13 +10647,13 @@
    "baseline": false
   },
   {
-   "id": "9e703451af390c",
+   "id": "a311788656df7b",
    "company": "Stripe",
    "region": "UK",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "London / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
-   "posted": "2026-11-20T14:52:23-05:00",
+   "location": "Dublin / United Kingdom Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+   "posted": "2026-11-20T14:53:56-05:00",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -10529,13 +10669,13 @@
    "baseline": false
   },
   {
-   "id": "a311788656df7b",
+   "id": "9e703451af390c",
    "company": "Stripe",
    "region": "UK",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "Dublin / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
-   "posted": "2026-11-20T14:53:56-05:00",
+   "location": "London / United Kingdom Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
+   "posted": "2026-11-20T14:52:23-05:00",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -11209,7 +11349,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e1927944f0243e",
@@ -11357,7 +11498,7 @@
    "title": "Commercial Counsel, EMEA (German speaking)",
    "location": "5 Locations",
    "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Munich-Germany/GTM-Counsel--EMEA--German-language-_R36035",
-   "posted": "17 Days Ago",
+   "posted": "20 Days Ago",
    "posted_date": "2026-12-04",
    "posted_approx": false,
    "first_seen": "2026-12-05",
@@ -11367,8 +11508,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "8db16256e7252a",
@@ -11621,28 +11761,6 @@
    "hits": [
     "consultant",
     "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "5e498f21c77dfc",
-   "company": "Version 1",
-   "region": "UK",
-   "title": "HR Administrator",
-   "location": "Belfast, Northern Ireland, gb",
-   "url": "https://jobs.smartrecruiters.com/version1/744000165204719",
-   "posted": "2026-12-04T10:18:37.002Z",
-   "posted_date": "2026-12-04",
-   "posted_approx": false,
-   "first_seen": "2026-12-04",
-   "score": 18,
-   "hits": [
-    "operations",
-    "transformation"
    ],
    "lang": null,
    "visa": null,
@@ -12467,7 +12585,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "5eb4ead7c01a92",
@@ -13659,8 +13778,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "a4f244b4886d9f",
@@ -14902,29 +15020,6 @@
    "baseline": false
   },
   {
-   "id": "32401683f9ba5a",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Lead Technology Product manager",
-   "location": "NLD - Alphen Aan Den Rijn",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Lead-Technology-Product-manager_R0061028",
-   "posted": "6 Days Ago",
-   "posted_date": "2026-11-18",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "a6b28a81bdc638",
    "company": "BCG",
    "region": "UK",
@@ -15417,50 +15512,6 @@
    "baseline": false
   },
   {
-   "id": "b52b9266e1dbde",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Senior Product Manager",
-   "location": "NLD - Hoevelaken",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Hoevelaken/Senior-Product-Manager_R0060445",
-   "posted": "15 Days Ago",
-   "posted_date": "2026-11-09",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 8,
-   "hits": [
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
-   "id": "d7b5fc6b055400",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Product Manager",
-   "location": "NLD - Hoevelaken",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Hoevelaken/Product-Manager_R0056921-1",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-25",
-   "posted_approx": true,
-   "first_seen": "2026-11-24",
-   "score": 8,
-   "hits": [
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "f44060b2d25997",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -15545,26 +15596,6 @@
    "baseline": false
   },
   {
-   "id": "cb3225ac35e7b9",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Sustainability Specialist",
-   "location": "NLD - Alphen Aan Den Rijn",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Sustainability-Specialist_R0061104",
-   "posted": "5 Days Ago",
-   "posted_date": "2026-11-19",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 2,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "70a97a77786111",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -15582,26 +15613,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "d380b64a55e6de",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Corporate Development Senior Analyst or Manager",
-   "location": "NLD - Alphen Aan Den Rijn",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Corporate-Development-Senior-Analyst-or-Manager-_R0061408",
-   "posted": "Today",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 0,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "365885da7cc0aa",
@@ -15931,7 +15942,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "35633a48e66ada",
@@ -15953,7 +15965,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "0f3f3567a6acf0",
@@ -15995,7 +16008,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8dedadb22e14ba",
@@ -16014,7 +16028,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "20b3de5e4bdbaf",
@@ -16033,7 +16048,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "6a2e2311e66fa3",
@@ -16052,7 +16068,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "974e9611c654d4",
@@ -16071,7 +16088,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4c8692dac026bc",
@@ -16090,7 +16108,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "3e04e7d6e51479",
@@ -16109,7 +16128,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "218febe17553c9",
@@ -16128,7 +16148,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "6d0f7a70f38d89",
@@ -16147,7 +16168,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "76c95672920c5a",
@@ -16166,7 +16188,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "649b11ec3cfead",
@@ -16185,7 +16208,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "97251a89db599c",
@@ -16204,7 +16228,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "d4d75dd1d5a62f",
@@ -18435,28 +18460,6 @@
    "baseline": false
   },
   {
-   "id": "6c5b304fad7053",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "E-commerce Operations Specialist",
-   "location": "2 Locations",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Deventer/E-commerce-Operations-Specialist_R0060107",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-18",
-   "posted_approx": true,
-   "first_seen": "2026-11-17",
-   "score": 14,
-   "hits": [
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "0e61f586f3951d",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -18486,7 +18489,7 @@
    "title": "Senior Consultant, Practice Management",
    "location": "NLD - Deventer",
    "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Deventer/Senior-Consultant--Practice-Management_R0059474",
-   "posted": "Yesterday",
+   "posted": "30+ Days Ago",
    "posted_date": "2026-11-04",
    "posted_approx": false,
    "first_seen": "2026-11-17",
@@ -18498,8 +18501,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "f3ef28ae3ac789",
@@ -18519,50 +18521,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "6fd030a28b361d",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Senior Product Manager",
-   "location": "NLD - Alphen Aan Den Rijn",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager_R0060154",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-18",
-   "posted_approx": true,
-   "first_seen": "2026-11-17",
-   "score": 8,
-   "hits": [
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
-   "id": "4b77b1e8e9194a",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Senior Product Manager",
-   "location": "NLD - Hoevelaken",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Hoevelaken/Senior-Product-Manager_R0056901-2",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-18",
-   "posted_approx": true,
-   "first_seen": "2026-11-17",
-   "score": 8,
-   "hits": [
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "dae7ba22dc023f",
@@ -18590,7 +18548,7 @@
    "title": "Senior Vakredacteur/Senior Jurist Omgevingsrecht",
    "location": "NLD - Venlo",
    "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Venlo/Jurist--Vakredacteur-Omgevingsrecht_R0052475-3",
-   "posted": "30+ Days Ago",
+   "posted": "13 Days Ago",
    "posted_date": "2026-10-18",
    "posted_approx": true,
    "first_seen": "2026-11-17",
@@ -18600,8 +18558,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "93f25cecbffbdb",
@@ -18620,8 +18577,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "b7a642af28e002",
@@ -20368,30 +20324,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "687e282d41fa5f",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Customer Success Advisor",
-   "location": "NLD - Alphen Aan Den Rijn",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Customer-Success-Advisor_R0060813",
-   "posted": "12 Days Ago",
-   "posted_date": "2026-11-12",
-   "posted_approx": false,
-   "first_seen": "2026-11-12",
-   "score": 22,
-   "hits": [
-    "operations",
-    "customer success",
-    "business operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "d497ab5a50bb1e",
@@ -23147,28 +23079,6 @@
    "stale": true
   },
   {
-   "id": "d778ed13736939",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Territory Manager Endovascular (London & South East)",
-   "location": "United Kingdom > Maidenhead : Remote",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom--Maidenhead--Remote/Territory-Manager-Endovascular--London---South-East-_31159811",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-11-09",
-   "posted_approx": false,
-   "first_seen": "2026-11-09",
-   "score": 18,
-   "hits": [
-    "healthcare",
-    "health care"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "ef5f54c3ce18ac",
    "company": "ChannelEngine",
    "region": "NL",
@@ -23189,6 +23099,29 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "d778ed13736939",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Territory Manager Endovascular (London & South East)",
+   "location": "United Kingdom > Maidenhead : Remote",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom--Maidenhead--Remote/Territory-Manager-Endovascular--London---South-East-_31159811",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-11-09",
+   "posted_approx": false,
+   "first_seen": "2026-11-09",
+   "score": 18,
+   "hits": [
+    "healthcare",
+    "health care"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "bdbeecfcf4edd3",
@@ -23284,29 +23217,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "8d86b6d4803483",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Senior Product Manager – Integrations & Data Connectivity",
-   "location": "NLD - Alphen Aan Den Rijn",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Lead-Product-Manager---Integrations---Data-Connectivity_R0060068-1",
-   "posted": "15 Days Ago",
-   "posted_date": "2026-11-09",
-   "posted_approx": false,
-   "first_seen": "2026-11-09",
-   "score": 14,
-   "hits": [
-    "strategy",
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "ad0ace4f49544a",
@@ -23811,13 +23721,13 @@
    "stale": true
   },
   {
-   "id": "f6889ac8873bb7",
+   "id": "2a29e518e3abed",
    "company": "Databricks",
    "region": "UK",
    "title": "Senior Delivery Partner Manager, Services",
-   "location": "London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
-   "posted": "2026-11-06T10:16:57-05:00",
+   "location": "Paris, France / London, United Kingdom London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
+   "posted": "2026-11-06T10:18:37-05:00",
    "posted_date": "2026-11-06",
    "posted_approx": false,
    "first_seen": "2026-11-06",
@@ -23834,13 +23744,13 @@
    "baseline": false
   },
   {
-   "id": "2a29e518e3abed",
+   "id": "f6889ac8873bb7",
    "company": "Databricks",
    "region": "UK",
    "title": "Senior Delivery Partner Manager, Services",
-   "location": "Paris, France / London, United Kingdom London, United Kingdom",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
-   "posted": "2026-11-06T10:18:37-05:00",
+   "location": "London, United Kingdom London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
+   "posted": "2026-11-06T10:16:57-05:00",
    "posted_date": "2026-11-06",
    "posted_approx": false,
    "first_seen": "2026-11-06",
@@ -24460,29 +24370,6 @@
    "baseline": false
   },
   {
-   "id": "6dcb8e024b0231",
-   "company": "Workday",
-   "region": "UK",
-   "title": "Managing Partner - Platform EMEA",
-   "location": "2 Locations",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/France-Paris/Managing-Partner---Platform-EMEA_JR-0111108",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-11-05",
-   "posted_approx": false,
-   "first_seen": "2026-11-05",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "928eec2147a118",
    "company": "Siemens Healthineers Middle East",
    "region": "ME",
@@ -24504,6 +24391,30 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "6dcb8e024b0231",
+   "company": "Workday",
+   "region": "UK",
+   "title": "Managing Partner - Platform EMEA",
+   "location": "2 Locations",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/France-Paris/Managing-Partner---Platform-EMEA_JR-0111108",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-11-05",
+   "posted_approx": false,
+   "first_seen": "2026-11-05",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ffc2f496c1c780",
@@ -26136,26 +26047,6 @@
    "stale": true
   },
   {
-   "id": "d5a38fafb60ff1",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Senior CX/UX Researcher",
-   "location": "NLD - Alphen Aan Den Rijn",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-CX-UX-Researcher_R0060623",
-   "posted": "21 Days Ago",
-   "posted_date": "2026-11-03",
-   "posted_approx": false,
-   "first_seen": "2026-11-03",
-   "score": 5,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
    "id": "7e832eea92a8bc",
    "company": "Publicis",
    "region": "UK",
@@ -26322,7 +26213,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7924c3cba86725",
@@ -27249,13 +27141,13 @@
    "stale": true
   },
   {
-   "id": "59fae8d91c041a",
+   "id": "c73bfa79156dca",
    "company": "Intercom",
    "region": "UK",
    "title": "Senior Customer Education Manager, Live Programs",
-   "location": "London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
-   "posted": "2026-10-30T12:51:30-04:00",
+   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
+   "posted": "2026-10-30T12:51:32-04:00",
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
@@ -27270,13 +27162,13 @@
    "baseline": false
   },
   {
-   "id": "c73bfa79156dca",
+   "id": "59fae8d91c041a",
    "company": "Intercom",
    "region": "UK",
    "title": "Senior Customer Education Manager, Live Programs",
-   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
-   "posted": "2026-10-30T12:51:32-04:00",
+   "location": "London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
+   "posted": "2026-10-30T12:51:30-04:00",
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
@@ -27637,7 +27529,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4c3944b83d6267",
@@ -27740,7 +27633,7 @@
    "title": "Senior Product Manager, Data Platform",
    "location": "2 Locations",
    "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager--Data-Platform_R0059110",
-   "posted": "25 Days Ago",
+   "posted": "30+ Days Ago",
    "posted_date": "2026-10-29",
    "posted_approx": false,
    "first_seen": "2026-10-29",
@@ -27754,8 +27647,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "e709e6cda9fd59",
@@ -27954,7 +27846,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "263b2d980a93b5",
@@ -29796,7 +29689,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "37699849735b1e",
@@ -30025,7 +29919,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "2e8feb793df273",
@@ -30618,30 +30513,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "19d766985d12e5",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Lead Product Manager for PHA",
-   "location": "NLD - Alphen Aan Den Rijn",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Lead-Product-Manager-for-PHA_R0060713-2",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-20",
-   "posted_approx": false,
-   "first_seen": "2026-10-20",
-   "score": 16,
-   "hits": [
-    "strategy",
-    "implementation",
-    "product manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "71f1dc3a6ece4d",
@@ -31388,27 +31259,6 @@
    "baseline": false
   },
   {
-   "id": "34f5437aaa845b",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Territory Manager Radiofrequency Ablation (RF) - South West",
-   "location": "4 Locations",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Solihull--Remote/Territory-Manager-Radiofrequency-Ablation--RF----South-West_31158541",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-16",
-   "posted_approx": true,
-   "first_seen": "2026-10-16",
-   "score": 12,
-   "hits": [
-    "healthcare"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "923258a834678a",
    "company": "Adyen",
    "region": "NL",
@@ -31451,6 +31301,28 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "34f5437aaa845b",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Territory Manager Radiofrequency Ablation (RF) - South West",
+   "location": "4 Locations",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Solihull--Remote/Territory-Manager-Radiofrequency-Ablation--RF----South-West_31158541",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-16",
+   "posted_approx": true,
+   "first_seen": "2026-10-16",
+   "score": 12,
+   "hits": [
+    "healthcare"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "10956ca1661f42",
@@ -32211,8 +32083,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "b3dd434526d0b0",
@@ -32309,7 +32180,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "29cc44c7ef353b",
@@ -32506,7 +32378,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "44f1d56be8dc61",
@@ -32580,7 +32453,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "7db6b65466f168",
@@ -32944,7 +32818,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "2b485505800f33",
@@ -34019,7 +33894,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "670efcdbe70362",
@@ -34823,7 +34699,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "0019f78c7cf209",
@@ -35399,30 +35276,6 @@
    "baseline": true
   },
   {
-   "id": "a9098bdff48c96",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Senior Manager, Design Transfer",
-   "location": "United Kingdom - Witney",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Senior-Manager--Design-Transfer_31163944",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-10-06",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 23,
-   "hits": [
-    "healthcare",
-    "hospital",
-    "digital health",
-    "strategy"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "87f2cfdcc49736",
    "company": "Siemens Healthineers",
    "region": "UK",
@@ -35445,6 +35298,31 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "a9098bdff48c96",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Senior Manager, Design Transfer",
+   "location": "United Kingdom - Witney",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Senior-Manager--Design-Transfer_31163944",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-10-06",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 23,
+   "hits": [
+    "healthcare",
+    "hospital",
+    "digital health",
+    "strategy"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "e11d814e7e83f6",
@@ -35512,30 +35390,6 @@
     "strategy",
     "operations",
     "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true,
-   "stale": true
-  },
-  {
-   "id": "1582ceee8bca1b",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Integrated Operational Risk & Operations Subject Matter Expert (SME) | Enablon",
-   "location": "6 Locations",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Integrated-Operational-Risk---Operations-Subject-Matter-Expert--SME----Enablon_R0059922",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-28",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 23,
-   "hits": [
-    "operations",
-    "operational",
-    "consultant"
    ],
    "lang": null,
    "visa": null,
@@ -37912,28 +37766,6 @@
    "baseline": true
   },
   {
-   "id": "dea47daf287cbf",
-   "company": "Abbott UK",
-   "region": "UK",
-   "title": "Occupational Health Advisors (Pipeline for current and future openings in the UK)",
-   "location": "8 Locations",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Loughton--Remote/Occupational-Health-Advisors--Pipeline-for-current-and-future-openings-in-the-UK-_31078872",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-09-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 18,
-   "hits": [
-    "healthcare",
-    "health"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "d4fea8cc8f4c65",
    "company": "Siemens Healthineers",
    "region": "UK",
@@ -37955,6 +37787,29 @@
    "details": true,
    "lang_checked": true,
    "baseline": true
+  },
+  {
+   "id": "dea47daf287cbf",
+   "company": "Abbott UK",
+   "region": "UK",
+   "title": "Occupational Health Advisors (Pipeline for current and future openings in the UK)",
+   "location": "8 Locations",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Loughton--Remote/Occupational-Health-Advisors--Pipeline-for-current-and-future-openings-in-the-UK-_31078872",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-09-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 18,
+   "hits": [
+    "healthcare",
+    "health"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "ee4e98a90f85f6",
@@ -38280,29 +38135,6 @@
    "score": 17,
    "hits": [
     "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true,
-   "stale": true
-  },
-  {
-   "id": "9d5468c93017e3",
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "title": "Industry Solutions Technology Consultant – Safety & Risk SME | Enablon",
-   "location": "7 Locations",
-   "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Industry-Solutions-Technology-Consultant---Safety---Risk-SME---Enablon_R0059942-1",
-   "posted": "Yesterday",
-   "posted_date": "2026-09-28",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 17,
-   "hits": [
-    "operations",
-    "consultant"
    ],
    "lang": null,
    "visa": null,
@@ -38704,7 +38536,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "62c908d452ee33",
@@ -40228,7 +40061,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "544950350d700d",
@@ -41545,7 +41379,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "d4cf15ab1c30da",
@@ -43837,14 +43672,14 @@
    "baseline": false
   },
   {
-   "id": "81c39b525e545a",
+   "id": "e6a2d181965e1e",
    "company": "Intercom",
    "region": "UK",
    "title": "Staff AI Product Manager",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200",
-   "posted": "2025-11-20T08:26:34-05:00",
-   "posted_date": "2025-11-20",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7464291",
+   "posted": "2025-12-12T04:36:29-05:00",
+   "posted_date": "2025-12-12",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 20,
@@ -43861,14 +43696,14 @@
    "baseline": false
   },
   {
-   "id": "e6a2d181965e1e",
+   "id": "81c39b525e545a",
    "company": "Intercom",
    "region": "UK",
    "title": "Staff AI Product Manager",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7464291",
-   "posted": "2025-12-12T04:36:29-05:00",
-   "posted_date": "2025-12-12",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200",
+   "posted": "2025-11-20T08:26:34-05:00",
+   "posted_date": "2025-11-20",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 20,
@@ -45307,13 +45142,6 @@
    "alert": true
   },
   {
-   "company": "Zendesk",
-   "region": "UK",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
-   "kind": "feed_error",
-   "alert": false
-  },
-  {
    "company": "Darktrace",
    "region": "UK",
    "url": "https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal",
@@ -45352,6 +45180,13 @@
    "alert": false
   },
   {
+   "company": "Workday",
+   "region": "UK",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Bupa",
    "region": "UK",
    "url": "https://careers.bupa.co.uk/search-jobs",
@@ -45363,6 +45198,13 @@
    "company": "Philips UK",
    "region": "UK",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Abbott UK",
+   "region": "UK",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
    "kind": "feed_error",
    "alert": false
   },
@@ -45448,6 +45290,13 @@
    "alert": false
   },
   {
+   "company": "Parexel",
+   "region": "UK",
+   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Spire Healthcare",
    "region": "UK",
    "url": "https://www.spirehealthcare.com/careers/",
@@ -45461,6 +45310,13 @@
    "url": "https://careers.castoredc.com/vacancies/",
    "kind": "link",
    "note": "careers.castoredc.com/vacancies/",
+   "alert": false
+  },
+  {
+   "company": "Abbott NL",
+   "region": "NL",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
+   "kind": "feed_error",
    "alert": false
   },
   {
@@ -45583,13 +45439,6 @@
    "url": "https://www.topicus.nl/",
    "kind": "link",
    "note": "",
-   "alert": false
-  },
-  {
-   "company": "Wolters Kluwer",
-   "region": "NL",
-   "url": "https://wk.wd3.myworkdayjobs.com/External",
-   "kind": "feed_error",
    "alert": false
   },
   {
@@ -45796,6 +45645,17 @@
  "status": [
   {
    "companies": [
+    "Abbott UK",
+    "Abbott NL"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Accenture",
     "Accenture NL"
    ],
@@ -45982,6 +45842,16 @@
   },
   {
    "companies": [
+    "Parexel"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://parexel.wd1.myworkdayjobs.com/wday/cxs/parexel/Parexel_External_Careers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Philips UK",
     "Philips",
     "Philips Middle East"
@@ -46045,10 +45915,10 @@
   },
   {
    "companies": [
-    "Wolters Kluwer"
+    "Workday"
    ],
    "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/jobs",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -46062,27 +45932,6 @@
    "total": 0,
    "in_region": 0,
    "kept": 0
-  },
-  {
-   "companies": [
-    "Zendesk"
-   ],
-   "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs",
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Abbott UK",
-    "Abbott NL"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 105,
-   "in_region": 105,
-   "kept": 43
   },
   {
    "companies": [
@@ -46124,7 +45973,7 @@
    "error": null,
    "total": 671,
    "in_region": 671,
-   "kept": 254
+   "kept": 253
   },
   {
    "companies": [
@@ -46203,9 +46052,9 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 3,
-   "in_region": 3,
-   "kept": 1
+   "total": 4,
+   "in_region": 4,
+   "kept": 2
   },
   {
    "companies": [
@@ -46274,9 +46123,9 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 808,
-   "in_region": 808,
-   "kept": 58
+   "total": 807,
+   "in_region": 807,
+   "kept": 57
   },
   {
    "companies": [
@@ -46345,7 +46194,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 725,
+   "total": 720,
    "in_region": 89,
    "kept": 14
   },
@@ -46366,7 +46215,7 @@
    "source": "greenhouse",
    "error": null,
    "total": 182,
-   "in_region": 125,
+   "in_region": 126,
    "kept": 38
   },
   {
@@ -46408,8 +46257,8 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1408,
-   "in_region": 1408,
+   "total": 1405,
+   "in_region": 1405,
    "kept": 116
   },
   {
@@ -46529,9 +46378,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 166,
-   "in_region": 56,
-   "kept": 16
+   "total": 168,
+   "in_region": 58,
+   "kept": 17
   },
   {
    "companies": [
@@ -46620,8 +46469,8 @@
    ],
    "source": "pcsx",
    "error": null,
-   "total": 74,
-   "in_region": 71,
+   "total": 73,
+   "in_region": 70,
    "kept": 24
   },
   {
@@ -46640,8 +46489,8 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 39,
-   "in_region": 19,
+   "total": 38,
+   "in_region": 18,
    "kept": 9
   },
   {
@@ -46690,7 +46539,7 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 450,
+   "total": 453,
    "in_region": 7,
    "kept": 3
   },
@@ -46730,7 +46579,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 885,
+   "total": 877,
    "in_region": 48,
    "kept": 13
   },
@@ -46778,16 +46627,6 @@
   },
   {
    "companies": [
-    "Parexel"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 30,
-   "in_region": 30,
-   "kept": 16
-  },
-  {
-   "companies": [
     "Peppy Health"
    ],
    "source": "workable",
@@ -46832,8 +46671,8 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 66,
-   "in_region": 28,
+   "total": 67,
+   "in_region": 29,
    "kept": 8
   },
   {
@@ -46956,7 +46795,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 725,
+   "total": 724,
    "in_region": 56,
    "kept": 15
   },
@@ -47093,13 +46932,13 @@
   },
   {
    "companies": [
-    "Workday"
+    "Wolters Kluwer"
    ],
    "source": "workday",
    "error": null,
-   "total": 18,
-   "in_region": 18,
-   "kept": 5
+   "total": 30,
+   "in_region": 30,
+   "kept": 9
   },
   {
    "companies": [
@@ -47123,6 +46962,16 @@
   },
   {
    "companies": [
+    "Zendesk"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 17,
+   "in_region": 17,
+   "kept": 2
+  },
+  {
+   "companies": [
     "ZorgDomein"
    ],
    "source": "recruitee",
@@ -47135,8 +46984,8 @@
  "counts": {
   "companies": 215,
   "feeds": 126,
-  "jobs": 1963,
-  "new_today": 23,
+  "jobs": 1953,
+  "new_today": 7,
   "pages": 5
  },
  "coverage": {
