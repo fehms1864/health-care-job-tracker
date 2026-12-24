@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-23T19:18:25+00:00",
+  "checked": "2026-12-24T12:34:12+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -35,30 +35,33 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "91d924473a6dd6ec1403016f53a9befd42695642",
+  "hash": "7c889a6d4fbe63e8c2d794b5a57a09e8a04a1f87",
   "postings": {
+   "https://wise.jobs/job/channel-sales-manager-apac-in-singapore-jid-4375": "Channel Sales Manager - APAC",
+   "https://wise.jobs/job/head-of-analytics-apac-aml-and-risk-in-hyderabad-jid-4502": "Head of Analytics - APAC AML & Risk",
+   "https://wise.jobs/job/fincrime-operations-team-lead-pep-in-kuala-lumpur-jid-4554": "FinCrime Operations Team Lead - PEP",
+   "https://wise.jobs/job/treasury-operations-specialist-in-singapore-jid-3724": "Treasury Operations Specialist",
+   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager",
+   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager",
+   "https://wise.jobs/job/wise-platform-enterprise-specialist-in-sao-paulo-jid-4594": "Wise Platform Enterprise Specialist",
    "https://wise.jobs/job/senior-software-engineer-machine-learning-platform-in-london-jid-4688": "Senior Software Engineer - Machine Learning Platform",
    "https://wise.jobs/job/fp-and-a-analyst-in-hyderabad-jid-4263": "FP&A Analyst",
    "https://wise.jobs/job/group-design-lead-spend-in-singapore-jid-2664": "Group Design Lead - Spend",
    "https://wise.jobs/job/senior-fp-and-a-manager-in-hyderabad-jid-4687": "Senior FP&A Manager",
-   "https://wise.jobs/job/senior-product-manager-apac-expansion-in-singapore-jid-4686": "Senior Product Manager - APAC Expansion",
-   "https://wise.jobs/job/country-regulatory-compliance-manager-in-hyderabad-jid-2963": "Country Regulatory Compliance Manager",
-   "https://wise.jobs/job/compliance-officer-ifsca-in-hyderabad-jid-4685": "Compliance Officer - IFSCA",
-   "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo",
-   "https://wise.jobs/job/financial-crime-reporting-specialist-in-tallinn-jid-4684": "Financial Crime Reporting Specialist",
-   "https://wise.jobs/job/sales-associate-coordinator-french-speaker-in-london-jid-4579": "Sales Associate / Coordinator - French speaker",
-   "https://wise.jobs/job/treasury-operations-senior-team-lead-in-tallinn-jid-4644": "Treasury Operations Senior Team Lead"
+   "https://wise.jobs/job/senior-product-manager-apac-expansion-in-singapore-jid-4686": "Senior Product Manager - APAC Expansion"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-23T19:18:25+00:00",
+  "checked": "2026-12-24T12:34:12+00:00",
   "error": null,
-  "changed_on": "2026-12-23",
+  "changed_on": "2026-12-24",
   "new_links": {
-   "https://wise.jobs/job/group-design-lead-spend-in-singapore-jid-2664": "Group Design Lead - Spend",
-   "https://wise.jobs/job/senior-product-manager-apac-expansion-in-singapore-jid-4686": "Senior Product Manager - APAC Expansion"
+   "https://wise.jobs/job/fincrime-operations-team-lead-pep-in-kuala-lumpur-jid-4554": "FinCrime Operations Team Lead - PEP",
+   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager",
+   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager",
+   "https://wise.jobs/job/wise-platform-enterprise-specialist-in-sao-paulo-jid-4594": "Wise Platform Enterprise Specialist"
   },
-  "new_on": "2026-12-23"
+  "new_on": "2026-12-24"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -83,7 +86,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-23T19:18:25+00:00",
+  "checked": "2026-12-24T12:34:12+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -100,7 +103,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-23T19:18:25+00:00",
+  "checked": "2026-12-24T12:34:12+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -109,29 +112,35 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "0adc77642fa09b2eb9a58b9dcc07733c2456bfbd",
+  "hash": "d2f277b710e643be9aa270b231356ea3d929cdc3",
   "postings": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-cardiology-1100085225/": "Registrar – Cardiology",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077905/": "Registrar OB/GYN",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077950/": "Registrar OB/GYN",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-1100094001/": "Medical Specialist - Physiotherapy",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-claims-operations-pipeline-1100092663/": "Manager - Medical Claims Operations (Pipeline)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-1100093902/": "Nurse Supervisor",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-performance-analysis-reporting-1100093891/": "Coop – Performance Analysis & Reporting",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-1100093792/": "Assistant Consultant - Internal Medicine",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-family-medicine-1100094076/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094059/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094058/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094056/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094050/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094037/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094035/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-cardiology-1100085225/": "Registrar – Cardiology"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-23T19:18:25+00:00",
+  "checked": "2026-12-24T12:34:12+00:00",
   "error": null,
-  "changed_on": "2026-12-23",
+  "changed_on": "2026-12-24",
   "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077905/": "Registrar OB/GYN",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/registrar-ob-gyn-1100077950/": "Registrar OB/GYN",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/medical-specialist-physiotherapy-1100094001/": "Medical Specialist - Physiotherapy"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-family-medicine-1100094076/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094059/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094058/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094056/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094050/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094037/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094035/": "View Job Details"
   },
-  "new_on": "2026-12-23"
+  "new_on": "2026-12-24"
  }
 }
