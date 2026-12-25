@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:20:27+00:00",
+ "generated_at": "2026-12-25T19:01:19+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -158,6 +158,48 @@
   "IQVIA Middle East & Africa": "{\"site\": \"IQVIA\", \"tenant\": \"iqvia\", \"type\": \"workday\", \"wd\": \"wd1\"}"
  },
  "jobs": [
+  {
+   "id": "86534d7f179ff0",
+   "company": "Parexel",
+   "region": "UK",
+   "title": "Proposals and Contracts Manager - Clinical Research",
+   "location": "United Kingdom-London-Gridiron-Remote",
+   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Proposals-and-Contracts-Manager---Clinical-Research_R0000049010",
+   "posted": "Yesterday",
+   "posted_date": "2026-12-24",
+   "posted_approx": false,
+   "first_seen": "2026-12-25",
+   "score": 13,
+   "hits": [
+    "clinical"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "c9a662e9b6c3ea",
+   "company": "Parexel",
+   "region": "UK",
+   "title": "Proposals and Contracts Manager - Clinical Research",
+   "location": "4 Locations",
+   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/Serbia-Remote/Proposals-and-Contracts-Manager---Clinical-Research_R0000048303",
+   "posted": "Yesterday",
+   "posted_date": "2026-12-24",
+   "posted_approx": false,
+   "first_seen": "2026-12-25",
+   "score": 13,
+   "hits": [
+    "clinical"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false
+  },
   {
    "id": "ea541d51f8ed48",
    "company": "Amazon / AWS (UK)",
@@ -560,7 +602,7 @@
    "title": "Senior Clinical Research Associate (Oncology) - UK - FSP",
    "location": "United Kingdom-London-Gridiron-Remote",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Senior-Clinical-Research-Associate--Oncology----UK---FSP_R0000048987",
-   "posted": "2 Days Ago",
+   "posted": "3 Days Ago",
    "posted_date": "2026-12-22",
    "posted_approx": false,
    "first_seen": "2026-12-24",
@@ -570,10 +612,9 @@
    ],
    "lang": null,
    "visa": null,
-   "details": false,
+   "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "8b61b7a3a5e25a",
@@ -582,7 +623,7 @@
    "title": "Regulatory Affairs Consultant - CMC bio/vax",
    "location": "United Kingdom-London-Gridiron-Remote",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Regulatory-Affairs-Consultant---CMC-bio-vax_R0000047738",
-   "posted": "7 Days Ago",
+   "posted": "8 Days Ago",
    "posted_date": "2026-12-17",
    "posted_approx": false,
    "first_seen": "2026-12-24",
@@ -592,10 +633,9 @@
    ],
    "lang": null,
    "visa": null,
-   "details": false,
+   "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "520055a3b6672b",
@@ -604,7 +644,7 @@
    "title": "Research Collaboration Project Manager - FSP",
    "location": "2 Locations",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/Hungary-Remote/Research-Collaboration-Project-Manager---FSP_R0000048830",
-   "posted": "8 Days Ago",
+   "posted": "9 Days Ago",
    "posted_date": "2026-12-16",
    "posted_approx": false,
    "first_seen": "2026-12-24",
@@ -614,10 +654,9 @@
    ],
    "lang": null,
    "visa": null,
-   "details": false,
+   "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "dc7da014e8f98d",
@@ -692,7 +731,7 @@
    "title": "Site Care Partner (Lead CRA) - UK (Home-based) - FSP",
    "location": "United Kingdom-London-Gridiron-Remote",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Site-Care-Partner--Lead-CRA----UK--Home-based----FSP_R0000048875",
-   "posted": "7 Days Ago",
+   "posted": "8 Days Ago",
    "posted_date": "2026-12-17",
    "posted_approx": false,
    "first_seen": "2026-12-24",
@@ -700,10 +739,28 @@
    "hits": [],
    "lang": null,
    "visa": null,
-   "details": false,
+   "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
+  },
+  {
+   "id": "e8c93fdd2af09c",
+   "company": "Parexel",
+   "region": "UK",
+   "title": "Principal Feasibility and Recruitment Specialist - UK or South Africa (Home-based) - FSP",
+   "location": "2 Locations",
+   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Principal-Feasibility-and-Recruitment-Specialist---South-Africa--Home-based----FSP_R0000048571-1",
+   "posted": "3 Days Ago",
+   "posted_date": "2026-12-22",
+   "posted_approx": false,
+   "first_seen": "2026-12-24",
+   "score": 5,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
   },
   {
    "id": "1e0b04ff509b67",
@@ -714,26 +771,6 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Netherlands---Zwolle/Specialist-Cybersecurity--Abbott-Nutrition---Zwolle_31167346",
    "posted": "3 Days Ago",
    "posted_date": "2026-12-21",
-   "posted_approx": false,
-   "first_seen": "2026-12-24",
-   "score": 5,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": false,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
-  },
-  {
-   "id": "e8c93fdd2af09c",
-   "company": "Parexel",
-   "region": "UK",
-   "title": "Principal Feasibility and Recruitment Specialist - UK or South Africa (Home-based) - FSP",
-   "location": "2 Locations",
-   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Principal-Feasibility-and-Recruitment-Specialist---South-Africa--Home-based----FSP_R0000048571-1",
-   "posted": "2 Days Ago",
-   "posted_date": "2026-12-22",
    "posted_approx": false,
    "first_seen": "2026-12-24",
    "score": 5,
@@ -2284,25 +2321,6 @@
    "posted_approx": true,
    "first_seen": "2026-12-20",
    "score": 2,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "bdf36269dce32b",
-   "company": "Miro",
-   "region": "UK",
-   "title": "Test job",
-   "location": "London / United Kingdom",
-   "url": "https://jobs.ashbyhq.com/miro/0188f184-1376-4565-8dd5-6fffefc5984d",
-   "posted": "2026-12-20T04:32:23.981+00:00",
-   "posted_date": "2026-12-20",
-   "posted_approx": false,
-   "first_seen": "2026-12-20",
-   "score": 0,
    "hits": [],
    "lang": null,
    "visa": null,
@@ -4584,7 +4602,7 @@
    "title": "Clinical Writer - Regulatory Affairs Consultant - Homebased",
    "location": "6 Locations",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/Romania-Remote/Regulatory-Affairs-Consultant--Clinical-Writing-_R0000048457",
-   "posted": "Yesterday",
+   "posted": "2 Days Ago",
    "posted_date": "2026-12-12",
    "posted_approx": false,
    "first_seen": "2026-12-16",
@@ -4599,8 +4617,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "7ef286d29c89ca",
@@ -4632,7 +4649,7 @@
    "title": "Senior Clinical Research Associate - FSP",
    "location": "United Kingdom-London-Gridiron-Remote",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Senior-Clinical-Research-Associate---FSP_R0000048421",
-   "posted": "20 Days Ago",
+   "posted": "21 Days Ago",
    "posted_date": "2026-12-04",
    "posted_approx": false,
    "first_seen": "2026-12-16",
@@ -4647,8 +4664,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "7b46382cf4608c",
@@ -4744,8 +4760,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "ad5cb1b4eeaa07",
@@ -4754,7 +4769,7 @@
    "title": "Clinical Study Administrator/Senior Clinical Study Administrator - Hybrid (Luton) - FSP",
    "location": "United Kingdom-London-Gridiron-Remote",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Clinical-Study-Administrator-Senior-Clinical-Study-Administrator---Hybrid--Luton----FSP_R0000048413",
-   "posted": "22 Days Ago",
+   "posted": "23 Days Ago",
    "posted_date": "2026-12-02",
    "posted_approx": false,
    "first_seen": "2026-12-16",
@@ -4769,8 +4784,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "634b00f36f19e5",
@@ -4896,7 +4910,7 @@
    "title": "Site and Monitoring Health Lead/Lead CRA - FSP - Remote",
    "location": "United Kingdom-London-Gridiron-Remote",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/United-Kingdom-London-Gridiron-Remote/Site-and-Monitoring-Health-Lead-Lead-CRA---FSP---Remote_R0000048419",
-   "posted": "21 Days Ago",
+   "posted": "22 Days Ago",
    "posted_date": "2026-12-03",
    "posted_approx": false,
    "first_seen": "2026-12-16",
@@ -4911,8 +4925,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "223df26b3cba31",
@@ -8875,13 +8888,13 @@
    "baseline": false
   },
   {
-   "id": "a42e41351859ea",
+   "id": "c37f35d89ddc3d",
    "company": "GoCardless",
    "region": "UK",
    "title": "Data Protection Officer (12 month FTC)",
-   "location": "London, UK / Leeds",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473336",
-   "posted": "2026-12-11T05:52:14-05:00",
+   "location": "Leeds, UK",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8385979",
+   "posted": "2026-12-11T05:52:12-05:00",
    "posted_date": "2026-12-11",
    "posted_approx": false,
    "first_seen": "2026-12-11",
@@ -8896,13 +8909,13 @@
    "baseline": false
   },
   {
-   "id": "c37f35d89ddc3d",
+   "id": "a42e41351859ea",
    "company": "GoCardless",
    "region": "UK",
    "title": "Data Protection Officer (12 month FTC)",
-   "location": "Leeds, UK",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8385979",
-   "posted": "2026-12-11T05:52:12-05:00",
+   "location": "London, UK / Leeds",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473336",
+   "posted": "2026-12-11T05:52:14-05:00",
    "posted_date": "2026-12-11",
    "posted_approx": false,
    "first_seen": "2026-12-11",
@@ -26154,8 +26167,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "7924c3cba86725",
@@ -27788,8 +27800,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "263b2d980a93b5",
@@ -32124,8 +32135,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true,
-   "stale": true
+   "baseline": true
   },
   {
    "id": "29cc44c7ef353b",
@@ -32322,8 +32332,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true,
-   "stale": true
+   "baseline": true
   },
   {
    "id": "44f1d56be8dc61",
@@ -32397,8 +32406,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true,
-   "stale": true
+   "baseline": true
   },
   {
    "id": "7db6b65466f168",
@@ -33838,8 +33846,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true,
-   "stale": true
+   "baseline": true
   },
   {
    "id": "670efcdbe70362",
@@ -44586,13 +44593,13 @@
    "baseline": false
   },
   {
-   "id": "ceeaa0cf8c6de2",
+   "id": "5436cb72ceda73",
    "company": "Datadog",
    "region": "UK",
    "title": "Senior Partner Manager - Channels (Security)",
-   "location": "Sydney, Australia / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
-   "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
-   "posted": "2026-09-04T06:56:39-04:00",
+   "location": "Singapore, Singapore / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
+   "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
+   "posted": "2026-09-04T06:56:37-04:00",
    "posted_date": "2026-09-04",
    "posted_approx": false,
    "first_seen": "2026-09-27",
@@ -44605,13 +44612,13 @@
    "baseline": false
   },
   {
-   "id": "5436cb72ceda73",
+   "id": "ceeaa0cf8c6de2",
    "company": "Datadog",
    "region": "UK",
    "title": "Senior Partner Manager - Channels (Security)",
-   "location": "Singapore, Singapore / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
-   "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
-   "posted": "2026-09-04T06:56:37-04:00",
+   "location": "Sydney, Australia / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
+   "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
+   "posted": "2026-09-04T06:56:39-04:00",
    "posted_date": "2026-09-04",
    "posted_approx": false,
    "first_seen": "2026-09-27",
@@ -45359,13 +45366,6 @@
    "alert": false
   },
   {
-   "company": "Parexel",
-   "region": "UK",
-   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers",
-   "kind": "feed_error",
-   "alert": false
-  },
-  {
    "company": "Spire Healthcare",
    "region": "UK",
    "url": "https://www.spirehealthcare.com/careers/",
@@ -45603,6 +45603,13 @@
    "alert": false
   },
   {
+   "company": "Ferring Middle East",
+   "region": "ME",
+   "url": "https://ferring.wd3.myworkdayjobs.com/Ferring",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Okadoc",
    "region": "ME",
    "url": "https://apply.workable.com/okadoc/",
@@ -45663,18 +45670,6 @@
    "kind": "link",
    "note": "",
    "alert": true
-  },
-  {
-   "company": "Bupa Arabia",
-   "region": "ME",
-   "url": "https://careers.bupa.com.sa/en/saudi-arabia/jobs/",
-   "kind": "page",
-   "readable": true,
-   "changed_on": "2026-12-25",
-   "new_links": [],
-   "new_on": "2026-12-24",
-   "error": null,
-   "alert": false
   },
   {
    "company": "Daman",
@@ -45819,6 +45814,16 @@
    ],
    "source": "workable",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/doctify/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Ferring Middle East"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -46034,16 +46039,6 @@
    ],
    "source": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://organon.wd5.myworkdayjobs.com/wday/cxs/organon/SearchJobs/jobs",
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Parexel"
-   ],
-   "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://parexel.wd1.myworkdayjobs.com/wday/cxs/parexel/Parexel_External_Careers/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -46340,10 +46335,10 @@
    ],
    "source": "page",
    "error": null,
-   "total": 0,
-   "in_region": 0,
+   "total": 10,
+   "in_region": 10,
    "kept": 0,
-   "method": null
+   "method": "structured data on job pages"
   },
   {
    "companies": [
@@ -46465,8 +46460,8 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1394,
-   "in_region": 1394,
+   "total": 1393,
+   "in_region": 1393,
    "kept": 112
   },
   {
@@ -46498,16 +46493,6 @@
    "total": 103,
    "in_region": 94,
    "kept": 19
-  },
-  {
-   "companies": [
-    "Ferring Middle East"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 1,
-   "in_region": 1,
-   "kept": 0
   },
   {
    "companies": [
@@ -46657,9 +46642,9 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 11,
-   "in_region": 1,
-   "kept": 1
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
   },
   {
    "companies": [
@@ -46717,7 +46702,7 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 450,
+   "total": 452,
    "in_region": 7,
    "kept": 3
   },
@@ -46772,6 +46757,16 @@
    "total": 315,
    "in_region": 43,
    "kept": 11
+  },
+  {
+   "companies": [
+    "Parexel"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 32,
+   "in_region": 32,
+   "kept": 18
   },
   {
    "companies": [
@@ -47072,14 +47067,14 @@
  "counts": {
   "companies": 215,
   "feeds": 126,
-  "jobs": 1949,
-  "new_today": 1,
+  "jobs": 1950,
+  "new_today": 2,
   "pages": 5
  },
  "coverage": {
   "feed": 148,
-  "careers_page": 4,
-  "page_watch": 1,
+  "careers_page": 5,
+  "page_watch": 0,
   "by_hand": 62
  }
 }
