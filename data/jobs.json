@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:15:22+00:00",
+ "generated_at": "2026-12-25T12:20:27+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -159,6 +159,25 @@
  },
  "jobs": [
   {
+   "id": "ea541d51f8ed48",
+   "company": "Amazon / AWS (UK)",
+   "region": "UK",
+   "title": "Technical Customer Support Associate (Spanish), Ring",
+   "location": "GBR",
+   "url": "https://www.amazon.jobs/en/jobs/10637596/technical-customer-support-associate-spanish-ring",
+   "posted": "December 25, 2026",
+   "posted_date": "2026-12-25",
+   "posted_approx": true,
+   "first_seen": "2026-12-25",
+   "score": 7,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "23a58812718446",
    "company": "Costello Medical",
    "region": "UK",
@@ -180,7 +199,8 @@
    "visa": "yes",
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8cbf976b20582c",
@@ -228,7 +248,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7f11e1f155364d",
@@ -415,7 +436,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e936b197510b28",
@@ -616,7 +638,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "632af527cf8fcb",
@@ -659,7 +682,8 @@
    "visa": null,
    "details": false,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "0d0fb8acf92990",
@@ -1500,7 +1524,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "cc96a9c3c7a9d0",
@@ -2341,7 +2366,7 @@
    "title": "Principal Technical Instructor",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732",
-   "posted": "5 Days Ago",
+   "posted": "6 Days Ago",
    "posted_date": "2026-12-19",
    "posted_approx": false,
    "first_seen": "2026-12-19",
@@ -4051,7 +4076,7 @@
    "title": "Forward Deployed Process Consultant - Regrello",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Forward-Deployed-Consultant---Senior-Consultant--Value-Acceleration-_JR362407",
-   "posted": "7 Days Ago",
+   "posted": "8 Days Ago",
    "posted_date": "2026-12-17",
    "posted_approx": false,
    "first_seen": "2026-12-17",
@@ -4327,7 +4352,7 @@
    "title": "Senior/Principal Value Strategist, Agentic AI",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Consumption-Value-Senior-Manager--AI---API-Solutions_JR369240",
-   "posted": "7 Days Ago",
+   "posted": "8 Days Ago",
    "posted_date": "2026-12-17",
    "posted_approx": false,
    "first_seen": "2026-12-17",
@@ -5534,28 +5559,6 @@
    "baseline": false
   },
   {
-   "id": "3754e86914258e",
-   "company": "Starling Bank",
-   "region": "UK",
-   "title": "Information Security Lead - Assurance",
-   "location": "London, England, United Kingdom",
-   "url": "https://apply.workable.com/starling-bank/j/D785A20013/",
-   "posted": "2026-12-15T00:00:00.000Z",
-   "posted_date": "2026-12-15",
-   "posted_approx": false,
-   "first_seen": "2026-12-16",
-   "score": 11,
-   "hits": [
-    "strategy",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "3cd154d91dd2e0",
    "company": "Stripe",
    "region": "UK",
@@ -5576,6 +5579,29 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "3754e86914258e",
+   "company": "Starling Bank",
+   "region": "UK",
+   "title": "Information Security Lead - Assurance",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/starling-bank/j/D785A20013/",
+   "posted": "2026-12-15T00:00:00.000Z",
+   "posted_date": "2026-12-15",
+   "posted_approx": false,
+   "first_seen": "2026-12-16",
+   "score": 11,
+   "hits": [
+    "strategy",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ec70114609bb93",
@@ -8514,28 +8540,6 @@
    "baseline": false
   },
   {
-   "id": "351c07f12e090c",
-   "company": "Costello Medical",
-   "region": "UK",
-   "title": "Graphic, Motion & Digital Designers - Expression of Interest",
-   "location": "London, England, United Kingdom / Cambridge, England, United Kingdom / Bristol, England, United Kingdom / Manchester, England, United Kingdom / Edinburgh, Scotl",
-   "url": "https://apply.workable.com/costello-medical/j/FE141C3C52/",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "posted_date": "2026-12-11",
-   "posted_approx": false,
-   "first_seen": "2026-12-11",
-   "score": 17,
-   "hits": [
-    "healthcare",
-    "patient"
-   ],
-   "lang": null,
-   "visa": "no",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "52afe3c559999b",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -8582,6 +8586,29 @@
    "baseline": false
   },
   {
+   "id": "351c07f12e090c",
+   "company": "Costello Medical",
+   "region": "UK",
+   "title": "Graphic, Motion & Digital Designers - Expression of Interest",
+   "location": "London, England, United Kingdom / Cambridge, England, United Kingdom / Bristol, England, United Kingdom / Manchester, England, United Kingdom / Edinburgh, Scotl",
+   "url": "https://apply.workable.com/costello-medical/j/FE141C3C52/",
+   "posted": "2026-12-11T00:00:00.000Z",
+   "posted_date": "2026-12-11",
+   "posted_approx": false,
+   "first_seen": "2026-12-11",
+   "score": 17,
+   "hits": [
+    "healthcare",
+    "patient"
+   ],
+   "lang": null,
+   "visa": "no",
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
    "id": "8fdf79413600ec",
    "company": "Starling Bank",
    "region": "UK",
@@ -8601,7 +8628,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "dea38e3fbe8386",
@@ -8690,7 +8718,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "4e4254a848bf1c",
@@ -9644,7 +9673,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "2c208f67d85b60",
@@ -10417,30 +10447,6 @@
    "baseline": false
   },
   {
-   "id": "fc84a6917555e1",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Project Leader/Principal-Technology, Media & Telecoms (TMT)",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/69321/Project-Leader-Principal-Technology-Media-Telecoms-TMT",
-   "posted": "2026-12-08T00:00:00.000+0000",
-   "posted_date": "2026-12-08",
-   "posted_approx": false,
-   "first_seen": "2026-12-08",
-   "score": 20,
-   "hits": [
-    "mental health",
-    "strategy",
-    "operations",
-    "consultant"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "c977b346db11d1",
    "company": "BCG",
    "region": "UK",
@@ -10471,6 +10477,30 @@
    "title": "LAB Teaming Senior Manager",
    "location": "London, United Kingdom",
    "url": "https://careers.bcg.com/global/en/job/70244/LAB-Teaming-Senior-Manager",
+   "posted": "2026-12-08T00:00:00.000+0000",
+   "posted_date": "2026-12-08",
+   "posted_approx": false,
+   "first_seen": "2026-12-08",
+   "score": 20,
+   "hits": [
+    "mental health",
+    "strategy",
+    "operations",
+    "consultant"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "fc84a6917555e1",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Project Leader/Principal-Technology, Media & Telecoms (TMT)",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/69321/Project-Leader-Principal-Technology-Media-Telecoms-TMT",
    "posted": "2026-12-08T00:00:00.000+0000",
    "posted_date": "2026-12-08",
    "posted_approx": false,
@@ -10647,13 +10677,13 @@
    "baseline": false
   },
   {
-   "id": "a311788656df7b",
+   "id": "9e703451af390c",
    "company": "Stripe",
    "region": "UK",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "Dublin / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
-   "posted": "2026-11-20T14:53:56-05:00",
+   "location": "London / United Kingdom Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
+   "posted": "2026-11-20T14:52:23-05:00",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -10669,13 +10699,13 @@
    "baseline": false
   },
   {
-   "id": "9e703451af390c",
+   "id": "a311788656df7b",
    "company": "Stripe",
    "region": "UK",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "London / United Kingdom Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
-   "posted": "2026-11-20T14:52:23-05:00",
+   "location": "Dublin / United Kingdom Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+   "posted": "2026-11-20T14:53:56-05:00",
    "posted_date": "2026-11-20",
    "posted_approx": false,
    "first_seen": "2026-12-08",
@@ -11508,7 +11538,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8db16256e7252a",
@@ -11896,7 +11927,8 @@
    "visa": "no",
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "06af8f2ef13a11",
@@ -13778,7 +13810,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a4f244b4886d9f",
@@ -14212,30 +14245,6 @@
    "baseline": false
   },
   {
-   "id": "82a608afee1c2e",
-   "company": "BCG",
-   "region": "UK",
-   "title": "LAB Employee Engagement Senior Manager",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/67472/LAB-Employee-Engagement-Senior-Manager",
-   "posted": "2026-11-26T00:00:00.000+0000",
-   "posted_date": "2026-11-26",
-   "posted_approx": false,
-   "first_seen": "2026-11-26",
-   "score": 20,
-   "hits": [
-    "mental health",
-    "strategy",
-    "operations",
-    "consultant"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "4e60dd29808780",
    "company": "BCG",
    "region": "UK",
@@ -14252,6 +14261,30 @@
     "operations",
     "consulting",
     "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "82a608afee1c2e",
+   "company": "BCG",
+   "region": "UK",
+   "title": "LAB Employee Engagement Senior Manager",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/67472/LAB-Employee-Engagement-Senior-Manager",
+   "posted": "2026-11-26T00:00:00.000+0000",
+   "posted_date": "2026-11-26",
+   "posted_approx": false,
+   "first_seen": "2026-11-26",
+   "score": 20,
+   "hits": [
+    "mental health",
+    "strategy",
+    "operations",
+    "consultant"
    ],
    "lang": null,
    "visa": null,
@@ -16567,29 +16600,6 @@
    "baseline": false
   },
   {
-   "id": "60fa7c5e8db51e",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "EY-Parthenon - Strategy and Execution-Commercial Due Diligence-Senior Associate-Consultant",
-   "location": "Boston EY, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Commercial-Due-Diligence-Senior-Associate-Consultant-MA-02116/1437212333/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 32,
-   "hits": [
-    "strategy",
-    "consultant",
-    "consulting"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "6f0ac592f9cdfb",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -16606,6 +16616,29 @@
     "consulting",
     "implementation",
     "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "60fa7c5e8db51e",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "EY-Parthenon - Strategy and Execution-Commercial Due Diligence-Senior Associate-Consultant",
+   "location": "Boston EY, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Boston-EY-Parthenon-Strategy-and-Execution-Commercial-Due-Diligence-Senior-Associate-Consultant-MA-02116/1437212333/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 32,
+   "hits": [
+    "strategy",
+    "consultant",
+    "consulting"
    ],
    "lang": null,
    "visa": null,
@@ -18230,7 +18263,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "bf679024c8fb93",
@@ -18412,12 +18446,12 @@
    "baseline": false
   },
   {
-   "id": "6cb70d03c65b5d",
+   "id": "35e2d82aae2deb",
    "company": "BCG",
    "region": "UK",
-   "title": "BCG X People Experience and Programs Senior Specialist",
-   "location": "Lisbon, Portugal / London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/64106/BCG-X-People-Experience-and-Programs-Senior-Specialist",
+   "title": "Global Practice Area Manager - Climate & Sustainability (Temporary)",
+   "location": "London, United Kingdom / Lisbon, Portugal",
+   "url": "https://careers.bcg.com/global/en/job/64437/Global-Practice-Area-Manager-Climate-Sustainability-Temporary",
    "posted": "2026-11-17T00:00:00.000+0000",
    "posted_date": "2026-11-17",
    "posted_approx": false,
@@ -18436,12 +18470,12 @@
    "baseline": false
   },
   {
-   "id": "35e2d82aae2deb",
+   "id": "6cb70d03c65b5d",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Practice Area Manager - Climate & Sustainability (Temporary)",
-   "location": "London, United Kingdom / Lisbon, Portugal",
-   "url": "https://careers.bcg.com/global/en/job/64437/Global-Practice-Area-Manager-Climate-Sustainability-Temporary",
+   "title": "BCG X People Experience and Programs Senior Specialist",
+   "location": "Lisbon, Portugal / London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/64106/BCG-X-People-Experience-and-Programs-Senior-Specialist",
    "posted": "2026-11-17T00:00:00.000+0000",
    "posted_date": "2026-11-17",
    "posted_approx": false,
@@ -18501,7 +18535,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "f3ef28ae3ac789",
@@ -18558,7 +18593,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "93f25cecbffbdb",
@@ -18577,7 +18613,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "b7a642af28e002",
@@ -21820,7 +21857,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "58b7eed4a9be6b",
@@ -21843,7 +21881,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "137f6192ef8bcc",
@@ -23860,30 +23899,6 @@
    "stale": true
   },
   {
-   "id": "f560792171e10e",
-   "company": "Amazon / AWS (UK)",
-   "region": "UK",
-   "title": "Partner Migration Program Lead, EMEA Partner Migrations",
-   "location": "London, England, GBR",
-   "url": "https://www.amazon.jobs/en/jobs/10597632/partner-migration-program-lead-emea-partner-migrations",
-   "posted": "November  6, 2026",
-   "posted_date": "2026-11-06",
-   "posted_approx": true,
-   "first_seen": "2026-11-06",
-   "score": 14,
-   "hits": [
-    "operations",
-    "consulting",
-    "implementation",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "1b8d0a047297a5",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -24127,7 +24142,8 @@
    "visa": "yes",
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "269b21e98af0ed",
@@ -25775,7 +25791,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7f74c9ce2ef044",
@@ -26065,82 +26082,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "159ed5551dd02c",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
-   "posted": null,
-   "posted_date": "2026-11-03",
-   "posted_approx": true,
-   "first_seen": "2026-11-03",
-   "score": 1,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "3148b3e3642ae5",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
-   "posted": null,
-   "posted_date": "2026-11-03",
-   "posted_approx": true,
-   "first_seen": "2026-11-03",
-   "score": 1,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "ac3287d98c9bff",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-London-SE1-2AF/1446348333/",
-   "posted": null,
-   "posted_date": "2026-11-03",
-   "posted_approx": true,
-   "first_seen": "2026-11-03",
-   "score": 1,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "63b6fd32a53367",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London/Regions",
-   "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-LondonRegions-SE1-2AF/1446348233/",
-   "posted": null,
-   "posted_date": "2026-11-03",
-   "posted_approx": true,
-   "first_seen": "2026-11-03",
-   "score": 1,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "506dee4f430f45",
@@ -27647,7 +27588,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e709e6cda9fd59",
@@ -31172,27 +31114,6 @@
    "baseline": false
   },
   {
-   "id": "fbf0ae74279bc6",
-   "company": "Costello Medical",
-   "region": "UK",
-   "title": "Senior IT Specialist",
-   "location": "Cambridge, England, United Kingdom",
-   "url": "https://apply.workable.com/costello-medical/j/ABC5F53AAC/",
-   "posted": "2026-10-16T00:00:00.000Z",
-   "posted_date": "2026-10-16",
-   "posted_approx": false,
-   "first_seen": "2026-10-16",
-   "score": 14,
-   "hits": [
-    "operations"
-   ],
-   "lang": null,
-   "visa": "no",
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "4d22ab48511999",
    "company": "Amazon / AWS (UK)",
    "region": "UK",
@@ -31213,6 +31134,28 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "fbf0ae74279bc6",
+   "company": "Costello Medical",
+   "region": "UK",
+   "title": "Senior IT Specialist",
+   "location": "Cambridge, England, United Kingdom",
+   "url": "https://apply.workable.com/costello-medical/j/ABC5F53AAC/",
+   "posted": "2026-10-16T00:00:00.000Z",
+   "posted_date": "2026-10-16",
+   "posted_approx": false,
+   "first_seen": "2026-10-16",
+   "score": 14,
+   "hits": [
+    "operations"
+   ],
+   "lang": null,
+   "visa": "no",
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8b0712535a4136",
@@ -32083,7 +32026,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "b3dd434526d0b0",
@@ -35639,29 +35583,6 @@
    "baseline": true
   },
   {
-   "id": "25d5a34980758f",
-   "company": "BCG",
-   "region": "UK",
-   "title": "BCG X Global PA AI Strategy & Portfolio Manager",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59802/BCG-X-Global-PA-AI-Strategy-Portfolio-Manager",
-   "posted": "2026-10-02T00:00:00.000+0000",
-   "posted_date": "2026-10-02",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 22,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "f8e5ca4bd4a67c",
    "company": "BCG",
    "region": "UK",
@@ -35685,13 +35606,36 @@
    "baseline": true
   },
   {
+   "id": "25d5a34980758f",
+   "company": "BCG",
+   "region": "UK",
+   "title": "BCG X Global PA AI Strategy & Portfolio Manager",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59802/BCG-X-Global-PA-AI-Strategy-Portfolio-Manager",
+   "posted": "2026-10-02T00:00:00.000+0000",
+   "posted_date": "2026-10-02",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 22,
+   "hits": [
+    "strategy",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
    "id": "4cc77792e6858b",
    "company": "Salesforce",
    "region": "UK",
    "title": "Field Service Specialist",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Field-Service-Specialist_JR345644",
-   "posted": "14 Days Ago",
+   "posted": "15 Days Ago",
    "posted_date": "2026-10-01",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -36518,6 +36462,30 @@
    "stale": true
   },
   {
+   "id": "64e436f5b4d7e3",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Global Product Senior Specialist – DC – Team Productivity",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59569/Global-Product-Senior-Specialist-DC-Team-Productivity",
+   "posted": "2026-09-23T00:00:00.000+0000",
+   "posted_date": "2026-09-23",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consulting",
+    "transformation",
+    "change management"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
    "id": "db193c86092dfd",
    "company": "BCG",
    "region": "UK",
@@ -36534,30 +36502,6 @@
     "strategy",
     "consulting",
     "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "074c20eeccd890",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Global Staffing Senior Manager",
-   "location": "Lisbon, Portugal / London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59700/Global-Staffing-Senior-Manager",
-   "posted": "2026-10-06T00:00:00.000+0000",
-   "posted_date": "2026-10-06",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consultant",
-    "consulting",
-    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -36590,22 +36534,22 @@
    "baseline": true
   },
   {
-   "id": "64e436f5b4d7e3",
+   "id": "074c20eeccd890",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Product Senior Specialist – DC – Team Productivity",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59569/Global-Product-Senior-Specialist-DC-Team-Productivity",
-   "posted": "2026-09-23T00:00:00.000+0000",
-   "posted_date": "2026-09-23",
+   "title": "Global Staffing Senior Manager",
+   "location": "Lisbon, Portugal / London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59700/Global-Staffing-Senior-Manager",
+   "posted": "2026-10-06T00:00:00.000+0000",
+   "posted_date": "2026-10-06",
    "posted_approx": false,
    "first_seen": "2026-10-13",
    "score": 20,
    "hits": [
     "strategy",
+    "consultant",
     "consulting",
-    "transformation",
-    "change management"
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -41793,7 +41737,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8ebed11f94592c",
@@ -41817,7 +41762,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "c59dfa715ab71e",
@@ -42057,27 +42003,6 @@
    "stale": true
   },
   {
-   "id": "44ec3d16946a36",
-   "company": "Costello Medical",
-   "region": "UK",
-   "title": "IT Specialist",
-   "location": "Cambridge, England, United Kingdom",
-   "url": "https://apply.workable.com/costello-medical/j/200C996BB1/",
-   "posted": "2026-10-02T00:00:00.000Z",
-   "posted_date": "2026-10-02",
-   "posted_approx": false,
-   "first_seen": "2026-10-02",
-   "score": 14,
-   "hits": [
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "9511229b57ad01",
    "company": "Databricks NL",
    "region": "NL",
@@ -42097,6 +42022,28 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
+  },
+  {
+   "id": "44ec3d16946a36",
+   "company": "Costello Medical",
+   "region": "UK",
+   "title": "IT Specialist",
+   "location": "Cambridge, England, United Kingdom",
+   "url": "https://apply.workable.com/costello-medical/j/200C996BB1/",
+   "posted": "2026-10-02T00:00:00.000Z",
+   "posted_date": "2026-10-02",
+   "posted_approx": false,
+   "first_seen": "2026-10-02",
+   "score": 14,
+   "hits": [
+    "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "30d84d22673eb4",
@@ -42180,7 +42127,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "07ee8398f5086f",
@@ -42341,7 +42289,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e9934dc2c2197c",
@@ -42390,7 +42339,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "d0e9c39cc8a851",
@@ -42409,6 +42359,31 @@
     "health tech",
     "nhs",
     "population health"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "959b4e0d906346",
+   "company": "Baringa",
+   "region": "UK",
+   "title": "Governance, Risk & Compliance - Consultant/Senior Consultant",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/4793425101",
+   "posted": "2026-06-02T12:04:22-04:00",
+   "posted_date": "2026-06-02",
+   "posted_approx": false,
+   "first_seen": "2026-09-27",
+   "score": 43,
+   "hits": [
+    "strategy",
+    "consultant",
+    "consulting",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -42438,31 +42413,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "959b4e0d906346",
-   "company": "Baringa",
-   "region": "UK",
-   "title": "Governance, Risk & Compliance - Consultant/Senior Consultant",
-   "location": "London, United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/4793425101",
-   "posted": "2026-06-02T12:04:22-04:00",
-   "posted_date": "2026-06-02",
-   "posted_approx": false,
-   "first_seen": "2026-09-27",
-   "score": 43,
-   "hits": [
-    "strategy",
-    "consultant",
-    "consulting",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "361210918a1fc8",
@@ -42730,7 +42682,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "87bb4155d29bb2",
@@ -42804,7 +42757,8 @@
    "visa": "yes",
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "de374f740828f6",
@@ -43515,50 +43469,6 @@
    "baseline": false
   },
   {
-   "id": "c81a48c5c6351a",
-   "company": "Costello Medical",
-   "region": "UK",
-   "title": "Global Health Research Programme (MORU/CGHP/OUCRU)",
-   "location": "United Kingdom",
-   "url": "https://apply.workable.com/costello-medical/j/276B083A1B/",
-   "posted": "2026-09-24T00:00:00.000Z",
-   "posted_date": "2026-09-24",
-   "posted_approx": false,
-   "first_seen": "2026-09-27",
-   "score": 22,
-   "hits": [
-    "healthcare",
-    "health"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "9759b85be56425",
-   "company": "Costello Medical",
-   "region": "UK",
-   "title": "Analyst",
-   "location": "Cambridge, England, United Kingdom / Bristol, England, United Kingdom / Manchester, England, United Kingdom / Edinburgh, Scotland, United Kingdom",
-   "url": "https://apply.workable.com/costello-medical/j/BFE0B47AD5/",
-   "posted": "2026-08-06T00:00:00.000Z",
-   "posted_date": "2026-08-06",
-   "posted_approx": false,
-   "first_seen": "2026-09-27",
-   "score": 22,
-   "hits": [
-    "healthcare",
-    "patient"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "d7ecd339056f89",
    "company": "Databricks NL",
    "region": "NL",
@@ -43604,6 +43514,52 @@
    "baseline": false
   },
   {
+   "id": "c81a48c5c6351a",
+   "company": "Costello Medical",
+   "region": "UK",
+   "title": "Global Health Research Programme (MORU/CGHP/OUCRU)",
+   "location": "United Kingdom",
+   "url": "https://apply.workable.com/costello-medical/j/276B083A1B/",
+   "posted": "2026-09-24T00:00:00.000Z",
+   "posted_date": "2026-09-24",
+   "posted_approx": false,
+   "first_seen": "2026-09-27",
+   "score": 22,
+   "hits": [
+    "healthcare",
+    "health"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
+   "id": "9759b85be56425",
+   "company": "Costello Medical",
+   "region": "UK",
+   "title": "Analyst",
+   "location": "Cambridge, England, United Kingdom / Bristol, England, United Kingdom / Manchester, England, United Kingdom / Edinburgh, Scotland, United Kingdom",
+   "url": "https://apply.workable.com/costello-medical/j/BFE0B47AD5/",
+   "posted": "2026-08-06T00:00:00.000Z",
+   "posted_date": "2026-08-06",
+   "posted_approx": false,
+   "first_seen": "2026-09-27",
+   "score": 22,
+   "hits": [
+    "healthcare",
+    "patient"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false,
+   "stale": true
+  },
+  {
    "id": "3428abdc460ed8",
    "company": "Starling Bank",
    "region": "UK",
@@ -43624,7 +43580,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "6e55305757faca",
@@ -44591,25 +44548,6 @@
    "baseline": false
   },
   {
-   "id": "cc79a4f82bba3e",
-   "company": "Datadog",
-   "region": "UK",
-   "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-   "location": "United Kingdom, Remote / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
-   "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733",
-   "posted": "2026-09-18T05:55:33-04:00",
-   "posted_date": "2026-09-18",
-   "posted_approx": false,
-   "first_seen": "2026-09-27",
-   "score": 2,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "a8be7cd2eb02f7",
    "company": "Datadog",
    "region": "UK",
@@ -44629,14 +44567,14 @@
    "baseline": false
   },
   {
-   "id": "5436cb72ceda73",
+   "id": "cc79a4f82bba3e",
    "company": "Datadog",
    "region": "UK",
-   "title": "Senior Partner Manager - Channels (Security)",
-   "location": "Singapore, Singapore / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
-   "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
-   "posted": "2026-09-04T06:56:37-04:00",
-   "posted_date": "2026-09-04",
+   "title": "Principal GSI Partner Manager - Accenture (EMEA)",
+   "location": "United Kingdom, Remote / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
+   "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733",
+   "posted": "2026-09-18T05:55:33-04:00",
+   "posted_date": "2026-09-18",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 2,
@@ -44655,6 +44593,25 @@
    "location": "Sydney, Australia / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
    "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
    "posted": "2026-09-04T06:56:39-04:00",
+   "posted_date": "2026-09-04",
+   "posted_approx": false,
+   "first_seen": "2026-09-27",
+   "score": 2,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "5436cb72ceda73",
+   "company": "Datadog",
+   "region": "UK",
+   "title": "Senior Partner Manager - Channels (Security)",
+   "location": "Singapore, Singapore / Singapore Singapore, North West, Singapore / Sydney Sydney, New South Wales, Australia",
+   "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
+   "posted": "2026-09-04T06:56:37-04:00",
    "posted_date": "2026-09-04",
    "posted_approx": false,
    "first_seen": "2026-09-27",
@@ -44895,9 +44852,37 @@
    "alert": false
   },
   {
+   "company": "Ieso Digital Health",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Lantum",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Lumeon",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Telus Health",
    "region": "UK",
    "url": "https://lifeworks.wd3.myworkdayjobs.com/External",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Brainomix",
+   "region": "UK",
+   "url": "",
    "kind": "feed_error",
    "alert": false
   },
@@ -44918,11 +44903,39 @@
    "alert": false
   },
   {
+   "company": "Doctify",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Kheiron Medical",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Optellum",
    "region": "UK",
    "url": "https://optellum.com/careers",
    "kind": "link",
    "note": "",
+   "alert": false
+  },
+  {
+   "company": "Peppy Health",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Proximie",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
    "alert": false
   },
   {
@@ -44939,6 +44952,27 @@
    "url": "https://thriva.co/careers",
    "kind": "link",
    "note": "charliehr:thrivalimited",
+   "alert": false
+  },
+  {
+   "company": "Ufonia",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Carnall Farrar",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
+   "company": "Channel 3 Consulting",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
    "alert": false
   },
   {
@@ -44964,6 +44998,13 @@
    "alert": false
   },
   {
+   "company": "Costello Medical",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Envision Pharma",
    "region": "UK",
    "url": "https://www.envisionpharmagroup.com/careers/",
@@ -44978,6 +45019,13 @@
    "kind": "link",
    "note": "lek.com/careers/apply",
    "alert": true
+  },
+  {
+   "company": "OPEN Health",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
   },
   {
    "company": "PHASTAR",
@@ -45142,6 +45190,13 @@
    "alert": true
   },
   {
+   "company": "Zendesk",
+   "region": "UK",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Darktrace",
    "region": "UK",
    "url": "https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal",
@@ -45164,6 +45219,13 @@
    "alert": false
   },
   {
+   "company": "Onfido",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Personio",
    "region": "UK",
    "url": "https://www.personio.com/about-personio/careers/",
@@ -45177,6 +45239,13 @@
    "url": "https://retool.com/careers",
    "kind": "link",
    "note": "",
+   "alert": false
+  },
+  {
+   "company": "Starling Bank",
+   "region": "UK",
+   "url": "",
+   "kind": "feed_error",
    "alert": false
   },
   {
@@ -45442,6 +45511,13 @@
    "alert": false
   },
   {
+   "company": "Wolters Kluwer",
+   "region": "NL",
+   "url": "https://wk.wd3.myworkdayjobs.com/External",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Vintura",
    "region": "NL",
    "url": "https://www.vintura.com/consultant-jobs/",
@@ -45527,9 +45603,9 @@
    "alert": false
   },
   {
-   "company": "Ferring Middle East",
+   "company": "Okadoc",
    "region": "ME",
-   "url": "https://ferring.wd3.myworkdayjobs.com/Ferring",
+   "url": "https://apply.workable.com/okadoc/",
    "kind": "feed_error",
    "alert": false
   },
@@ -45587,6 +45663,18 @@
    "kind": "link",
    "note": "",
    "alert": true
+  },
+  {
+   "company": "Bupa Arabia",
+   "region": "ME",
+   "url": "https://careers.bupa.com.sa/en/saudi-arabia/jobs/",
+   "kind": "page",
+   "readable": true,
+   "changed_on": "2026-12-25",
+   "new_links": [],
+   "new_on": "2026-12-24",
+   "error": null,
+   "alert": false
   },
   {
    "company": "Daman",
@@ -45677,6 +45765,46 @@
   },
   {
    "companies": [
+    "Brainomix"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/brainomix-2/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Carnall Farrar"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/carnallfarrar/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Channel 3 Consulting"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/channel-3-consulting/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Costello Medical"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/costello-medical/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Darktrace"
    ],
    "source": "workday",
@@ -45687,10 +45815,10 @@
   },
   {
    "companies": [
-    "Ferring Middle East"
+    "Doctify"
    ],
-   "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs",
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/doctify/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -45769,6 +45897,16 @@
   },
   {
    "companies": [
+    "Ieso Digital Health"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/ieso-careers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Janssen",
     "Johnson & Johnson",
     "Janssen NL"
@@ -45791,10 +45929,40 @@
   },
   {
    "companies": [
+    "Kheiron Medical"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/kheironmed/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Lantum"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/lantum/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Lendable"
    ],
    "source": "ashby",
    "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lendable?includeCompensation=false",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Lumeon"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/lumeon/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -45832,6 +46000,36 @@
   },
   {
    "companies": [
+    "OPEN Health"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/openhealth/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Okadoc"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/okadoc/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Onfido"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/onfido/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Organon Middle East"
    ],
    "source": "workday",
@@ -45852,12 +46050,32 @@
   },
   {
    "companies": [
+    "Peppy Health"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/peppy/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Philips UK",
     "Philips",
     "Philips Middle East"
    ],
    "source": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Proximie"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/proximiecareers/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -45895,6 +46113,16 @@
   },
   {
    "companies": [
+    "Starling Bank"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/starling-bank/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Telus Health"
    ],
    "source": "workday",
@@ -45915,6 +46143,26 @@
   },
   {
    "companies": [
+    "Ufonia"
+   ],
+   "source": "workable",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/ufonia/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Wolters Kluwer"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Workday"
    ],
    "source": "workday",
@@ -45929,6 +46177,16 @@
    ],
    "source": "jibe",
    "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 2)",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
+    "Zendesk"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -46078,24 +46336,14 @@
   },
   {
    "companies": [
-    "Brainomix"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
     "Bupa Arabia"
    ],
    "source": "page",
    "error": null,
-   "total": 10,
-   "in_region": 10,
+   "total": 0,
+   "in_region": 0,
    "kept": 0,
-   "method": "structured data on job pages"
+   "method": null
   },
   {
    "companies": [
@@ -46109,16 +46357,6 @@
   },
   {
    "companies": [
-    "Carnall Farrar"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 14,
-   "in_region": 14,
-   "kept": 6
-  },
-  {
-   "companies": [
     "Cera Care"
    ],
    "source": "smartrecruiters",
@@ -46126,16 +46364,6 @@
    "total": 807,
    "in_region": 807,
    "kept": 57
-  },
-  {
-   "companies": [
-    "Channel 3 Consulting"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
   },
   {
    "companies": [
@@ -46169,16 +46397,6 @@
   },
   {
    "companies": [
-    "Costello Medical"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 28,
-   "in_region": 15,
-   "kept": 10
-  },
-  {
-   "companies": [
     "Dashmote"
    ],
    "source": "recruitee",
@@ -46194,7 +46412,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 720,
+   "total": 719,
    "in_region": 89,
    "kept": 14
   },
@@ -46204,7 +46422,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 378,
+   "total": 375,
    "in_region": 35,
    "kept": 9
   },
@@ -46241,25 +46459,15 @@
   },
   {
    "companies": [
-    "Doctify"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
     "EY",
     "EY Nederland",
     "EY-Parthenon Middle East"
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1405,
-   "in_region": 1405,
-   "kept": 116
+   "total": 1394,
+   "in_region": 1394,
+   "kept": 112
   },
   {
    "companies": [
@@ -46290,6 +46498,16 @@
    "total": 103,
    "in_region": 94,
    "kept": 19
+  },
+  {
+   "companies": [
+    "Ferring Middle East"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 1,
+   "in_region": 1,
+   "kept": 0
   },
   {
    "companies": [
@@ -46354,16 +46572,6 @@
   },
   {
    "companies": [
-    "Ieso Digital Health"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
     "Improbable"
    ],
    "source": "ashby",
@@ -46389,36 +46597,6 @@
    "source": "smartrecruiters",
    "error": null,
    "total": 7,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Kheiron Medical"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Lantum"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 1,
-   "in_region": 1,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Lumeon"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
    "in_region": 0,
    "kept": 0
   },
@@ -46469,8 +46647,8 @@
    ],
    "source": "pcsx",
    "error": null,
-   "total": 73,
-   "in_region": 70,
+   "total": 72,
+   "in_region": 69,
    "kept": 24
   },
   {
@@ -46529,7 +46707,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 89,
+   "total": 88,
    "in_region": 26,
    "kept": 11
   },
@@ -46539,39 +46717,9 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 453,
+   "total": 450,
    "in_region": 7,
    "kept": 3
-  },
-  {
-   "companies": [
-    "OPEN Health"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Okadoc"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Onfido"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
   },
   {
    "companies": [
@@ -46579,7 +46727,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 877,
+   "total": 878,
    "in_region": 48,
    "kept": 13
   },
@@ -46627,16 +46775,6 @@
   },
   {
    "companies": [
-    "Peppy Health"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
     "Picnic"
    ],
    "source": "smartrecruiters",
@@ -46654,16 +46792,6 @@
    "total": 117,
    "in_region": 25,
    "kept": 9
-  },
-  {
-   "companies": [
-    "Proximie"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
   },
   {
    "companies": [
@@ -46771,16 +46899,6 @@
   },
   {
    "companies": [
-    "Starling Bank"
-   ],
-   "source": "workable",
-   "error": null,
-   "total": 39,
-   "in_region": 37,
-   "kept": 11
-  },
-  {
-   "companies": [
     "Strategy& Middle East"
    ],
    "source": "greenhouse",
@@ -46795,7 +46913,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 724,
+   "total": 721,
    "in_region": 56,
    "kept": 15
   },
@@ -46854,16 +46972,6 @@
     "Uber"
    ],
    "source": "smartrecruiters",
-   "error": null,
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
-    "Ufonia"
-   ],
-   "source": "workable",
    "error": null,
    "total": 0,
    "in_region": 0,
@@ -46932,16 +47040,6 @@
   },
   {
    "companies": [
-    "Wolters Kluwer"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 30,
-   "in_region": 30,
-   "kept": 9
-  },
-  {
-   "companies": [
     "Xebia"
    ],
    "source": "recruitee",
@@ -46962,16 +47060,6 @@
   },
   {
    "companies": [
-    "Zendesk"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 17,
-   "in_region": 17,
-   "kept": 2
-  },
-  {
-   "companies": [
     "ZorgDomein"
    ],
    "source": "recruitee",
@@ -46984,14 +47072,14 @@
  "counts": {
   "companies": 215,
   "feeds": 126,
-  "jobs": 1953,
-  "new_today": 7,
+  "jobs": 1949,
+  "new_today": 1,
   "pages": 5
  },
  "coverage": {
   "feed": 148,
-  "careers_page": 5,
-  "page_watch": 0,
+  "careers_page": 4,
+  "page_watch": 1,
   "by_hand": 62
  }
 }

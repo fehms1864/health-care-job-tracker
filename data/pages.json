@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-24T19:15:22+00:00",
+  "checked": "2026-12-25T12:20:27+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -35,7 +35,7 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "b5f7dbc6d01bca1bebff2d84e8a578e80ed3c3c8",
+  "hash": "82b0cbe4a2e004b06dc342b54ecbf425720a6196",
   "postings": {
    "https://wise.jobs/job/channel-sales-manager-apac-in-singapore-jid-4375": "Channel Sales Manager - APAC",
    "https://wise.jobs/job/head-of-analytics-apac-aml-and-risk-in-hyderabad-jid-4502": "Head of Analytics - APAC AML & Risk",
@@ -52,15 +52,10 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-24T19:15:22+00:00",
+  "checked": "2026-12-25T12:20:27+00:00",
   "error": null,
-  "changed_on": "2026-12-24",
-  "new_links": {
-   "https://wise.jobs/job/fincrime-operations-team-lead-pep-in-kuala-lumpur-jid-4554": "FinCrime Operations Team Lead - PEP",
-   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager",
-   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager",
-   "https://wise.jobs/job/wise-platform-enterprise-specialist-in-sao-paulo-jid-4594": "Wise Platform Enterprise Specialist"
-  },
+  "changed_on": "2026-12-25",
+  "new_links": {},
   "new_on": "2026-12-24"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
@@ -86,7 +81,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-24T19:15:22+00:00",
+  "checked": "2026-12-25T12:20:27+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -103,7 +98,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-24T19:15:22+00:00",
+  "checked": "2026-12-25T12:20:27+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -112,30 +107,14 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "b0834384c5546832cc71c2260b807119c3bec503",
-  "postings": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-experience-1100088831/": "Coop - Design Experience",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094104/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094101/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094100/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-family-medicine-1100094076/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094059/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094058/": "View Job Details"
-  },
+  "hash": "36b3dffd7b32eae3a872d512bdaaab5321c64758",
+  "postings": {},
   "readable": true,
-  "method": "structured data on job pages",
-  "checked": "2026-12-24T19:15:22+00:00",
+  "method": null,
+  "checked": "2026-12-25T12:20:27+00:00",
   "error": null,
-  "changed_on": "2026-12-24",
-  "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094104/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094101/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094100/": "View Job Details"
-  },
+  "changed_on": "2026-12-25",
+  "new_links": {},
   "new_on": "2026-12-24"
  }
 }
