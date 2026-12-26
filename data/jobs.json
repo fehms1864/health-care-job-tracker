@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:45:05+00:00",
+ "generated_at": "2026-12-26T17:50:56+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -159,6 +159,25 @@
  },
  "jobs": [
   {
+   "id": "318e734544a099",
+   "company": "Siemens Healthineers Middle East",
+   "region": "ME",
+   "title": "DO NOT APPLY - UPDATE EXT/INT",
+   "location": "United Kingdom - World Islands - Dubai - United Arab Emirates",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-102216/DO-NOT-APPLY-UPDATE-EXT-INT",
+   "posted": "2026-12-18T07:51:26.157+0000",
+   "posted_date": "2026-12-18",
+   "posted_approx": false,
+   "first_seen": "2026-12-26",
+   "score": 0,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "86534d7f179ff0",
    "company": "Parexel",
    "region": "UK",
@@ -177,7 +196,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "c9a662e9b6c3ea",
@@ -198,7 +218,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ea541d51f8ed48",
@@ -613,7 +634,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "8b61b7a3a5e25a",
@@ -634,7 +656,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "520055a3b6672b",
@@ -655,7 +678,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "dc7da014e8f98d",
@@ -740,7 +764,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "e8c93fdd2af09c",
@@ -759,7 +784,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "1e0b04ff509b67",
@@ -4615,7 +4641,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7ef286d29c89ca",
@@ -4662,7 +4689,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7b46382cf4608c",
@@ -4758,7 +4786,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "ad5cb1b4eeaa07",
@@ -4782,7 +4811,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "634b00f36f19e5",
@@ -4923,7 +4953,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "223df26b3cba31",
@@ -5474,28 +5505,6 @@
    "hits": [
     "strategy",
     "operational"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "941de03bd816d7",
-   "company": "Monzo",
-   "region": "UK",
-   "title": "Associate Lead Fincrime Analyst",
-   "location": "Cardiff, London or Remote (UK)",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/8476088",
-   "posted": "2026-12-16T07:13:35-05:00",
-   "posted_date": "2026-12-16",
-   "posted_approx": false,
-   "first_seen": "2026-12-16",
-   "score": 13,
-   "hits": [
-    "operations",
-    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -7176,7 +7185,7 @@
    "title": "Associate KAM - Riyadh",
    "location": "SAU - Riyadh - Riyadh",
    "url": "https://organon.wd5.myworkdayjobs.com/SearchJobs/job/SAU---Riyadh---Riyadh/Associate-KAM---Riyadh_R543779",
-   "posted": "14 Days Ago",
+   "posted": "17 Days Ago",
    "posted_date": "2026-12-09",
    "posted_approx": false,
    "first_seen": "2026-12-13",
@@ -7189,8 +7198,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "800f25ecff5032",
@@ -7221,7 +7229,7 @@
    "title": "First Line Manager - Western Region",
    "location": "2 Locations",
    "url": "https://organon.wd5.myworkdayjobs.com/SearchJobs/job/SAU---Riyadh---Riyadh/First-Line-Manager---Western-Region_R543626",
-   "posted": "17 Days Ago",
+   "posted": "20 Days Ago",
    "posted_date": "2026-12-06",
    "posted_approx": false,
    "first_seen": "2026-12-13",
@@ -7233,8 +7241,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "7c168795bae6d3",
@@ -8751,6 +8758,28 @@
    "baseline": false
   },
   {
+   "id": "6ff7343c538ce2",
+   "company": "Deliveroo",
+   "region": "UK",
+   "title": "Workforce Planning, Senior Manager",
+   "location": "Manchester, United Kingdom / London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8463791",
+   "posted": "2026-12-11T12:30:20-05:00",
+   "posted_date": "2026-12-11",
+   "posted_approx": false,
+   "first_seen": "2026-12-11",
+   "score": 10,
+   "hits": [
+    "operations",
+    "change management"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "700ef43286da54",
    "company": "Publicis",
    "region": "UK",
@@ -9010,27 +9039,6 @@
    "lang_checked": true,
    "baseline": false,
    "stale": true
-  },
-  {
-   "id": "6ff7343c538ce2",
-   "company": "Deliveroo",
-   "region": "UK",
-   "title": "Workforce Planning, Senior Manager",
-   "location": "Manchester, United Kingdom / London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8463791",
-   "posted": "2026-12-11T12:30:20-05:00",
-   "posted_date": "2026-12-11",
-   "posted_approx": false,
-   "first_seen": "2026-12-11",
-   "score": 7,
-   "hits": [
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
   },
   {
    "id": "d0bf6ba75017a6",
@@ -10453,6 +10461,30 @@
    "baseline": false
   },
   {
+   "id": "fc84a6917555e1",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Project Leader/Principal-Technology, Media & Telecoms (TMT)",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/69321/Project-Leader-Principal-Technology-Media-Telecoms-TMT",
+   "posted": "2026-12-08T00:00:00.000+0000",
+   "posted_date": "2026-12-08",
+   "posted_approx": false,
+   "first_seen": "2026-12-08",
+   "score": 20,
+   "hits": [
+    "mental health",
+    "strategy",
+    "operations",
+    "consultant"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "c977b346db11d1",
    "company": "BCG",
    "region": "UK",
@@ -10483,30 +10515,6 @@
    "title": "LAB Teaming Senior Manager",
    "location": "London, United Kingdom",
    "url": "https://careers.bcg.com/global/en/job/70244/LAB-Teaming-Senior-Manager",
-   "posted": "2026-12-08T00:00:00.000+0000",
-   "posted_date": "2026-12-08",
-   "posted_approx": false,
-   "first_seen": "2026-12-08",
-   "score": 20,
-   "hits": [
-    "mental health",
-    "strategy",
-    "operations",
-    "consultant"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "fc84a6917555e1",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Project Leader/Principal-Technology, Media & Telecoms (TMT)",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/69321/Project-Leader-Principal-Technology-Media-Telecoms-TMT",
    "posted": "2026-12-08T00:00:00.000+0000",
    "posted_date": "2026-12-08",
    "posted_approx": false,
@@ -11375,7 +11383,7 @@
    "title": "Value Manager",
    "location": "United Kingdom, London",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/United-Kingdom-London/Value-Manager_JR-0112226-1",
-   "posted": "20 Days Ago",
+   "posted": "22 Days Ago",
    "posted_date": "2026-12-04",
    "posted_approx": false,
    "first_seen": "2026-12-06",
@@ -11385,8 +11393,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "e1927944f0243e",
@@ -11468,7 +11475,7 @@
    "title": "Senior Business Analyst - Insurance Domain",
    "location": "London",
    "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Senior-Business-Analyst---Insurance-Domain_SR-48668",
-   "posted": "18 Days Ago",
+   "posted": "22 Days Ago",
    "posted_date": "2026-12-04",
    "posted_approx": false,
    "first_seen": "2026-12-05",
@@ -11480,8 +11487,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "ec422a9bc03802",
@@ -12610,7 +12616,7 @@
    "title": "Sr Talent, Recruiting, Learning Consultant - Workday Success Plans",
    "location": "2 Locations",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/United-Kingdom-London/Sr-Talent--Recruiting--Learning-Consultant---Workday-Success-Plans_JR-0111910",
-   "posted": "23 Days Ago",
+   "posted": "25 Days Ago",
    "posted_date": "2026-12-01",
    "posted_approx": false,
    "first_seen": "2026-12-03",
@@ -12622,8 +12628,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "5eb4ead7c01a92",
@@ -13598,7 +13603,7 @@
    "title": "Medical Science Laison - Neurology & Derma Line - KSA",
    "location": "SAU - Riyadh - Riyadh",
    "url": "https://organon.wd5.myworkdayjobs.com/SearchJobs/job/SAU---Riyadh---Riyadh/Medical-Science-Laison---Neurology---Derma-Line---KSA_R543471",
-   "posted": "23 Days Ago",
+   "posted": "26 Days Ago",
    "posted_date": "2026-11-30",
    "posted_approx": false,
    "first_seen": "2026-11-30",
@@ -13613,8 +13618,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "a672b6d8695924",
@@ -14226,30 +14230,6 @@
    "baseline": false
   },
   {
-   "id": "4e60dd29808780",
-   "company": "BCG",
-   "region": "UK",
-   "title": "LAB Career Development Senior Manager",
-   "location": "London, United Kingdom / Amsterdam, Netherlands / Brussels, Belgium",
-   "url": "https://careers.bcg.com/global/en/job/67605/LAB-Career-Development-Senior-Manager",
-   "posted": "2026-11-26T00:00:00.000+0000",
-   "posted_date": "2026-11-26",
-   "posted_approx": false,
-   "first_seen": "2026-11-26",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "operations",
-    "consulting",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "82a608afee1c2e",
    "company": "BCG",
    "region": "UK",
@@ -14266,6 +14246,30 @@
     "strategy",
     "operations",
     "consultant"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "4e60dd29808780",
+   "company": "BCG",
+   "region": "UK",
+   "title": "LAB Career Development Senior Manager",
+   "location": "London, United Kingdom / Amsterdam, Netherlands / Brussels, Belgium",
+   "url": "https://careers.bcg.com/global/en/job/67605/LAB-Career-Development-Senior-Manager",
+   "posted": "2026-11-26T00:00:00.000+0000",
+   "posted_date": "2026-11-26",
+   "posted_approx": false,
+   "first_seen": "2026-11-26",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "operations",
+    "consulting",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -15548,6 +15552,25 @@
    "baseline": false
   },
   {
+   "id": "057d182e26b33d",
+   "company": "Fractal Analytics",
+   "region": "UK",
+   "title": "Principal Account Lead – Insurance Domain",
+   "location": "London",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-11-24",
+   "posted_approx": false,
+   "first_seen": "2026-11-24",
+   "score": 4,
+   "hits": [],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "31b05597740bf0",
    "company": "Stripe",
    "region": "UK",
@@ -15567,26 +15590,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "057d182e26b33d",
-   "company": "Fractal Analytics",
-   "region": "UK",
-   "title": "Principal Account Lead – Insurance Domain",
-   "location": "London",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/London/Lead-Onsite-Account-Manager---Insurance-Domain--_SR-47654",
-   "posted": "28 Days Ago",
-   "posted_date": "2026-11-24",
-   "posted_approx": false,
-   "first_seen": "2026-11-24",
-   "score": 4,
-   "hits": [],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "e6eb25e698147d",
@@ -15979,8 +15982,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false,
-   "stale": true
+   "baseline": false
   },
   {
    "id": "0f3f3567a6acf0",
@@ -18426,12 +18428,12 @@
    "baseline": false
   },
   {
-   "id": "35e2d82aae2deb",
+   "id": "6cb70d03c65b5d",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Practice Area Manager - Climate & Sustainability (Temporary)",
-   "location": "London, United Kingdom / Lisbon, Portugal",
-   "url": "https://careers.bcg.com/global/en/job/64437/Global-Practice-Area-Manager-Climate-Sustainability-Temporary",
+   "title": "BCG X People Experience and Programs Senior Specialist",
+   "location": "Lisbon, Portugal / London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/64106/BCG-X-People-Experience-and-Programs-Senior-Specialist",
    "posted": "2026-11-17T00:00:00.000+0000",
    "posted_date": "2026-11-17",
    "posted_approx": false,
@@ -18450,12 +18452,12 @@
    "baseline": false
   },
   {
-   "id": "6cb70d03c65b5d",
+   "id": "35e2d82aae2deb",
    "company": "BCG",
    "region": "UK",
-   "title": "BCG X People Experience and Programs Senior Specialist",
-   "location": "Lisbon, Portugal / London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/64106/BCG-X-People-Experience-and-Programs-Senior-Specialist",
+   "title": "Global Practice Area Manager - Climate & Sustainability (Temporary)",
+   "location": "London, United Kingdom / Lisbon, Portugal",
+   "url": "https://careers.bcg.com/global/en/job/64437/Global-Practice-Area-Manager-Climate-Sustainability-Temporary",
    "posted": "2026-11-17T00:00:00.000+0000",
    "posted_date": "2026-11-17",
    "posted_approx": false,
@@ -24363,6 +24365,29 @@
    "baseline": false
   },
   {
+   "id": "6dcb8e024b0231",
+   "company": "Workday",
+   "region": "UK",
+   "title": "Managing Partner - Platform EMEA",
+   "location": "2 Locations",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/France-Paris/Managing-Partner---Platform-EMEA_JR-0111108",
+   "posted": "30+ Days Ago",
+   "posted_date": "2026-11-05",
+   "posted_approx": false,
+   "first_seen": "2026-11-05",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "928eec2147a118",
    "company": "Siemens Healthineers Middle East",
    "region": "ME",
@@ -24384,30 +24409,6 @@
    "details": true,
    "lang_checked": true,
    "baseline": false
-  },
-  {
-   "id": "6dcb8e024b0231",
-   "company": "Workday",
-   "region": "UK",
-   "title": "Managing Partner - Platform EMEA",
-   "location": "2 Locations",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/France-Paris/Managing-Partner---Platform-EMEA_JR-0111108",
-   "posted": "30+ Days Ago",
-   "posted_date": "2026-11-05",
-   "posted_approx": false,
-   "first_seen": "2026-11-05",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false,
-   "stale": true
   },
   {
    "id": "ffc2f496c1c780",
@@ -26130,7 +26131,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7924c3cba86725",
@@ -27763,7 +27765,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "263b2d980a93b5",
@@ -32097,7 +32100,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "29cc44c7ef353b",
@@ -32294,7 +32298,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "44f1d56be8dc61",
@@ -32368,7 +32373,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "7db6b65466f168",
@@ -33808,7 +33814,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true
+   "baseline": true,
+   "stale": true
   },
   {
    "id": "670efcdbe70362",
@@ -35552,12 +35559,12 @@
    "baseline": true
   },
   {
-   "id": "f8e5ca4bd4a67c",
+   "id": "25d5a34980758f",
    "company": "BCG",
    "region": "UK",
-   "title": "BCG X Global PA AI Strategy & Portfolio Senior Manager",
+   "title": "BCG X Global PA AI Strategy & Portfolio Manager",
    "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59803/BCG-X-Global-PA-AI-Strategy-Portfolio-Senior-Manager",
+   "url": "https://careers.bcg.com/global/en/job/59802/BCG-X-Global-PA-AI-Strategy-Portfolio-Manager",
    "posted": "2026-10-02T00:00:00.000+0000",
    "posted_date": "2026-10-02",
    "posted_approx": false,
@@ -35575,12 +35582,12 @@
    "baseline": true
   },
   {
-   "id": "25d5a34980758f",
+   "id": "f8e5ca4bd4a67c",
    "company": "BCG",
    "region": "UK",
-   "title": "BCG X Global PA AI Strategy & Portfolio Manager",
+   "title": "BCG X Global PA AI Strategy & Portfolio Senior Manager",
    "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59802/BCG-X-Global-PA-AI-Strategy-Portfolio-Manager",
+   "url": "https://careers.bcg.com/global/en/job/59803/BCG-X-Global-PA-AI-Strategy-Portfolio-Senior-Manager",
    "posted": "2026-10-02T00:00:00.000+0000",
    "posted_date": "2026-10-02",
    "posted_approx": false,
@@ -36431,30 +36438,6 @@
    "stale": true
   },
   {
-   "id": "64e436f5b4d7e3",
-   "company": "BCG",
-   "region": "UK",
-   "title": "Global Product Senior Specialist – DC – Team Productivity",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59569/Global-Product-Senior-Specialist-DC-Team-Productivity",
-   "posted": "2026-09-23T00:00:00.000+0000",
-   "posted_date": "2026-09-23",
-   "posted_approx": false,
-   "first_seen": "2026-10-13",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "consulting",
-    "transformation",
-    "change management"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "db193c86092dfd",
    "company": "BCG",
    "region": "UK",
@@ -36471,6 +36454,30 @@
     "strategy",
     "consulting",
     "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
+   "id": "074c20eeccd890",
+   "company": "BCG",
+   "region": "UK",
+   "title": "Global Staffing Senior Manager",
+   "location": "Lisbon, Portugal / London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59700/Global-Staffing-Senior-Manager",
+   "posted": "2026-10-06T00:00:00.000+0000",
+   "posted_date": "2026-10-06",
+   "posted_approx": false,
+   "first_seen": "2026-10-13",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "consultant",
+    "consulting",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -36503,22 +36510,22 @@
    "baseline": true
   },
   {
-   "id": "074c20eeccd890",
+   "id": "64e436f5b4d7e3",
    "company": "BCG",
    "region": "UK",
-   "title": "Global Staffing Senior Manager",
-   "location": "Lisbon, Portugal / London, United Kingdom",
-   "url": "https://careers.bcg.com/global/en/job/59700/Global-Staffing-Senior-Manager",
-   "posted": "2026-10-06T00:00:00.000+0000",
-   "posted_date": "2026-10-06",
+   "title": "Global Product Senior Specialist – DC – Team Productivity",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bcg.com/global/en/job/59569/Global-Product-Senior-Specialist-DC-Team-Productivity",
+   "posted": "2026-09-23T00:00:00.000+0000",
+   "posted_date": "2026-09-23",
    "posted_approx": false,
    "first_seen": "2026-10-13",
    "score": 20,
    "hits": [
     "strategy",
-    "consultant",
     "consulting",
-    "implementation"
+    "transformation",
+    "change management"
    ],
    "lang": null,
    "visa": null,
@@ -39974,8 +39981,7 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": true,
-   "stale": true
+   "baseline": true
   },
   {
    "id": "544950350d700d",
@@ -44908,13 +44914,6 @@
    "alert": false
   },
   {
-   "company": "Fractal Analytics",
-   "region": "UK",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers",
-   "kind": "feed_error",
-   "alert": false
-  },
-  {
    "company": "KPMG",
    "region": "UK",
    "url": "https://kpmg.com/uk/en/careers.html",
@@ -45100,13 +45099,6 @@
    "alert": false
   },
   {
-   "company": "Workday",
-   "region": "UK",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday",
-   "kind": "feed_error",
-   "alert": false
-  },
-  {
    "company": "Bupa",
    "region": "UK",
    "url": "https://careers.bupa.co.uk/search-jobs",
@@ -45207,6 +45199,13 @@
    "url": "https://www.nuffieldhealth.com/careers",
    "kind": "link",
    "note": "",
+   "alert": false
+  },
+  {
+   "company": "Parexel",
+   "region": "UK",
+   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers",
+   "kind": "feed_error",
    "alert": false
   },
   {
@@ -45440,13 +45439,6 @@
    "alert": false
   },
   {
-   "company": "Organon Middle East",
-   "region": "ME",
-   "url": "https://organon.wd5.myworkdayjobs.com/SearchJobs",
-   "kind": "feed_error",
-   "alert": false
-  },
-  {
    "company": "Ferring Middle East",
    "region": "ME",
    "url": "https://ferring.wd3.myworkdayjobs.com/Ferring",
@@ -45617,16 +45609,6 @@
   },
   {
    "companies": [
-    "Fractal Analytics"
-   ],
-   "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
     "GE HealthCare Middle East"
    ],
    "source": "workday",
@@ -45752,10 +45734,10 @@
   },
   {
    "companies": [
-    "Organon Middle East"
+    "Parexel"
    ],
    "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://organon.wd5.myworkdayjobs.com/wday/cxs/organon/SearchJobs/jobs",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://parexel.wd1.myworkdayjobs.com/wday/cxs/parexel/Parexel_External_Careers/jobs",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -45835,16 +45817,6 @@
   },
   {
    "companies": [
-    "Workday"
-   ],
-   "source": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
-   "total": 0,
-   "in_region": 0,
-   "kept": 0
-  },
-  {
-   "companies": [
     "ZS Associates"
    ],
    "source": "jibe",
@@ -45911,7 +45883,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 736,
+   "total": 738,
    "in_region": 33,
    "kept": 8
   },
@@ -46187,8 +46159,8 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1384,
-   "in_region": 1384,
+   "total": 1383,
+   "in_region": 1383,
    "kept": 112
   },
   {
@@ -46241,6 +46213,16 @@
    "total": 35,
    "in_region": 23,
    "kept": 8
+  },
+  {
+   "companies": [
+    "Fractal Analytics"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 8,
+   "in_region": 8,
+   "kept": 2
   },
   {
    "companies": [
@@ -46429,9 +46411,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 63,
-   "in_region": 53,
-   "kept": 17
+   "total": 62,
+   "in_region": 52,
+   "kept": 16
   },
   {
    "companies": [
@@ -46469,7 +46451,7 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 450,
+   "total": 451,
    "in_region": 7,
    "kept": 3
   },
@@ -46536,6 +46518,16 @@
   },
   {
    "companies": [
+    "Organon Middle East"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 4,
+   "in_region": 4,
+   "kept": 3
+  },
+  {
+   "companies": [
     "Oviva"
    ],
    "source": "ashby",
@@ -46554,16 +46546,6 @@
    "total": 315,
    "in_region": 43,
    "kept": 11
-  },
-  {
-   "companies": [
-    "Parexel"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 32,
-   "in_region": 32,
-   "kept": 18
   },
   {
    "companies": [
@@ -46675,9 +46657,9 @@
    ],
    "source": "phenom",
    "error": null,
-   "total": 60,
-   "in_region": 60,
-   "kept": 16
+   "total": 61,
+   "in_region": 61,
+   "kept": 17
   },
   {
    "companies": [
@@ -46872,6 +46854,16 @@
   },
   {
    "companies": [
+    "Workday"
+   ],
+   "source": "workday",
+   "error": null,
+   "total": 18,
+   "in_region": 18,
+   "kept": 5
+  },
+  {
+   "companies": [
     "Xebia"
    ],
    "source": "recruitee",
@@ -46905,7 +46897,7 @@
   "companies": 215,
   "feeds": 126,
   "jobs": 1949,
-  "new_today": 0,
+  "new_today": 1,
   "pages": 5
  },
  "coverage": {
