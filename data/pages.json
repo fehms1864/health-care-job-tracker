@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-26T17:50:56+00:00",
+  "checked": "2026-12-27T11:52:46+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -35,7 +35,7 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "846d6bbf42eba2ec59174b76e256fbb0395c3973",
+  "hash": "1fbecabeeaf104b1831327bdec9ac06f03bc5cf5",
   "postings": {
    "https://wise.jobs/job/channel-sales-manager-apac-in-singapore-jid-4375": "Channel Sales Manager - APAC",
    "https://wise.jobs/job/head-of-analytics-apac-aml-and-risk-in-hyderabad-jid-4502": "Head of Analytics - APAC AML & Risk",
@@ -52,9 +52,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-26T17:50:56+00:00",
+  "checked": "2026-12-27T11:52:46+00:00",
   "error": null,
-  "changed_on": "2026-12-26",
+  "changed_on": "2026-12-27",
   "new_links": {},
   "new_on": "2026-12-25"
  },
@@ -81,7 +81,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-26T17:50:56+00:00",
+  "checked": "2026-12-27T11:52:46+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -98,7 +98,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-26T17:50:56+00:00",
+  "checked": "2026-12-27T11:52:46+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -107,8 +107,9 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "30eb0601c0fdfb61ddc6c3557cf948160e7277e7",
+  "hash": "fe638d0de50288459cd11381efdd50294cb8a127",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-experience-1100088831/": "Coop - Design Experience",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094104/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details",
@@ -117,15 +118,16 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-family-medicine-1100094076/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094059/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/general-physician-home-healthcare-1100094058/": "View Job Details"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094059/": "View Job Details"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-26T17:50:56+00:00",
+  "checked": "2026-12-27T11:52:46+00:00",
   "error": null,
-  "changed_on": "2026-12-26",
-  "new_links": {},
-  "new_on": "2026-12-25"
+  "changed_on": "2026-12-27",
+  "new_links": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )"
+  },
+  "new_on": "2026-12-27"
  }
 }
