@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-28T14:28:07+00:00",
+  "checked": "2026-12-28T22:59:25+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -35,8 +35,9 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "637c12aa91ba5b3dfff5c47a15512c331927d467",
+  "hash": "e96b20a692d478b3ef5b19017c3743945e08ba27",
   "postings": {
+   "https://wise.jobs/job/customer-support-team-lead-spanish-night-shift-in-sao-paulo-jid-4543": "Customer Support Team Lead (Spanish - Night Shift)",
    "https://wise.jobs/job/financial-crime-reporting-specialist-in-tallinn-jid-4684": "Financial Crime Reporting Specialist",
    "https://wise.jobs/job/channel-sales-manager-apac-in-singapore-jid-4375": "Channel Sales Manager - APAC",
    "https://wise.jobs/job/head-of-analytics-apac-aml-and-risk-in-hyderabad-jid-4502": "Head of Analytics - APAC AML & Risk",
@@ -47,16 +48,17 @@
    "https://wise.jobs/job/senior-fp-and-a-manager-in-hyderabad-jid-4687": "Senior FP&A Manager",
    "https://wise.jobs/job/senior-product-manager-apac-expansion-in-singapore-jid-4686": "Senior Product Manager - APAC Expansion",
    "https://wise.jobs/job/country-regulatory-compliance-manager-in-hyderabad-jid-2963": "Country Regulatory Compliance Manager",
-   "https://wise.jobs/job/compliance-officer-ifsca-in-hyderabad-jid-4685": "Compliance Officer - IFSCA",
-   "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo"
+   "https://wise.jobs/job/compliance-officer-ifsca-in-hyderabad-jid-4685": "Compliance Officer - IFSCA"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-28T14:28:07+00:00",
+  "checked": "2026-12-28T22:59:25+00:00",
   "error": null,
   "changed_on": "2026-12-28",
-  "new_links": {},
-  "new_on": "2026-12-25"
+  "new_links": {
+   "https://wise.jobs/job/customer-support-team-lead-spanish-night-shift-in-sao-paulo-jid-4543": "Customer Support Team Lead (Spanish - Night Shift)"
+  },
+  "new_on": "2026-12-28"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -81,7 +83,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-28T14:28:07+00:00",
+  "checked": "2026-12-28T22:59:25+00:00",
   "error": null,
   "changed_on": "2026-12-28",
   "new_links": {},
@@ -98,7 +100,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-28T14:28:07+00:00",
+  "checked": "2026-12-28T22:59:25+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -107,7 +109,7 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "9111ae778fff27ea4e5c4c67d2d856685f3fcd6c",
+  "hash": "7c8c5da747e3bb09d316cedba877a1599adf3712",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094209/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094210/": "View Job Details",
@@ -122,7 +124,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-28T14:28:07+00:00",
+  "checked": "2026-12-28T22:59:25+00:00",
   "error": null,
   "changed_on": "2026-12-28",
   "new_links": {
