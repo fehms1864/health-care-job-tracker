@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-27T18:14:24+00:00",
+  "checked": "2026-12-28T14:28:07+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -35,8 +35,9 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "85c73c3b3a56d90d113738819cdcf682362336d3",
+  "hash": "637c12aa91ba5b3dfff5c47a15512c331927d467",
   "postings": {
+   "https://wise.jobs/job/financial-crime-reporting-specialist-in-tallinn-jid-4684": "Financial Crime Reporting Specialist",
    "https://wise.jobs/job/channel-sales-manager-apac-in-singapore-jid-4375": "Channel Sales Manager - APAC",
    "https://wise.jobs/job/head-of-analytics-apac-aml-and-risk-in-hyderabad-jid-4502": "Head of Analytics - APAC AML & Risk",
    "https://wise.jobs/job/wise-platform-enterprise-specialist-in-sao-paulo-jid-4594": "Wise Platform Enterprise Specialist",
@@ -47,21 +48,20 @@
    "https://wise.jobs/job/senior-product-manager-apac-expansion-in-singapore-jid-4686": "Senior Product Manager - APAC Expansion",
    "https://wise.jobs/job/country-regulatory-compliance-manager-in-hyderabad-jid-2963": "Country Regulatory Compliance Manager",
    "https://wise.jobs/job/compliance-officer-ifsca-in-hyderabad-jid-4685": "Compliance Officer - IFSCA",
-   "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo",
-   "https://wise.jobs/job/financial-crime-reporting-specialist-in-tallinn-jid-4684": "Financial Crime Reporting Specialist"
+   "https://wise.jobs/job/wisewomencode-sao-paulo-in-sao-paulo-jid-4536": "WiseWomenCode - Sao Paulo"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-27T18:14:24+00:00",
+  "checked": "2026-12-28T14:28:07+00:00",
   "error": null,
-  "changed_on": "2026-12-27",
+  "changed_on": "2026-12-28",
   "new_links": {},
   "new_on": "2026-12-25"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "be1b8f36b87080444299679937634d0195795949",
+  "hash": "a977407348fb47e013b883fdc81eaf52c2b9aae3",
   "postings": {
    "https://optiver.com/join-us/jobs/trading/london/institutional-trader-4/": "Institutional Trader",
    "https://optiver.com/join-us/jobs/trading/amsterdam/institutional-trader-3/": "Institutional Trader",
@@ -81,9 +81,9 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-27T18:14:24+00:00",
+  "checked": "2026-12-28T14:28:07+00:00",
   "error": null,
-  "changed_on": "2026-12-23",
+  "changed_on": "2026-12-28",
   "new_links": {},
   "new_on": "2026-12-19"
  },
@@ -98,7 +98,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-27T18:14:24+00:00",
+  "checked": "2026-12-28T14:28:07+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -107,27 +107,30 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "f6bef20b0c0dc3d7e526f25c588f50d3fde9cc78",
+  "hash": "9111ae778fff27ea4e5c4c67d2d856685f3fcd6c",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094209/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094210/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094208/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-process-improvements-1100091983/": "Coop - Process Improvements",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-patient-experience-coordination-pipeline-1100080156/": "Manager - Patient Experience & Coordination (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-experience-1100088831/": "Coop - Design Experience",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094104/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094101/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094100/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-family-medicine-1100094076/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094059/": "View Job Details"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094101/": "View Job Details"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-27T18:14:24+00:00",
+  "checked": "2026-12-28T14:28:07+00:00",
   "error": null,
-  "changed_on": "2026-12-27",
+  "changed_on": "2026-12-28",
   "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094209/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094210/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094208/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-patient-experience-coordination-pipeline-1100080156/": "Manager - Patient Experience & Coordination (Pipeline)"
   },
-  "new_on": "2026-12-27"
+  "new_on": "2026-12-28"
  }
 }
