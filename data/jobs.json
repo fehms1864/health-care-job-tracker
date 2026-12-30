@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:55:14+00:00",
+ "generated_at": "2026-12-30T19:54:43+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -373,6 +373,29 @@
    "baseline": false
   },
   {
+   "id": "9c02630e6465d3",
+   "company": "Amazon / AWS (UK)",
+   "region": "UK",
+   "title": "Senior Consultant Migrations, AWS Professional Services",
+   "location": "London, England, GBR",
+   "url": "https://www.amazon.jobs/en/jobs/10637922/senior-consultant-migrations-aws-professional-services",
+   "posted": "December 30, 2026",
+   "posted_date": "2026-12-30",
+   "posted_approx": true,
+   "first_seen": "2026-12-30",
+   "score": 26,
+   "hits": [
+    "strategy",
+    "consultant",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "44521e598facc7",
    "company": "Cera Care",
    "region": "UK",
@@ -509,18 +532,20 @@
    "baseline": false
   },
   {
-   "id": "318e734544a099",
-   "company": "Siemens Healthineers Middle East",
-   "region": "ME",
-   "title": "DO NOT APPLY - UPDATE EXT/INT",
-   "location": "United Kingdom - World Islands - Dubai - United Arab Emirates",
-   "url": "https://careers.siemens-healthineers.com/global/en/job/P-102216/DO-NOT-APPLY-UPDATE-EXT-INT",
-   "posted": "2026-12-18T07:51:26.157+0000",
-   "posted_date": "2026-12-18",
-   "posted_approx": false,
+   "id": "da48101dff3ed5",
+   "company": "Amazon / AWS (UK)",
+   "region": "UK",
+   "title": "Maintenance Team Leader",
+   "location": "Doncaster, England, GBR",
+   "url": "https://www.amazon.jobs/en/jobs/10618730/maintenance-team-leader",
+   "posted": "December  2, 2026",
+   "posted_date": "2026-12-30",
+   "posted_approx": true,
    "first_seen": "2026-12-30",
-   "score": 0,
-   "hits": [],
+   "score": 5,
+   "hits": [
+    "operations"
+   ],
    "lang": null,
    "visa": null,
    "details": true,
@@ -7495,7 +7520,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "800f25ecff5032",
@@ -7538,7 +7564,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "7c168795bae6d3",
@@ -13737,7 +13764,8 @@
    "visa": null,
    "details": true,
    "lang_checked": true,
-   "baseline": false
+   "baseline": false,
+   "stale": true
   },
   {
    "id": "a672b6d8695924",
@@ -13954,27 +13982,6 @@
    "hits": [
     "strategy",
     "consulting"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "c68801338f25ba",
-   "company": "Monzo",
-   "region": "UK",
-   "title": "TechOps Platform Specialist",
-   "location": "Cardiff, London or Remote (UK)",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/8260843",
-   "posted": "2026-11-30T06:26:21-05:00",
-   "posted_date": "2026-11-30",
-   "posted_approx": false,
-   "first_seen": "2026-11-30",
-   "score": 7,
-   "hits": [
-    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -26950,13 +26957,13 @@
    "stale": true
   },
   {
-   "id": "c73bfa79156dca",
+   "id": "59fae8d91c041a",
    "company": "Intercom",
    "region": "UK",
    "title": "Senior Customer Education Manager, Live Programs",
-   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
-   "posted": "2026-10-30T12:51:32-04:00",
+   "location": "London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
+   "posted": "2026-10-30T12:51:30-04:00",
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
@@ -26971,13 +26978,13 @@
    "baseline": false
   },
   {
-   "id": "59fae8d91c041a",
+   "id": "c73bfa79156dca",
    "company": "Intercom",
    "region": "UK",
    "title": "Senior Customer Education Manager, Live Programs",
-   "location": "London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
-   "posted": "2026-10-30T12:51:30-04:00",
+   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
+   "posted": "2026-10-30T12:51:32-04:00",
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
@@ -43459,14 +43466,14 @@
    "baseline": false
   },
   {
-   "id": "e6a2d181965e1e",
+   "id": "81c39b525e545a",
    "company": "Intercom",
    "region": "UK",
    "title": "Staff AI Product Manager",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7464291",
-   "posted": "2025-12-12T04:36:29-05:00",
-   "posted_date": "2025-12-12",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200",
+   "posted": "2025-11-20T08:26:34-05:00",
+   "posted_date": "2025-11-20",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 20,
@@ -43483,14 +43490,14 @@
    "baseline": false
   },
   {
-   "id": "81c39b525e545a",
+   "id": "e6a2d181965e1e",
    "company": "Intercom",
    "region": "UK",
    "title": "Staff AI Product Manager",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200",
-   "posted": "2025-11-20T08:26:34-05:00",
-   "posted_date": "2025-11-20",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7464291",
+   "posted": "2025-12-12T04:36:29-05:00",
+   "posted_date": "2025-12-12",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 20,
@@ -44378,14 +44385,14 @@
    "baseline": false
   },
   {
-   "id": "cc79a4f82bba3e",
+   "id": "a8be7cd2eb02f7",
    "company": "Datadog",
    "region": "UK",
    "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-   "location": "United Kingdom, Remote / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
-   "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733",
-   "posted": "2026-09-18T05:55:33-04:00",
-   "posted_date": "2026-09-18",
+   "location": "London, United Kingdom / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
+   "url": "https://careers.datadoghq.com/detail/8219989/?gh_jid=8219989",
+   "posted": "2026-09-21T04:54:47-04:00",
+   "posted_date": "2026-09-21",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 2,
@@ -44397,14 +44404,14 @@
    "baseline": false
   },
   {
-   "id": "a8be7cd2eb02f7",
+   "id": "cc79a4f82bba3e",
    "company": "Datadog",
    "region": "UK",
    "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-   "location": "London, United Kingdom / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
-   "url": "https://careers.datadoghq.com/detail/8219989/?gh_jid=8219989",
-   "posted": "2026-09-21T04:54:47-04:00",
-   "posted_date": "2026-09-21",
+   "location": "United Kingdom, Remote / Amsterdam Amsterdam, Noord-Holland, Netherlands / London London, Greater London, England, United Kingdom / Paris Paris, Paris, France /",
+   "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733",
+   "posted": "2026-09-18T05:55:33-04:00",
+   "posted_date": "2026-09-18",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 2,
@@ -45302,6 +45309,13 @@
    "alert": false
   },
   {
+   "company": "Organon Middle East",
+   "region": "ME",
+   "url": "https://organon.wd5.myworkdayjobs.com/SearchJobs",
+   "kind": "feed_error",
+   "alert": false
+  },
+  {
    "company": "Ferring Middle East",
    "region": "ME",
    "url": "https://ferring.wd3.myworkdayjobs.com/Ferring",
@@ -45607,6 +45621,16 @@
   },
   {
    "companies": [
+    "Organon Middle East"
+   ],
+   "source": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://organon.wd5.myworkdayjobs.com/wday/cxs/organon/SearchJobs/jobs",
+   "total": 0,
+   "in_region": 0,
+   "kept": 0
+  },
+  {
+   "companies": [
     "Parexel"
    ],
    "source": "workday",
@@ -45734,7 +45758,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 191,
+   "total": 190,
    "in_region": 54,
    "kept": 22
   },
@@ -45756,9 +45780,9 @@
    ],
    "source": "amazon",
    "error": null,
-   "total": 677,
-   "in_region": 677,
-   "kept": 254
+   "total": 678,
+   "in_region": 678,
+   "kept": 256
   },
   {
    "companies": [
@@ -45908,8 +45932,8 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 819,
-   "in_region": 819,
+   "total": 820,
+   "in_region": 820,
    "kept": 59
   },
   {
@@ -45979,7 +46003,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 685,
+   "total": 683,
    "in_region": 85,
    "kept": 13
   },
@@ -45989,7 +46013,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 373,
+   "total": 372,
    "in_region": 34,
    "kept": 8
   },
@@ -45999,7 +46023,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 178,
+   "total": 180,
    "in_region": 126,
    "kept": 38
   },
@@ -46042,8 +46066,8 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1392,
-   "in_region": 1392,
+   "total": 1391,
+   "in_region": 1391,
    "kept": 111
   },
   {
@@ -46285,8 +46309,8 @@
    "source": "greenhouse",
    "error": null,
    "total": 60,
-   "in_region": 50,
-   "kept": 14
+   "in_region": 48,
+   "kept": 13
   },
   {
    "companies": [
@@ -46304,7 +46328,7 @@
    ],
    "source": "teamtailor",
    "error": null,
-   "total": 20,
+   "total": 19,
    "in_region": 13,
    "kept": 7
   },
@@ -46314,7 +46338,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 86,
+   "total": 87,
    "in_region": 25,
    "kept": 11
   },
@@ -46324,7 +46348,7 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 449,
+   "total": 450,
    "in_region": 7,
    "kept": 3
   },
@@ -46388,16 +46412,6 @@
    "in_region": 0,
    "kept": 0,
    "method": "structured data on job pages"
-  },
-  {
-   "companies": [
-    "Organon Middle East"
-   ],
-   "source": "workday",
-   "error": null,
-   "total": 4,
-   "in_region": 4,
-   "kept": 3
   },
   {
    "companies": [
@@ -46530,9 +46544,9 @@
    ],
    "source": "phenom",
    "error": null,
-   "total": 61,
-   "in_region": 61,
-   "kept": 17
+   "total": 59,
+   "in_region": 59,
+   "kept": 16
   },
   {
    "companies": [
@@ -46560,7 +46574,7 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 32,
+   "total": 31,
    "in_region": 5,
    "kept": 0
   },
@@ -46590,7 +46604,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 720,
+   "total": 719,
    "in_region": 56,
    "kept": 15
   },
@@ -46600,7 +46614,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 310,
+   "total": 308,
    "in_region": 88,
    "kept": 4
   },
@@ -46690,8 +46704,8 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 171,
-   "in_region": 94,
+   "total": 173,
+   "in_region": 96,
    "kept": 34
   },
   {
@@ -46721,7 +46735,7 @@
    "source": "page",
    "error": null,
    "total": 10,
-   "in_region": 0,
+   "in_region": 1,
    "kept": 0,
    "method": "structured data on job pages"
   },
@@ -46760,7 +46774,7 @@
   "companies": 215,
   "feeds": 126,
   "jobs": 1942,
-  "new_today": 16,
+  "new_today": 2,
   "pages": 5
  },
  "coverage": {
