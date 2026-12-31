@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:54:43+00:00",
+ "generated_at": "2026-12-31T13:13:10+00:00",
  "baseline_date": "2026-09-27",
  "rules_version": 6,
  "sources": {
@@ -158,6 +158,281 @@
   "IQVIA Middle East & Africa": "{\"site\": \"IQVIA\", \"tenant\": \"iqvia\", \"type\": \"workday\", \"wd\": \"wd1\"}"
  },
  "jobs": [
+  {
+   "id": "927988c07936cb",
+   "company": "HCA Healthcare UK",
+   "region": "UK",
+   "title": "Housekeeping Assistant",
+   "location": "London, United Kingdom",
+   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0055138",
+   "posted": "2026-12-31",
+   "posted_date": "2026-12-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 23,
+   "hits": [
+    "healthcare",
+    "patient",
+    "hospital",
+    "patient experience"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "7119b720d14613",
+   "company": "HCA Healthcare UK",
+   "region": "UK",
+   "title": "Housekeeping Assistant",
+   "location": "London, United Kingdom",
+   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0055314",
+   "posted": "2026-12-31",
+   "posted_date": "2026-12-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 23,
+   "hits": [
+    "healthcare",
+    "patient",
+    "hospital",
+    "patient experience"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "87472c30cf7d23",
+   "company": "HCA Healthcare UK",
+   "region": "UK",
+   "title": "Part Time Housekeeping Assistant",
+   "location": "London, United Kingdom",
+   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0054490",
+   "posted": "2026-12-31",
+   "posted_date": "2026-12-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 23,
+   "hits": [
+    "healthcare",
+    "patient",
+    "hospital",
+    "patient experience"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "154bf5940add05",
+   "company": "HCA Healthcare UK",
+   "region": "UK",
+   "title": "Housekeeping Assistant (Harborne)",
+   "location": "Birmingham, United Kingdom",
+   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0055307",
+   "posted": "2026-12-31",
+   "posted_date": "2026-12-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 23,
+   "hits": [
+    "healthcare",
+    "patient",
+    "hospital",
+    "patient experience"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "224194d60bb713",
+   "company": "HCA Healthcare UK",
+   "region": "UK",
+   "title": "Front of House Supervisor",
+   "location": "London, United Kingdom",
+   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0054117",
+   "posted": "2026-12-31",
+   "posted_date": "2026-12-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 23,
+   "hits": [
+    "healthcare",
+    "patient",
+    "hospital",
+    "patient experience"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "f5997c7a80dadc",
+   "company": "Bupa Arabia",
+   "region": "ME",
+   "title": "Manager",
+   "location": "",
+   "url": "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/",
+   "posted": null,
+   "posted_date": "2026-12-31",
+   "posted_approx": true,
+   "first_seen": "2026-12-31",
+   "score": 18,
+   "hits": [
+    "healthcare",
+    "patient",
+    "strategy"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "aa4471d273d9bb",
+   "company": "Bupa Arabia",
+   "region": "ME",
+   "title": "Manager",
+   "location": "",
+   "url": "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/",
+   "posted": null,
+   "posted_date": "2026-12-31",
+   "posted_approx": true,
+   "first_seen": "2026-12-31",
+   "score": 18,
+   "hits": [
+    "healthcare",
+    "patient",
+    "strategy"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": false,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "832ee516fe2bbc",
+   "company": "HCA Healthcare UK",
+   "region": "UK",
+   "title": "Part Time Kitchen Porter",
+   "location": "London, United Kingdom",
+   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0054413",
+   "posted": "2026-12-31",
+   "posted_date": "2026-12-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 16,
+   "hits": [
+    "healthcare",
+    "hospital"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "a1962d1fdf7b4d",
+   "company": "Siemens Healthineers",
+   "region": "UK",
+   "title": "Assay Support Specialist (FTC)",
+   "location": "Llanberis, Caernarfon, UK / United Kingdom",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101754/Assay-Support-Specialist-FTC",
+   "posted": "2026-12-16T12:17:41.644+0000",
+   "posted_date": "2026-12-16",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 16,
+   "hits": [
+    "healthcare"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "950b5b4811c025",
+   "company": "Wipro",
+   "region": "UK",
+   "title": "CRS Practice Specialist - UKI",
+   "location": "Greater London, GBR-LO, GBR / United Kingdom",
+   "url": "https://careers.wipro.com/job/CRS-Practice-Specialist-UKI/207463-en_US",
+   "posted": "10/15/26",
+   "posted_date": "2026-10-15",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 12,
+   "hits": [
+    "operations",
+    "consulting",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "8bcef01e1c9fa7",
+   "company": "Salesforce",
+   "region": "UK",
+   "title": "Senior Manager, Field Marketing",
+   "location": "United Kingdom - London",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887",
+   "posted": "Today",
+   "posted_date": "2026-12-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 10,
+   "hits": [
+    "strategy",
+    "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "e216bd0fb4e20e",
+   "company": "Mumzworld",
+   "region": "ME",
+   "title": "Private Brands E-commerce Specialist",
+   "location": "Bangalore / India / Cairo / Egypt",
+   "url": "https://careers.mumzworld.com/jobs/8957687-private-brands-e-commerce-specialist",
+   "posted": "Thu, 31 Dec 2026 16:55:50 +0400",
+   "posted_date": "2026-12-31",
+   "posted_approx": false,
+   "first_seen": "2026-12-31",
+   "score": 8,
+   "hits": [
+    "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
   {
    "id": "2532cdc615832a",
    "company": "Cera Care",
@@ -1243,10 +1518,10 @@
    "id": "efe93cd69cde78",
    "company": "HCA Healthcare UK",
    "region": "UK",
-   "title": "Marketing Executive",
+   "title": "Part Time Marketing Executive",
    "location": "Birmingham, United Kingdom",
    "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0055223",
-   "posted": "2026-12-23",
+   "posted": "2026-12-31",
    "posted_date": "2026-12-23",
    "posted_approx": false,
    "first_seen": "2026-12-24",
@@ -2690,7 +2965,7 @@
    "company": "Monzo",
    "region": "UK",
    "title": "Change Partner",
-   "location": "Cardiff, London or Remote (UK)",
+   "location": "Remote (UK)",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8468562",
    "posted": "2026-12-09T09:20:03-05:00",
    "posted_date": "2026-12-09",
@@ -2878,7 +3153,7 @@
    "company": "Monzo",
    "region": "UK",
    "title": "Employee Relations Advisor, EU",
-   "location": "Cardiff, London or Remote (UK)",
+   "location": "UK",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8223264",
    "posted": "2026-09-22T10:34:01-04:00",
    "posted_date": "2026-09-22",
@@ -2988,7 +3263,7 @@
    "title": "Principal Technical Instructor",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732",
-   "posted": "11 Days Ago",
+   "posted": "12 Days Ago",
    "posted_date": "2026-12-19",
    "posted_approx": false,
    "first_seen": "2026-12-19",
@@ -4354,7 +4629,7 @@
    "company": "Monzo",
    "region": "UK",
    "title": "Product Marketing Lead",
-   "location": "Cardiff, London or Remote (UK)",
+   "location": "UK / London",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/7966820",
    "posted": "2026-05-29T11:19:46-04:00",
    "posted_date": "2026-05-29",
@@ -4501,37 +4776,13 @@
    "baseline": false
   },
   {
-   "id": "f7ff4d651e8fca",
-   "company": "HCA Healthcare UK",
-   "region": "UK",
-   "title": "Senior Project Manager",
-   "location": "London, United Kingdom",
-   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0055571",
-   "posted": "2026-12-17",
-   "posted_date": "2026-12-17",
-   "posted_approx": false,
-   "first_seen": "2026-12-17",
-   "score": 33,
-   "hits": [
-    "healthcare",
-    "strategy",
-    "implementation",
-    "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "368ee28cfd3b55",
    "company": "Salesforce",
    "region": "UK",
    "title": "Forward Deployed Process Consultant - Regrello",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Forward-Deployed-Consultant---Senior-Consultant--Value-Acceleration-_JR362407",
-   "posted": "13 Days Ago",
+   "posted": "14 Days Ago",
    "posted_date": "2026-12-17",
    "posted_approx": false,
    "first_seen": "2026-12-17",
@@ -4807,7 +5058,7 @@
    "title": "Senior/Principal Value Strategist, Agentic AI",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Consumption-Value-Senior-Manager--AI---API-Solutions_JR369240",
-   "posted": "13 Days Ago",
+   "posted": "14 Days Ago",
    "posted_date": "2026-12-17",
    "posted_approx": false,
    "first_seen": "2026-12-17",
@@ -4895,7 +5146,7 @@
    "company": "Monzo",
    "region": "UK",
    "title": "Senior Manager, Supplier Performance",
-   "location": "Cardiff, London or Remote (UK)",
+   "location": "Remote (UK)",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8365388",
    "posted": "2026-11-09T13:32:44-05:00",
    "posted_date": "2026-11-09",
@@ -5862,7 +6113,7 @@
    "company": "Monzo",
    "region": "UK",
    "title": "Compliance Advisory Manager - Payments and Digital Assets",
-   "location": "Cardiff, London or Remote (UK)",
+   "location": "UK",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8494473",
    "posted": "2026-12-16T11:27:02-05:00",
    "posted_date": "2026-12-16",
@@ -5929,7 +6180,7 @@
    "company": "Monzo",
    "region": "UK",
    "title": "People Governance and Accountability Senior Manager",
-   "location": "Cardiff, London or Remote (UK)",
+   "location": "UK",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/7904498",
    "posted": "2026-05-08T08:31:26-04:00",
    "posted_date": "2026-05-08",
@@ -6026,27 +6277,6 @@
     "strategy",
     "consulting",
     "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "1d7e72ef8b1e3f",
-   "company": "Microsoft",
-   "region": "UK",
-   "title": "Site Merchandiser, EMEA Surface",
-   "location": "United Kingdom, Multiple Locations, Multiple Locations / France, Multiple Locations, Multiple Locations / Germany, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557130951",
-   "posted": "2026-12-16T17:37:11+00:00",
-   "posted_date": "2026-12-16",
-   "posted_approx": false,
-   "first_seen": "2026-12-16",
-   "score": 8,
-   "hits": [
-    "operations"
    ],
    "lang": null,
    "visa": null,
@@ -6729,29 +6959,6 @@
     "strategy",
     "operations",
     "consulting"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "06353457e47c88",
-   "company": "HCA Healthcare UK",
-   "region": "UK",
-   "title": "Food and Beverage Assistant",
-   "location": "London, United Kingdom",
-   "url": "https://www.hcahealthcare.co.uk/careers/vacancy/0054935",
-   "posted": "2026-12-18",
-   "posted_date": "2026-12-14",
-   "posted_approx": false,
-   "first_seen": "2026-12-14",
-   "score": 18,
-   "hits": [
-    "healthcare",
-    "patient",
-    "hospital"
    ],
    "lang": null,
    "visa": null,
@@ -9497,7 +9704,7 @@
    "company": "Monzo",
    "region": "UK",
    "title": "Compliance Oversight Manager",
-   "location": "Cardiff, London or Remote (UK)",
+   "location": "UK",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8472994",
    "posted": "2026-12-11T04:36:17-05:00",
    "posted_date": "2026-12-11",
@@ -9601,30 +9808,6 @@
    "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/5040515101",
    "posted": "2026-11-18T09:56:39-05:00",
    "posted_date": "2026-11-18",
-   "posted_approx": false,
-   "first_seen": "2026-12-10",
-   "score": 43,
-   "hits": [
-    "strategy",
-    "consultant",
-    "consulting",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "5bc1c34154f068",
-   "company": "Baringa",
-   "region": "UK",
-   "title": "Senior Consultant - Manager, Technical Business Analyst",
-   "location": "London, United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/5074314101",
-   "posted": "2026-12-10T07:38:43-05:00",
-   "posted_date": "2026-12-10",
    "posted_approx": false,
    "first_seen": "2026-12-10",
    "score": 43,
@@ -16945,28 +17128,6 @@
    "baseline": false
   },
   {
-   "id": "9a04d51449f5f7",
-   "company": "EY-Parthenon Middle East",
-   "region": "ME",
-   "title": "Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
-   "location": "Belfast, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/Belfast-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442445233/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 20,
-   "hits": [
-    "strategy",
-    "operations"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
    "id": "51576f7b639a6b",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
@@ -16995,6 +17156,28 @@
    "title": "Senior Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
    "location": "Belfast, United Arab Emirates",
    "url": "https://careers.ey.com/ey/job/Belfast-Senior-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442446633/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 20,
+   "hits": [
+    "strategy",
+    "operations"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
+   "id": "9a04d51449f5f7",
+   "company": "EY-Parthenon Middle East",
+   "region": "ME",
+   "title": "Manager, Deal Technology (IT), Strategy and Execution, EY-Parthenon, Belfast and Manchester",
+   "location": "Belfast, United Arab Emirates",
+   "url": "https://careers.ey.com/ey/job/Belfast-Manager%2C-Deal-Technology-%28IT%29%2C-Strategy-and-Execution%2C-EY-Parthenon%2C-Belfast-and-Manchester-BT2-7DT/1442445233/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
@@ -17193,6 +17376,28 @@
    "baseline": false
   },
   {
+   "id": "63560102edffb1",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "EY-Parthenon - Manager Strategy",
+   "location": "Amsterdam EY, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Manager-Strategy-1083-HP/1448999433/",
+   "posted": null,
+   "posted_date": "2026-11-20",
+   "posted_approx": true,
+   "first_seen": "2026-11-20",
+   "score": 17,
+   "hits": [
+    "strategy",
+    "implementation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": false
+  },
+  {
    "id": "22e6dad76a85b6",
    "company": "EY Nederland",
    "region": "NL",
@@ -17215,19 +17420,19 @@
    "baseline": false
   },
   {
-   "id": "63560102edffb1",
+   "id": "d4ef5cdd412488",
    "company": "EY Nederland",
    "region": "NL",
-   "title": "EY-Parthenon - Manager Strategy",
-   "location": "Amsterdam EY, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-EY-Parthenon-Manager-Strategy-1083-HP/1448999433/",
+   "title": "SAP S/4HANA Senior Consultant - Manufacturing",
+   "location": "Amsterdam SAP S4HANA, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-SAP-S4HANA-Senior-Consultant-Manufacturing-1083-HP/1433820133/",
    "posted": null,
    "posted_date": "2026-11-20",
    "posted_approx": true,
    "first_seen": "2026-11-20",
-   "score": 17,
+   "score": 16,
    "hits": [
-    "strategy",
+    "consultant",
     "implementation"
    ],
    "lang": null,
@@ -17251,28 +17456,6 @@
    "hits": [
     "consulting",
     "transformation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": false
-  },
-  {
-   "id": "d4ef5cdd412488",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "SAP S/4HANA Senior Consultant - Manufacturing",
-   "location": "Amsterdam SAP S4HANA, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-SAP-S4HANA-Senior-Consultant-Manufacturing-1083-HP/1433820133/",
-   "posted": null,
-   "posted_date": "2026-11-20",
-   "posted_approx": true,
-   "first_seen": "2026-11-20",
-   "score": 16,
-   "hits": [
-    "consultant",
-    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -26957,13 +27140,13 @@
    "stale": true
   },
   {
-   "id": "59fae8d91c041a",
+   "id": "c73bfa79156dca",
    "company": "Intercom",
    "region": "UK",
    "title": "Senior Customer Education Manager, Live Programs",
-   "location": "London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
-   "posted": "2026-10-30T12:51:30-04:00",
+   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
+   "posted": "2026-10-30T12:51:32-04:00",
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
@@ -26978,13 +27161,13 @@
    "baseline": false
   },
   {
-   "id": "c73bfa79156dca",
+   "id": "59fae8d91c041a",
    "company": "Intercom",
    "region": "UK",
    "title": "Senior Customer Education Manager, Live Programs",
-   "location": "Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
-   "posted": "2026-10-30T12:51:32-04:00",
+   "location": "London, England London, Greater London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
+   "posted": "2026-10-30T12:51:30-04:00",
    "posted_date": "2026-10-30",
    "posted_approx": false,
    "first_seen": "2026-10-30",
@@ -31036,7 +31219,7 @@
    "company": "Monzo",
    "region": "UK",
    "title": "Model Validation Senior Manager",
-   "location": "Cardiff, London or Remote (UK)",
+   "location": "UK",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8288562",
    "posted": "2026-10-16T05:54:45-04:00",
    "posted_date": "2026-10-16",
@@ -32861,28 +33044,6 @@
    "location": "Hull, England, GBR",
    "url": "https://www.amazon.jobs/en/jobs/10495570/operations-manager-ukie-amzl-amzl",
    "posted": "August  7, 2026",
-   "posted_date": "2026-10-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 32,
-   "hits": [
-    "operations",
-    "operations manager"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
-   "id": "08b9b520c03f5e",
-   "company": "Amazon / AWS (UK)",
-   "region": "UK",
-   "title": "Operations Manager , FC Operations",
-   "location": "Swindon, England, GBR",
-   "url": "https://www.amazon.jobs/en/jobs/3207647/operations-manager-fc-operations",
-   "posted": "March 18, 2026",
    "posted_date": "2026-10-13",
    "posted_approx": true,
    "first_seen": "2026-10-13",
@@ -35485,7 +35646,7 @@
    "title": "Field Service Specialist",
    "location": "United Kingdom - London",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Field-Service-Specialist_JR345644",
-   "posted": "20 Days Ago",
+   "posted": "21 Days Ago",
    "posted_date": "2026-10-01",
    "posted_approx": false,
    "first_seen": "2026-10-13",
@@ -37986,28 +38147,6 @@
    "stale": true
   },
   {
-   "id": "8f84dc05585eab",
-   "company": "EY Nederland",
-   "region": "NL",
-   "title": "Senior Consultant SAP S/4HANA Procure-to-Pay (MM)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Consultant-SAP-S4HANA-Procure-to-Pay-%28MM%29-1083-HP/1394391833/",
-   "posted": null,
-   "posted_date": "2026-10-13",
-   "posted_approx": true,
-   "first_seen": "2026-10-13",
-   "score": 16,
-   "hits": [
-    "consultant",
-    "implementation"
-   ],
-   "lang": null,
-   "visa": null,
-   "details": true,
-   "lang_checked": true,
-   "baseline": true
-  },
-  {
    "id": "34999132b50ddc",
    "company": "EY Nederland",
    "region": "NL",
@@ -38024,6 +38163,28 @@
     "consultant",
     "implementation",
     "transformation"
+   ],
+   "lang": null,
+   "visa": null,
+   "details": true,
+   "lang_checked": true,
+   "baseline": true
+  },
+  {
+   "id": "8f84dc05585eab",
+   "company": "EY Nederland",
+   "region": "NL",
+   "title": "Senior Consultant SAP S/4HANA Procure-to-Pay (MM)",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://careers.ey.com/ey/job/Amsterdam-Senior-Consultant-SAP-S4HANA-Procure-to-Pay-%28MM%29-1083-HP/1394391833/",
+   "posted": null,
+   "posted_date": "2026-10-13",
+   "posted_approx": true,
+   "first_seen": "2026-10-13",
+   "score": 16,
+   "hits": [
+    "consultant",
+    "implementation"
    ],
    "lang": null,
    "visa": null,
@@ -41177,12 +41338,12 @@
    "stale": true
   },
   {
-   "id": "d4cf15ab1c30da",
+   "id": "028f14f9731bb6",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Senior, Private Capital Transactions, London",
+   "title": "Senior Manager, Private Capital Transactions, London",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Senior%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250586401/",
+   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -41215,12 +41376,12 @@
    "baseline": true
   },
   {
-   "id": "028f14f9731bb6",
+   "id": "d4cf15ab1c30da",
    "company": "EY-Parthenon Middle East",
    "region": "ME",
-   "title": "Senior Manager, Private Capital Transactions, London",
+   "title": "Senior, Private Capital Transactions, London",
    "location": "London, United Arab Emirates",
-   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
+   "url": "https://careers.ey.com/ey/job/London-Senior%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250586401/",
    "posted": null,
    "posted_date": "2026-10-13",
    "posted_approx": true,
@@ -43466,14 +43627,14 @@
    "baseline": false
   },
   {
-   "id": "81c39b525e545a",
+   "id": "e6a2d181965e1e",
    "company": "Intercom",
    "region": "UK",
    "title": "Staff AI Product Manager",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200",
-   "posted": "2025-11-20T08:26:34-05:00",
-   "posted_date": "2025-11-20",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7464291",
+   "posted": "2025-12-12T04:36:29-05:00",
+   "posted_date": "2025-12-12",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 20,
@@ -43490,14 +43651,14 @@
    "baseline": false
   },
   {
-   "id": "e6a2d181965e1e",
+   "id": "81c39b525e545a",
    "company": "Intercom",
    "region": "UK",
    "title": "Staff AI Product Manager",
    "location": "Dublin, Ireland Dublin, Ireland / London, England London, Greater London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/7464291",
-   "posted": "2025-12-12T04:36:29-05:00",
-   "posted_date": "2025-12-12",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/7377200",
+   "posted": "2025-11-20T08:26:34-05:00",
+   "posted_date": "2025-11-20",
    "posted_approx": false,
    "first_seen": "2026-09-27",
    "score": 20,
@@ -45727,7 +45888,7 @@
     "ZS Associates"
    ],
    "source": "jibe",
-   "error": "JSONDecodeError: Expecting value: line 2 column 1 (char 1)",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://jobs.zs.com/api/jobs?page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
    "total": 0,
    "in_region": 0,
    "kept": 0
@@ -45759,7 +45920,7 @@
    "source": "greenhouse",
    "error": null,
    "total": 190,
-   "in_region": 54,
+   "in_region": 55,
    "kept": 22
   },
   {
@@ -45780,9 +45941,9 @@
    ],
    "source": "amazon",
    "error": null,
-   "total": 678,
-   "in_region": 678,
-   "kept": 256
+   "total": 680,
+   "in_region": 680,
+   "kept": 255
   },
   {
    "companies": [
@@ -45831,9 +45992,9 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 98,
-   "in_region": 54,
-   "kept": 28
+   "total": 97,
+   "in_region": 53,
+   "kept": 27
   },
   {
    "companies": [
@@ -45903,7 +46064,7 @@
    "error": null,
    "total": 10,
    "in_region": 10,
-   "kept": 1,
+   "kept": 3,
    "method": "structured data on job pages"
   },
   {
@@ -45932,8 +46093,8 @@
    ],
    "source": "smartrecruiters",
    "error": null,
-   "total": 820,
-   "in_region": 820,
+   "total": 821,
+   "in_region": 821,
    "kept": 59
   },
   {
@@ -46003,7 +46164,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 683,
+   "total": 684,
    "in_region": 85,
    "kept": 13
   },
@@ -46013,7 +46174,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 372,
+   "total": 373,
    "in_region": 34,
    "kept": 8
   },
@@ -46066,8 +46227,8 @@
    ],
    "source": "rmk_html",
    "error": null,
-   "total": 1391,
-   "in_region": 1391,
+   "total": 1389,
+   "in_region": 1389,
    "kept": 111
   },
   {
@@ -46137,9 +46298,9 @@
    ],
    "source": "yext_hca",
    "error": null,
-   "total": 30,
-   "in_region": 30,
-   "kept": 20
+   "total": 33,
+   "in_region": 33,
+   "kept": 24
   },
   {
    "companies": [
@@ -46177,8 +46338,8 @@
    ],
    "source": "ashby",
    "error": null,
-   "total": 4,
-   "in_region": 4,
+   "total": 1,
+   "in_region": 1,
    "kept": 1
   },
   {
@@ -46278,9 +46439,9 @@
    ],
    "source": "pcsx",
    "error": null,
-   "total": 67,
-   "in_region": 65,
-   "kept": 21
+   "total": 66,
+   "in_region": 64,
+   "kept": 20
   },
   {
    "companies": [
@@ -46329,8 +46490,8 @@
    "source": "teamtailor",
    "error": null,
    "total": 19,
-   "in_region": 13,
-   "kept": 7
+   "in_region": 14,
+   "kept": 8
   },
   {
    "companies": [
@@ -46348,7 +46509,7 @@
    ],
    "source": "eightfold",
    "error": null,
-   "total": 450,
+   "total": 449,
    "in_region": 7,
    "kept": 3
   },
@@ -46492,7 +46653,7 @@
    "error": null,
    "total": 44,
    "in_region": 44,
-   "kept": 9
+   "kept": 10
   },
   {
    "companies": [
@@ -46544,9 +46705,9 @@
    ],
    "source": "phenom",
    "error": null,
-   "total": 59,
-   "in_region": 59,
-   "kept": 16
+   "total": 60,
+   "in_region": 60,
+   "kept": 17
   },
   {
    "companies": [
@@ -46604,7 +46765,7 @@
    ],
    "source": "greenhouse",
    "error": null,
-   "total": 719,
+   "total": 717,
    "in_region": 56,
    "kept": 15
   },
@@ -46726,7 +46887,7 @@
    "error": null,
    "total": 400,
    "in_region": 39,
-   "kept": 19
+   "kept": 20
   },
   {
    "companies": [
@@ -46773,8 +46934,8 @@
  "counts": {
   "companies": 215,
   "feeds": 126,
-  "jobs": 1942,
-  "new_today": 2,
+  "jobs": 1949,
+  "new_today": 12,
   "pages": 5
  },
  "coverage": {

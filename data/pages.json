@@ -26,7 +26,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-30T19:54:43+00:00",
+  "checked": "2026-12-31T13:13:10+00:00",
   "error": null,
   "changed_on": "2026-12-23",
   "new_links": {},
@@ -35,29 +35,29 @@
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "86cfa753b921b39f593adf414650e5ef907b9eda",
+  "hash": "2c05449e9bc9d22ea0b332e068c4e92b1389373b",
   "postings": {
+   "https://wise.jobs/job/internal-audit-manager-fincrime-in-singapore-jid-4350": "Internal Audit Manager (Fincrime)",
+   "https://wise.jobs/job/treasury-operations-specialist-in-singapore-jid-3724": "Treasury Operations Specialist",
+   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager",
+   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager",
    "https://wise.jobs/job/people-operations-specialist-in-austin-jid-4693": "People Operations Specialist",
    "https://wise.jobs/job/internal-audit-senior-specialist-in-london-jid-4418": "Internal Audit Senior Specialist",
    "https://wise.jobs/job/operations-delivery-specialist-in-singapore-jid-4692": "Operations Delivery Specialist",
    "https://wise.jobs/job/payroll-specialist-in-tallinn-jid-4577": "Payroll Specialist",
    "https://wise.jobs/job/compliance-manager-issue-management-and-oversight-apac-in-hyderabad-jid-4690": "Compliance Manager - Issue Management & Oversight - APAC",
-   "https://wise.jobs/job/engineering-manager-apac-kyc-and-onboarding-in-hyderabad-jid-4517": "Engineering Manager - APAC KYC and Onboarding",
-   "https://wise.jobs/job/treasury-operations-senior-team-lead-in-tallinn-jid-4644": "Treasury Operations Senior Team Lead",
-   "https://wise.jobs/job/head-of-analytics-apac-risk-and-controls-in-hyderabad-jid-4037": "Head of Analytics - APAC Risk & Controls",
-   "https://wise.jobs/job/analytics-manager-ic-apac-aml-and-risk-in-hyderabad-jid-4502": "Analytics Manager (IC) - APAC AML & Risk",
-   "https://wise.jobs/job/social-media-customer-support-specialist-portuguese-speaking-in-tallinn-jid-4634": "Social Media Customer Support Specialist - Portuguese-speaking"
+   "https://wise.jobs/job/engineering-manager-apac-kyc-and-onboarding-in-hyderabad-jid-4517": "Engineering Manager - APAC KYC and Onboarding"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-30T19:54:43+00:00",
+  "checked": "2026-12-31T13:13:10+00:00",
   "error": null,
-  "changed_on": "2026-12-30",
+  "changed_on": "2026-12-31",
   "new_links": {
-   "https://wise.jobs/job/people-operations-specialist-in-austin-jid-4693": "People Operations Specialist",
-   "https://wise.jobs/job/operations-delivery-specialist-in-singapore-jid-4692": "Operations Delivery Specialist"
+   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager",
+   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager"
   },
-  "new_on": "2026-12-30"
+  "new_on": "2026-12-31"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
@@ -82,7 +82,7 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-30T19:54:43+00:00",
+  "checked": "2026-12-31T13:13:10+00:00",
   "error": null,
   "changed_on": "2026-12-28",
   "new_links": {},
@@ -99,7 +99,7 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-30T19:54:43+00:00",
+  "checked": "2026-12-31T13:13:10+00:00",
   "error": null,
   "changed_on": "2026-12-03",
   "new_links": {},
@@ -108,8 +108,10 @@
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "2336bbba1b363e3f695f21dafdba76057a6633c2",
+  "hash": "924995b8962da64f3649165a37505b8d9b71aa40",
   "postings": {
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorisation-1100093742/": "Manager - Medical Pre Authorisation",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094209/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094210/": "View Job Details",
@@ -117,18 +119,17 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-process-improvements-1100091983/": "Coop - Process Improvements",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-experience-1100088831/": "Coop - Design Experience",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094104/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094101/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094100/": "View Job Details"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-30T19:54:43+00:00",
+  "checked": "2026-12-31T13:13:10+00:00",
   "error": null,
-  "changed_on": "2026-12-30",
+  "changed_on": "2026-12-31",
   "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/nurse-supervisor-home-health-care-1100094100/": "View Job Details"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)"
   },
-  "new_on": "2026-12-30"
+  "new_on": "2026-12-31"
  }
 }
