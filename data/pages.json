@@ -2,7 +2,7 @@
  "https://apply.deloitte.co.uk/UKCareers/SearchJobs": {
   "company": "Deloitte",
   "region": "UK",
-  "hash": "0d9c3ff54cae726743dee96e4dac351c654b34d0",
+  "hash": "53e7687b88054a783da46bd166b8e96e7722dce0",
   "postings": {
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/NET-Developer-Consultant-Manager/25553": ".NET Developer, Consultant, Manager",
    "https://apply.deloitte.co.uk/UKCareers/JobDetail/Agile-Delivery-Lead-Defence-and-Security/25121": "Agile Delivery Lead, Defence and Security",
@@ -26,16 +26,16 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-31T20:13:34+00:00",
+  "checked": "2027-01-01T13:44:47+00:00",
   "error": null,
-  "changed_on": "2026-12-23",
+  "changed_on": "2027-01-01",
   "new_links": {},
   "new_on": "2026-12-14"
  },
  "https://wise.jobs/jobs": {
   "company": "Wise",
   "region": "UK",
-  "hash": "d4581ecf8239f5e2bf518ac7419217d63acaed75",
+  "hash": "b4304f9647561d69eab481fbd93fee231d98d0d9",
   "postings": {
    "https://wise.jobs/job/internal-audit-manager-fincrime-in-singapore-jid-4350": "Internal Audit Manager (Fincrime)",
    "https://wise.jobs/job/treasury-operations-specialist-in-singapore-jid-3724": "Treasury Operations Specialist",
@@ -50,20 +50,19 @@
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-31T20:13:34+00:00",
+  "checked": "2027-01-01T13:44:47+00:00",
   "error": null,
-  "changed_on": "2026-12-31",
-  "new_links": {
-   "https://wise.jobs/job/business-operations-associate-manager-in-singapore-jid-4670": "Business Operations Associate Manager",
-   "https://wise.jobs/job/apac-risk-assurance-associate-manager-in-singapore-jid-4651": "APAC Risk Assurance Associate Manager"
-  },
+  "changed_on": "2027-01-01",
+  "new_links": {},
   "new_on": "2026-12-31"
  },
  "https://optiver.com/working-at-optiver/career-opportunities/": {
   "company": "Optiver",
   "region": "NL",
-  "hash": "a977407348fb47e013b883fdc81eaf52c2b9aae3",
+  "hash": "448727ed32081272a9efd5d6757e03730e3cd63c",
   "postings": {
+   "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/chicago/quantitative-researcher-svt-2/": "Quantitative Researcher - SVT",
+   "https://optiver.com/join-us/jobs/trading/chicago/quantitative-trader-researcher-systematic-options-trading-2/": "Quantitative Trader/Researcher – Systematic Options Trading",
    "https://optiver.com/join-us/jobs/trading/london/institutional-trader-4/": "Institutional Trader",
    "https://optiver.com/join-us/jobs/trading/amsterdam/institutional-trader-3/": "Institutional Trader",
    "https://optiver.com/join-us/jobs/technology/amsterdam/soc-architect/": "SoC Architect",
@@ -76,22 +75,20 @@
    "https://optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/": "QuantFocus: Performance Research (2027)",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-us-treasuries/": "Quantitative Strategist - Systematic US Treasuries",
    "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-credit-and-etf-trading/": "Quantitative Strategist - Systematic Credit & ETF Trading",
-   "https://optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/": "Positional Credit Trader",
-   "https://optiver.com/join-us/jobs/business-operations/chicago/people-program-manager/": "People Program Manager",
-   "https://optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/": "Solution Architect, Network Enablement & Optimisation"
+   "https://optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/": "Positional Credit Trader"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-31T20:13:34+00:00",
+  "checked": "2027-01-01T13:44:47+00:00",
   "error": null,
-  "changed_on": "2026-12-28",
+  "changed_on": "2027-01-01",
   "new_links": {},
   "new_on": "2026-12-19"
  },
  "https://careers.shezlong.com/": {
   "company": "Shezlong",
   "region": "ME",
-  "hash": "42e4f0e9dfd0717eb6636125eb5f581dfb67684b",
+  "hash": "b1f600d9976f99261ce2a9424234ef0b557b56b2",
   "postings": {
    "https://careers.shezlong.com/vacancy/2b02037a-6b61-4078-9614-79663e72b272": "View Details",
    "https://careers.shezlong.com/vacancy/191849e4-dca7-4be5-8281-be4231226a89": "View Details",
@@ -99,16 +96,16 @@
   },
   "readable": true,
   "method": "link titles",
-  "checked": "2026-12-31T20:13:34+00:00",
+  "checked": "2027-01-01T13:44:47+00:00",
   "error": null,
-  "changed_on": "2026-12-03",
+  "changed_on": "2027-01-01",
   "new_links": {},
   "new_on": "2026-11-26"
  },
  "https://careers.bupa.com.sa/en/saudi-arabia/jobs/": {
   "company": "Bupa Arabia",
   "region": "ME",
-  "hash": "524c3d39afad97a33aebbf34f5002e47bd494a53",
+  "hash": "b577767c7ca7c179380082dba139ab9a419866ee",
   "postings": {
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)",
@@ -118,18 +115,18 @@
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/staff-nurse-home-healthcare-1100094208/": "View Job Details",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-process-improvements-1100091983/": "Coop - Process Improvements",
    "https://careers.bupa.com.sa/en/saudi-arabia/jobs/coop-design-experience-1100088831/": "Coop - Design Experience",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094104/": "View Job Details",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/specialist-physician-home-health-care-internal-medicine-1100094103/": "View Job Details"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details"
   },
   "readable": true,
   "method": "structured data on job pages",
-  "checked": "2026-12-31T20:13:34+00:00",
+  "checked": "2027-01-01T13:44:47+00:00",
   "error": null,
-  "changed_on": "2026-12-31",
+  "changed_on": "2027-01-01",
   "new_links": {
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-medical-pre-authorization-pipeline-1100062472/": "Manager - Medical Pre Authorization ( Pipeline )",
-   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/manager-pre-authorization-pipeline-1100067272/": "Manager - Pre Authorization (Pipeline)"
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094067/": "View Job Details",
+   "https://careers.bupa.com.sa/en/saudi-arabia/jobs/assistant-consultant-internal-medicine-home-healthcare-1100094063/": "View Job Details"
   },
-  "new_on": "2026-12-31"
+  "new_on": "2027-01-01"
  }
 }
